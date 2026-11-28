@@ -1,0 +1,1336 @@
+[
+ {
+  "id": "c1-stack",
+  "cap": 1,
+  "p": "25-28",
+  "liv": "H1",
+  "padre": null,
+  "titolo": "Lo stack dell'ingegneria dell'intelligenza artificiale",
+  "cos": "Sezione che, invece di inseguire l'hype, analizza gli elementi fondamentali dell'ingegneria dell'IA: i tre livelli dello stack e cosa cambia rispetto all'ingegneria ML.",
+  "punti": [
+   "Hype e FOMO (fear of missing out): meglio guardare gli elementi fondamentali.",
+   "L'ingegneria dell'IA si è evoluta dall'ingegneria del ML; spesso è il team ML a guidare.",
+   "Alcune aziende mettono IA e ML sotto lo stesso tetto (Figura 1-12), altre hanno ruoli separati (Figura 1-13), offerte LinkedIn del 17 dicembre 2023.",
+   "I ruoli si sovrappongono; esistono ingegneri IA senza esperienza ML.",
+   "Molti principi restano invariati: legare metriche di business e di ML, sperimentazione sistematica, modelli più veloci ed economici, ciclo di feedback con dati di produzione."
+  ],
+  "dettagli": [
+   {
+    "t": "Hype e FOMO.",
+    "q": "un’incredibile quantità di hype e FOMO (fear of\nmissing out)",
+    "p": 25
+   },
+   {
+    "t": "Evoluzione dall'ingegneria ML.",
+    "q": "l’ingegneria dell’IA si è evoluta dall’ingegneria del ML",
+    "p": 25
+   },
+   {
+    "t": "Offerte di lavoro LinkedIn del 17 dicembre 2023.",
+    "q": "come mostrano i titoli delle offerte di\nlavoro su LinkedIn del 17 dicembre 2023",
+    "p": 25
+   },
+   {
+    "t": "Cosa si sperimenta con i modelli di base.",
+    "q": "sperimenti diversi modelli, prompt, algoritmi di recupero, variabili di campionamento e altro ancora",
+    "p": 28
+   },
+   {
+    "t": "Ciclo di feedback.",
+    "q": "è ancora\nimportante creare un ciclo di feedback",
+    "p": 28
+   }
+  ],
+  "risposta": "Questa sezione cerca di mettere ordine nel caos di strumenti e novità, l'hype e la FOMO, guardando agli elementi fondamentali dell'ingegneria dell'IA. Il punto di partenza è che l'ingegneria dell'IA si è evoluta dall'ingegneria del machine learning: spesso è il team ML a guidare, e alcune aziende mettono i due ruoli insieme mentre altre li separano. I ruoli comunque si sovrappongono molto. La sezione descrive i tre livelli dello stack, cioè sviluppo dell'applicazione, sviluppo del modello e infrastruttura, e poi confronta ingegneria IA e ML. Sottolinea che molti principi non cambiano: legare metriche di business e di ML, sperimentare in modo sistematico, rendere i modelli più veloci ed economici e creare un ciclo di feedback.",
+  "domande": [
+   {
+    "d": "Quali principi dell'ingegneria ML restano validi?",
+    "r": "Mappare metriche di business e di ML, sperimentazione sistematica, modelli più veloci ed economici, ciclo di feedback con i dati di produzione."
+   },
+   {
+    "d": "Cosa si sperimenta con i modelli di base invece degli iperparametri?",
+    "r": "Modelli diversi, prompt, algoritmi di recupero, variabili di campionamento e altro."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-tre-livelli",
+    "dich": true,
+    "perche": "sottosezione"
+   },
+   {
+    "id": "c1-ml-confronto",
+    "dich": true,
+    "perche": "sottosezione"
+   },
+   {
+    "id": "c1-fullstack",
+    "dich": true,
+    "perche": "sottosezione"
+   },
+   {
+    "id": "c10-architettura",
+    "dich": false,
+    "perche": "il cap. 10 mostra come i componenti si combinano in un'architettura"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-tre-livelli",
+  "cap": 1,
+  "p": "26-27",
+  "liv": "H2",
+  "padre": "c1-stack",
+  "titolo": "I tre livelli dello stack dell'IA",
+  "cos": "Lo stack delle applicazioni di IA ha tre livelli: sviluppo dell'applicazione, sviluppo di modelli e infrastruttura. Di solito si parte dall'alto e si scende quando serve.",
+  "punti": [
+   "Sviluppo dell'applicazione: prompt, contesto, valutazione rigorosa, interfacce.",
+   "Sviluppo di modelli: modellazione, addestramento, ottimizzazione, ottimizzazione dell'inferenza, ingegneria dei dataset, valutazione.",
+   "Infrastruttura: servizio dei modelli, gestione di dati e calcolo, monitoraggio.",
+   "Analisi dell'autore (marzo 2024): 920 repository GitHub legati all'IA con almeno 500 stelle (Figura 1-15).",
+   "Nel 2023, dopo Stable Diffusion e ChatGPT, crescono soprattutto applicazioni e sviluppo di applicazioni; l'infrastruttura cresce poco perché le esigenze di base non cambiano."
+  ],
+  "dettagli": [
+   {
+    "t": "I tre livelli.",
+    "q": "Lo stack delle applicazioni di IA si articola su tre livelli: sviluppo dell’applicazione, sviluppo del modello e infrastruttura",
+    "p": 26
+   },
+   {
+    "t": "Dall'alto verso il basso.",
+    "q": "probabilmente inizierai dal livello superiore e scenderai verso il basso secondo le necessità",
+    "p": 26
+   },
+   {
+    "t": "920 repository.",
+    "q": "Ho trovato un totale di 920 archivi",
+    "p": 27
+   },
+   {
+    "t": "Crescita 2023.",
+    "q": "le categorie che hanno registrato i maggiori aumenti sono state le applicazioni e lo sviluppo di applicazioni",
+    "p": 27
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "Figura 1-14: i tre livelli e le loro responsabilità (dalla figura)",
+    "p": 27,
+    "voci": [
+     "Sviluppo di applicazioni: interfaccia IA, ingegneria dei prompt, costruzione del contesto, valutazione",
+     "Sviluppo del modello: ottimizzazione dell'inferenza, ingegneria del set di dati, modellazione e formazione, valutazione",
+     "Infrastruttura: gestione del calcolo, gestione dei dati, serving, monitoraggio"
+    ]
+   }
+  ],
+  "risposta": "Lo stack delle applicazioni di IA ha tre livelli. In cima c'è lo sviluppo dell'applicazione: dare al modello buoni prompt e il contesto giusto, valutare in modo rigoroso e costruire buone interfacce. In mezzo c'è lo sviluppo di modelli: strumenti per modellazione, addestramento, ottimizzazione e ottimizzazione dell'inferenza, più l'ingegneria dei dataset. Alla base c'è l'infrastruttura: servizio dei modelli, gestione di dati e calcolo, monitoraggio. Di solito si parte dall'alto e si scende quando serve. L'autore ha analizzato 920 repository GitHub: nel 2023, dopo ChatGPT e Stable Diffusion, sono cresciuti soprattutto applicazioni e sviluppo di applicazioni, mentre l'infrastruttura è cresciuta poco, perché le esigenze di base restano le stesse.",
+  "domande": [
+   {
+    "d": "Perché il livello dell'infrastruttura è cresciuto poco?",
+    "r": "Perché, anche se modelli e applicazioni cambiano, le esigenze di base (gestione risorse, servizio, monitoraggio) restano invariate."
+   },
+   {
+    "d": "Da quale livello conviene partire?",
+    "r": "Dal livello superiore (sviluppo dell'applicazione), scendendo verso il basso secondo le necessità."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-voce-app",
+    "dich": true,
+    "perche": "voce dell'elenco"
+   },
+   {
+    "id": "c1-voce-modelli",
+    "dich": true,
+    "perche": "voce dell'elenco"
+   },
+   {
+    "id": "c1-voce-infra",
+    "dich": true,
+    "perche": "voce dell'elenco"
+   },
+   {
+    "id": "c1-ml-confronto",
+    "dich": true,
+    "perche": "il confronto analizza come cambiano i livelli"
+   }
+  ],
+  "aggiunte": [],
+  "note_testo": [
+   "Il contenuto dell'elenco «Figura 1-14» è letto dall'immagine, non dal testo."
+  ]
+ },
+ {
+  "id": "c1-voce-app",
+  "cap": 1,
+  "p": "26",
+  "liv": "VOCE",
+  "padre": "c1-tre-livelli",
+  "titolo": "Sviluppo dell'applicazione (livello dello stack)",
+  "titolo_pdf": "Sviluppo dell’applicazione",
+  "cos": "Livello superiore dello stack: chiunque può usare i modelli disponibili per sviluppare applicazioni, fornendo prompt validi e il contesto necessario.",
+  "punti": [
+   "Il livello con più interventi negli ultimi due anni, ancora in rapida evoluzione.",
+   "Implica fornire al modello prompt validi e il contesto necessario.",
+   "Richiede una valutazione rigorosa.",
+   "Buone applicazioni richiedono buone interfacce."
+  ],
+  "dettagli": [
+   {
+    "t": "Il livello più attivo.",
+    "q": "Questo è il livello che ha visto il\nmaggior numero di interventi negli ultimi due anni",
+    "p": 26
+   },
+   {
+    "t": "Interfacce.",
+    "q": "Buone\napplicazioni richiedono anche buone interfacce",
+    "p": 26
+   }
+  ],
+  "risposta": "È il livello più alto dello stack. Con i modelli facilmente disponibili, chiunque può usarli per sviluppare applicazioni, ed è il livello che è cambiato di più negli ultimi due anni. Sviluppare un'applicazione significa dare al modello prompt validi e il contesto di cui ha bisogno. Questo livello richiede una valutazione rigorosa, e il testo aggiunge che le buone applicazioni hanno bisogno anche di buone interfacce.",
+  "domande": [
+   {
+    "d": "Quali sono le attività del livello di sviluppo dell'applicazione?",
+    "r": "Fornire prompt validi e contesto, valutazione rigorosa, interfacce."
+   },
+   {
+    "d": "Perché è il livello in più rapida evoluzione?",
+    "r": "Perché con i modelli disponibili chiunque può sviluppare applicazioni; ha visto il maggior numero di interventi negli ultimi due anni."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-sviluppo-app",
+    "dich": true,
+    "perche": "approfondito più avanti nella sezione omonima"
+   },
+   {
+    "id": "c1-voce-modelli",
+    "dich": true,
+    "perche": "livello sottostante"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-voce-modelli",
+  "cap": 1,
+  "p": "26",
+  "liv": "VOCE",
+  "padre": "c1-tre-livelli",
+  "titolo": "Sviluppo di modelli (livello dello stack)",
+  "titolo_pdf": "Sviluppo di modelli",
+  "cos": "Livello intermedio dello stack: fornisce strumenti per sviluppare modelli (framework per modellazione, addestramento, ottimizzazione e ottimizzazione dell'inferenza) e comprende l'ingegneria dei dataset.",
+  "punti": [
+   "Framework per modellazione, addestramento, ottimizzazione e ottimizzazione dell'inferenza.",
+   "Contiene anche l'ingegneria dei set di dati, perché i dati sono fondamentali.",
+   "Richiede anch'esso una valutazione rigorosa."
+  ],
+  "dettagli": [
+   {
+    "t": "Contenuto del livello.",
+    "q": "tra cui framework per la modellazione, l’addestramento,\nl’ottimizzazione e l’ottimizzazione dell’inferenza",
+    "p": 26
+   }
+  ],
+  "risposta": "È il livello intermedio dello stack. Fornisce gli strumenti per sviluppare modelli: framework per la modellazione, per l'addestramento, per l'ottimizzazione e per l'ottimizzazione dell'inferenza. Poiché i dati sono fondamentali per creare modelli, questo livello comprende anche l'ingegneria dei set di dati. Come lo sviluppo dell'applicazione, anche questo livello richiede una valutazione rigorosa.",
+  "domande": [
+   {
+    "d": "Perché l'ingegneria dei dataset sta in questo livello?",
+    "r": "Perché i dati sono fondamentali per lo sviluppo dei modelli."
+   },
+   {
+    "d": "Quali sono le responsabilità principali di questo livello?",
+    "r": "Modellazione e addestramento, ingegneria dei dataset, ottimizzazione dell'inferenza (più la valutazione)."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-sviluppo-modelli",
+    "dich": true,
+    "perche": "approfondito nella sezione omonima"
+   },
+   {
+    "id": "c1-voce-infra",
+    "dich": true,
+    "perche": "livello sottostante"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-voce-infra",
+  "cap": 1,
+  "p": "26",
+  "liv": "VOCE",
+  "padre": "c1-tre-livelli",
+  "titolo": "Infrastruttura (livello dello stack)",
+  "titolo_pdf": "Infrastruttura",
+  "cos": "Livello di base dello stack: strumenti per il servizio dei modelli, la gestione dei dati e del calcolo e il monitoraggio.",
+  "punti": [
+   "Alla base dello stack.",
+   "Servizio (serving) dei modelli, gestione di dati e calcolo, monitoraggio.",
+   "Nel 2023 è cresciuto molto meno degli altri livelli: le esigenze di base restano invariate."
+  ],
+  "dettagli": [
+   {
+    "t": "Contenuto.",
+    "q": "che comprende gli strumenti per il servizio dei modelli, la gestione dei dati e dei calcoli e\nil monitoraggio",
+    "p": 26
+   },
+   {
+    "t": "Crescita minore.",
+    "q": "Il\nlivello dell’infrastruttura ha registrato una certa crescita, ma molto inferiore",
+    "p": 27
+   }
+  ],
+  "risposta": "L'infrastruttura è il livello alla base dello stack. Comprende gli strumenti per servire i modelli, per gestire i dati e la potenza di calcolo, e per il monitoraggio. Secondo l'analisi dei repository GitHub fatta dall'autore, nel 2023 questo livello è cresciuto molto meno degli altri, ed era previsto: anche se modelli e applicazioni cambiano, le esigenze infrastrutturali di base, come gestione delle risorse, serving e monitoraggio, restano le stesse.",
+  "domande": [
+   {
+    "d": "Cosa comprende il livello infrastruttura?",
+    "r": "Servizio dei modelli, gestione dei dati e del calcolo, monitoraggio."
+   },
+   {
+    "d": "Perché è cresciuto poco?",
+    "r": "Perché le esigenze di base (risorse, servizio, monitoraggio) non cambiano con i nuovi modelli."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-voce-modelli",
+    "dich": true,
+    "perche": "livello soprastante"
+   },
+   {
+    "id": "c10-monitoraggio",
+    "dich": false,
+    "perche": "il monitoraggio è trattato nel cap. 10"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-ml-confronto",
+  "cap": 1,
+  "p": "28-29",
+  "liv": "H2",
+  "padre": "c1-stack",
+  "titolo": "Ingegneria dell'IA ed ingegneria del ML a confronto",
+  "cos": "Sottosezione che spiega le tre differenze principali tra l'ingegneria dell'IA (con modelli di base) e l'ingegneria ML tradizionale, e le due categorie di adattamento dei modelli.",
+  "punti": [
+   "Differenza 1: non addestri i tuoi modelli, usi quelli addestrati da altri → meno modellazione, più adattamento.",
+   "Differenza 2: modelli più grandi, più calcolo e latenza → più pressione su addestramento efficiente e ottimizzazione dell'inferenza; servono ingegneri esperti di GPU e cluster.",
+   "Differenza 3: output aperti → più flessibili ma più difficili da valutare; la valutazione diventa un problema molto più grande.",
+   "In breve: non tanto sviluppare modelli quanto adattarli e valutarli.",
+   "Due categorie di adattamento: basate su prompt (senza aggiornare i pesi; facili, pochi dati) e ottimizzazione/finetuning (aggiornano i pesi; più complesse, più dati, migliorano qualità, latenza e costo)."
+  ],
+  "dettagli": [
+   {
+    "t": "Tre modi principali.",
+    "q": "si differenzia dalla tradizionale ingegneria ML in tre\nmodi principali",
+    "p": 28
+   },
+   {
+    "t": "Sintesi.",
+    "q": "non si tratta tanto di sviluppare\nmodelli quanto di adattarli e valutarli",
+    "p": 28
+   },
+   {
+    "t": "Due categorie di adattamento.",
+    "q": "a seconda che richiedano o meno l’aggiornamento dei\npesi del modello",
+    "p": 28
+   },
+   {
+    "t": "L'ottimizzazione aggiorna i pesi.",
+    "q": "L’ottimizzazione, invece, richiede l’aggiornamento dei pesi del modello",
+    "p": 28
+   },
+   {
+    "t": "Cose impossibili senza modificare i pesi.",
+    "q": "adattare\nil modello a un nuovo compito a cui non è stato esposto durante l’addestramento",
+    "p": 28
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "3 differenze tra ingegneria IA e ingegneria ML",
+    "p": 28,
+    "voci": [
+     "Usi un modello addestrato da altri: meno modellazione, più adattamento.",
+     "Modelli più grandi: più calcolo, più latenza, più bisogno di ottimizzazione e GPU.",
+     "Output aperti: più flessibili ma molto più difficili da valutare."
+    ]
+   },
+   {
+    "titolo": "2 categorie di adattamento del modello",
+    "p": 28,
+    "voci": [
+     "Basate su prompt (prompt engineering): non aggiornano i pesi.",
+     "Ottimizzazione (finetuning): aggiornano i pesi."
+    ]
+   }
+  ],
+  "risposta": "Costruire applicazioni con i modelli di base differisce dall'ingegneria ML tradizionale in tre modi. Primo, non addestri i tuoi modelli: usi quelli addestrati da altri, quindi conta meno la modellazione e più l'adattamento. Secondo, i modelli sono molto più grandi, consumano più calcolo e hanno più latenza, quindi serve ottimizzare l'inferenza e lavorare con GPU e grandi cluster. Terzo, gli output sono aperti: più flessibili, ma molto più difficili da valutare. In sintesi, l'ingegneria dell'IA consiste meno nello sviluppare modelli e più nell'adattarli e valutarli. Le tecniche di adattamento sono di due tipi: quelle basate su prompt, che non toccano i pesi e sono facili, e l'ottimizzazione o finetuning, che modifica i pesi, richiede più dati ma può migliorare qualità, latenza e costo.",
+  "domande": [
+   {
+    "d": "Quali sono le due categorie di tecniche di adattamento?",
+    "r": "Basate su prompt (senza aggiornare i pesi) e ottimizzazione/finetuning (con aggiornamento dei pesi)."
+   },
+   {
+    "d": "Quando il prompt engineering può non bastare?",
+    "r": "Per compiti complessi o applicazioni con requisiti di prestazioni rigorosi; inoltre senza modificare i pesi non si può adattare il modello a un compito mai visto."
+   },
+   {
+    "d": "Perché la valutazione diventa un problema più grande?",
+    "r": "Perché i modelli producono output aperti, più difficili da valutare."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-sviluppo-modelli",
+    "dich": true,
+    "perche": "come cambia il livello dei modelli"
+   },
+   {
+    "id": "c1-sviluppo-app",
+    "dich": true,
+    "perche": "come cambia il livello applicativo"
+   },
+   {
+    "id": "c1-box-termine",
+    "dich": true,
+    "perche": "il box sul termine rimanda a questa sezione"
+   },
+   {
+    "id": "c1-llm-base",
+    "dich": false,
+    "perche": "le tre tecniche di adattamento introdotte prima"
+   }
+  ],
+  "aggiunte": [
+   "«Finetuning» è il termine inglese corrente per il perfezionamento/ottimizzazione: nel testo italiano non compare, l'ho aggiunto io."
+  ]
+ },
+ {
+  "id": "c1-sviluppo-modelli",
+  "cap": 1,
+  "p": "29-31",
+  "liv": "H3",
+  "padre": "c1-ml-confronto",
+  "titolo": "Sviluppo di modelli",
+  "cos": "Il livello più associato all'ingegneria ML tradizionale; tre responsabilità principali: modellazione e addestramento, ingegneria dei dataset, ottimizzazione dell'inferenza.",
+  "punti": [
+   "Tre responsabilità: modellazione e addestramento; ingegnerizzazione dei set di dati; ottimizzazione dell'inferenza.",
+   "Anche la valutazione serve, ma è trattata nello sviluppo dell'applicazione.",
+   "Tabella 1-4: come cambia ogni responsabilità con i modelli di base."
+  ],
+  "dettagli": [
+   {
+    "t": "Tre responsabilità.",
+    "q": "Ha tre responsabilità principali: la\nmodellazione e l’addestramento, l’ingegnerizzazione dei set di dati e l’ottimizzazione dell’inferenza",
+    "p": 29
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "Tabella 1-4: sviluppo del modello, ML tradizionale vs modelli di base",
+    "p": 31,
+    "voci": [
+     "Modellazione e addestramento: conoscenze ML necessarie → «nice-to-have», non «must-have» (molti lo contestano)",
+     "Ingegneria del dataset: ingegneria delle caratteristiche su dati tabellari → deduplicazione, tokenizzazione, recupero del contesto, controllo di qualità",
+     "Ottimizzazione dell'inferenza: importante → ancora più importante"
+    ]
+   }
+  ],
+  "risposta": "Lo sviluppo di modelli è il livello più associato all'ingegneria ML tradizionale. Ha tre responsabilità principali: la modellazione e l'addestramento, cioè creare e addestrare l'architettura del modello; l'ingegneria dei dataset, cioè curare, generare e annotare i dati; e l'ottimizzazione dell'inferenza, cioè rendere i modelli più veloci ed economici. Serve anche la valutazione, ma il testo la tratta nel livello dell'applicazione, dove la maggior parte delle persone la incontra. La Tabella 1-4 riassume il cambiamento: le conoscenze di ML diventano utili ma non indispensabili, l'ingegneria dei dati passa dalle caratteristiche tabellari alla deduplicazione e al controllo di qualità, e l'ottimizzazione dell'inferenza diventa ancora più importante.",
+  "domande": [
+   {
+    "d": "Quali sono le tre responsabilità dello sviluppo di modelli?",
+    "r": "Modellazione e addestramento, ingegneria dei dataset, ottimizzazione dell'inferenza."
+   },
+   {
+    "d": "Come cambia l'importanza delle conoscenze di ML secondo la Tabella 1-4?",
+    "r": "Da necessarie per addestrare da zero a «nice-to-have»; la nota precisa che molti contestano questa affermazione."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-modellazione",
+    "dich": true,
+    "perche": "responsabilità 1"
+   },
+   {
+    "id": "c1-ingegneria-dataset",
+    "dich": true,
+    "perche": "responsabilità 2"
+   },
+   {
+    "id": "c1-ottimizzazione-inferenza",
+    "dich": true,
+    "perche": "responsabilità 3"
+   },
+   {
+    "id": "c1-voce-modelli",
+    "dich": false,
+    "perche": "stesso livello dello stack"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-modellazione",
+  "cap": 1,
+  "p": "29",
+  "liv": "H4",
+  "padre": "c1-sviluppo-modelli",
+  "titolo": "Modellazione e addestramento",
+  "cos": "Il processo di creazione di un'architettura di modello, del suo addestramento e della sua ottimizzazione.",
+  "punti": [
+   "Strumenti: TensorFlow (Google), Transformers (Hugging Face), PyTorch (Meta).",
+   "Richiede conoscenze specialistiche: algoritmi (clustering, regressione logistica, alberi decisionali, filtraggio collaborativo) e architetture neurali (feedforward, ricorrenti, convoluzionali, trasformatori).",
+   "Bisogna capire come un modello apprende: discesa del gradiente, funzione di perdita, regolarizzazione.",
+   "Con i modelli di base la conoscenza del ML non è più indispensabile, ma resta preziosa: amplia gli strumenti e aiuta quando il modello non funziona."
+  ],
+  "dettagli": [
+   {
+    "t": "Definizione.",
+    "q": "si riferiscono al processo di creazione di un’architettura di modello, al suo addestramento e alla\nsua ottimizzazione",
+    "p": 29
+   },
+   {
+    "t": "Strumenti.",
+    "q": "TensorFlow di Google, Transformers di Hugging Face e PyTorch di\nMeta",
+    "p": 29
+   },
+   {
+    "t": "Non più indispensabile.",
+    "q": "la conoscenza del ML non è più un requisito indispensabile",
+    "p": 29
+   }
+  ],
+  "risposta": "Modellazione e addestramento è il processo di creare l'architettura di un modello, addestrarlo e ottimizzarlo. Gli strumenti tipici sono TensorFlow di Google, Transformers di Hugging Face e PyTorch di Meta. Tradizionalmente richiede conoscenze specialistiche: algoritmi come clustering, regressione logistica e alberi decisionali, architetture come le reti ricorrenti, convoluzionali e i trasformatori, e concetti come discesa del gradiente, funzione di perdita e regolarizzazione. Con i modelli di base queste conoscenze non sono più indispensabili per creare applicazioni, ma restano preziose, perché ampliano gli strumenti a disposizione e aiutano a risolvere i problemi quando il modello non funziona.",
+  "domande": [
+   {
+    "d": "Quali strumenti cita il testo?",
+    "r": "TensorFlow di Google, Transformers di Hugging Face, PyTorch di Meta."
+   },
+   {
+    "d": "Perché la conoscenza del ML resta preziosa?",
+    "r": "Perché amplia il set di strumenti e aiuta a risolvere i problemi quando un modello non funziona come previsto."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-box-addestramento",
+    "dich": true,
+    "perche": "il box chiarisce i termini dell'addestramento"
+   },
+   {
+    "id": "c1-ingegneria-dataset",
+    "dich": true,
+    "perche": "responsabilità successiva"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-box-addestramento",
+  "cap": 1,
+  "p": "30",
+  "liv": "BOX",
+  "padre": "c1-sviluppo-modelli",
+  "titolo": "Sulle differenze tra addestramento, pre-addestramento, perfezionamento e post-addestramento",
+  "titolo_pdf": "SULLE DIFFERENZE TRA ADDESTRAMENTO, PRE-ADDESTRAMENTO, PERFEZIONAMENTO E POST-ADDESTRAMENTO",
+  "cos": "Box con titolo che chiarisce la terminologia: l'addestramento modifica sempre i pesi, ma non ogni modifica dei pesi è addestramento; distingue pre-addestramento, ottimizzazione (perfezionamento) e post-addestramento.",
+  "punti": [
+   "Addestramento = sempre modifica dei pesi; ma la quantizzazione modifica i pesi senza essere addestramento.",
+   "Pre-addestramento: da zero, pesi inizializzati a caso; il più costoso (InstructGPT: fino al 98% di calcolo e dati).",
+   "Ottimizzazione: continuare ad addestrare un modello già addestrato; meno risorse.",
+   "Post-addestramento: concettualmente uguale all'ottimizzazione; di solito si dice quando lo fanno gli sviluppatori del modello (es. OpenAI), «ottimizzazione» quando lo fanno gli sviluppatori di applicazioni.",
+   "Pre e post-addestramento sono uno spettro (capitoli 2 e 7).",
+   "Errore comune: chiamare «addestramento» il prompt engineering (articolo di Business Insider sul diario d'infanzia)."
+  ],
+  "dettagli": [
+   {
+    "t": "Quantizzazione.",
+    "q": "la quantizzazione, il processo di riduzione della precisione dei pesi del modello",
+    "p": 30
+   },
+   {
+    "t": "InstructGPT: 98%.",
+    "q": "Per il modello InstructGPT, il\npre-addestramento richiede fino all’ 98% delle risorse complessive di calcolo e dati",
+    "p": 30
+   },
+   {
+    "t": "Pesi inizializzati in modo casuale.",
+    "q": "i pesi del modello vengono inizializzati in modo\ncasuale",
+    "p": 30
+   },
+   {
+    "t": "Post-addestramento e ottimizzazione intercambiabili.",
+    "q": "Concettualmente, post-addestramento e ottimizzazione sono la stessa cosa",
+    "p": 30
+   },
+   {
+    "t": "Esempio di Business Insider.",
+    "q": "Ho letto un articolo di\nBusiness Insider",
+    "p": 30
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "Le 3 fasi di addestramento",
+    "p": 30,
+    "voci": [
+     "Pre-addestramento: da zero, pesi casuali, il più costoso.",
+     "Ottimizzazione: si continua ad addestrare un modello già addestrato.",
+     "Post-addestramento: addestramento dopo il pre-addestramento, di solito fatto dagli sviluppatori del modello."
+    ]
+   }
+  ],
+  "risposta": "Questo box mette ordine nei termini. Addestrare significa sempre modificare i pesi del modello, ma non ogni modifica dei pesi è addestramento: la quantizzazione, per esempio, riduce la precisione dei pesi senza essere addestramento. Il pre-addestramento è l'addestramento da zero, con pesi casuali, ed è la fase più costosa: per InstructGPT arrivava al 98% delle risorse. L'ottimizzazione, o perfezionamento, continua ad addestrare un modello già addestrato e costa meno. Il post-addestramento è concettualmente la stessa cosa, ma di solito si chiama così quando lo fanno gli sviluppatori del modello, come OpenAI, e ottimizzazione quando lo fanno gli sviluppatori di applicazioni. Infine, insegnare qualcosa al modello solo tramite il contesto non è addestramento ma prompt engineering.",
+  "domande": [
+   {
+    "d": "La quantizzazione è addestramento?",
+    "r": "No: modifica i valori dei pesi riducendone la precisione, ma non è considerata addestramento."
+   },
+   {
+    "d": "Che differenza c'è tra post-addestramento e ottimizzazione?",
+    "r": "Concettualmente nessuna; di solito «post-addestramento» quando è fatto dagli sviluppatori del modello, «ottimizzazione» quando è fatta dagli sviluppatori di applicazioni."
+   },
+   {
+    "d": "Perché è sbagliato dire di aver «addestrato» ChatGPT con il proprio diario?",
+    "r": "Perché insegnare al modello tramite il contesto è ingegneria del prompt, non addestramento (i pesi non cambiano)."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-voce-preaddestramento",
+    "dich": true,
+    "perche": "voce del box"
+   },
+   {
+    "id": "c1-voce-ottimizzazione",
+    "dich": true,
+    "perche": "voce del box"
+   },
+   {
+    "id": "c1-voce-postaddestramento",
+    "dich": true,
+    "perche": "voce del box"
+   },
+   {
+    "id": "c1-ml-confronto",
+    "dich": false,
+    "perche": "prompt vs aggiornamento dei pesi"
+   }
+  ],
+  "aggiunte": [],
+  "note_testo": [
+   "Nel testo italiano lo stesso concetto è reso a volte con «perfezionamento» (titolo del box) e a volte con «ottimizzazione» (corpo del box)."
+  ]
+ },
+ {
+  "id": "c1-voce-preaddestramento",
+  "cap": 1,
+  "p": "30",
+  "liv": "VOCE",
+  "padre": "c1-box-addestramento",
+  "titolo": "Pre-addestramento",
+  "cos": "Voce del box sull'addestramento: addestrare un modello da zero, con i pesi inizializzati in modo casuale.",
+  "punti": [
+   "Per gli LLM di solito significa addestrare al completamento del testo.",
+   "È la fase che richiede più risorse: per InstructGPT fino al 98% di calcolo e dati.",
+   "Richiede molto tempo; un piccolo errore può causare perdite finanziarie e ritardi.",
+   "È diventata un'arte praticata da pochi; chi ha esperienza è molto ricercato."
+  ],
+  "dettagli": [
+   {
+    "t": "Definizione.",
+    "q": "Il pre-addestramento si riferisce all’addestramento di un modello da zero",
+    "p": 30
+   },
+   {
+    "t": "Un'arte di pochi.",
+    "q": "questa è diventata un’arte\nche solo pochi praticano",
+    "p": 30
+   }
+  ],
+  "risposta": "Il pre-addestramento è l'addestramento di un modello da zero: i pesi partono casuali. Per gli LLM di solito vuol dire addestrare il modello a completare testo. È la fase più costosa in assoluto: per InstructGPT richiedeva fino al 98% delle risorse totali di calcolo e dati. Richiede anche molto tempo, e un piccolo errore può costare molto denaro e ritardare il progetto. Per questo è diventata un'arte che pochi praticano, e chi ha esperienza è molto ricercato.",
+  "domande": [
+   {
+    "d": "Quanto pesa il pre-addestramento per InstructGPT?",
+    "r": "Fino al 98% delle risorse complessive di calcolo e dati."
+   },
+   {
+    "d": "Perché è un'arte di pochi?",
+    "r": "Per la sua natura ad alta intensità di risorse: lungo, costoso, rischioso."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-voce-ottimizzazione",
+    "dich": true,
+    "perche": "fase successiva"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-voce-ottimizzazione",
+  "cap": 1,
+  "p": "30",
+  "liv": "VOCE",
+  "padre": "c1-box-addestramento",
+  "titolo": "Ottimizzazione (perfezionamento)",
+  "titolo_pdf": "Ottimizzazione",
+  "cos": "Voce del box sull'addestramento: continuare ad addestrare un modello già addestrato; i pesi partono da quelli dell'addestramento precedente.",
+  "punti": [
+   "Il modello ha già conoscenze dal pre-addestramento.",
+   "Richiede in genere meno risorse (dati, calcolo) del pre-addestramento.",
+   "Si chiama così soprattutto quando la fanno gli sviluppatori di applicazioni (es. ottimizzare un modello OpenAI per le proprie esigenze)."
+  ],
+  "dettagli": [
+   {
+    "t": "Definizione.",
+    "q": "L’ottimizzazione consiste nel continuare ad addestrare un modello precedentemente addestrato",
+    "p": 30
+   },
+   {
+    "t": "Meno risorse.",
+    "q": "l’ottimizzazione richiede in genere meno risorse",
+    "p": 30
+   }
+  ],
+  "risposta": "L'ottimizzazione, chiamata anche perfezionamento, consiste nel continuare ad addestrare un modello che è già stato addestrato: i pesi di partenza sono quelli ottenuti prima. Siccome il modello ha già delle conoscenze dal pre-addestramento, l'ottimizzazione richiede in genere meno dati e meno calcolo. Nel linguaggio del libro, si parla di ottimizzazione soprattutto quando la fanno gli sviluppatori di applicazioni, per esempio quando adatti un modello di OpenAI alle tue esigenze.",
+  "domande": [
+   {
+    "d": "Da dove vengono i pesi iniziali nell'ottimizzazione?",
+    "r": "Dal processo di addestramento precedente."
+   },
+   {
+    "d": "Chi fa tipicamente l'ottimizzazione?",
+    "r": "Gli sviluppatori di applicazioni (mentre il post-addestramento è fatto dagli sviluppatori del modello)."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-voce-postaddestramento",
+    "dich": true,
+    "perche": "concetto equivalente"
+   },
+   {
+    "id": "c1-ml-confronto",
+    "dich": false,
+    "perche": "l'ottimizzazione come tecnica di adattamento che aggiorna i pesi"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-voce-postaddestramento",
+  "cap": 1,
+  "p": "30",
+  "liv": "VOCE",
+  "padre": "c1-box-addestramento",
+  "titolo": "Post-addestramento",
+  "cos": "Voce del box sull'addestramento: il processo di addestramento di un modello dopo la fase di pre-addestramento.",
+  "punti": [
+   "Concettualmente uguale all'ottimizzazione; i termini sono intercambiabili.",
+   "Uso tipico: post-addestramento quando lo fanno gli sviluppatori del modello (es. OpenAI per migliorare il seguire le istruzioni prima del rilascio).",
+   "Pre-addestramento e post-addestramento costituiscono uno spettro (capitoli 2 e 7)."
+  ],
+  "dettagli": [
+   {
+    "t": "Esempio OpenAI.",
+    "q": "OpenAI potrebbe post-addestrare\nun modello per migliorarne la capacità di seguire le istruzioni prima di rilasciarlo",
+    "p": 30
+   },
+   {
+    "t": "Uno spettro.",
+    "q": "Pre-addestramento e post-addestramento costituiscono uno spettro",
+    "p": 30
+   }
+  ],
+  "risposta": "Il post-addestramento è l'addestramento di un modello dopo la fase di pre-addestramento. Concettualmente è la stessa cosa dell'ottimizzazione, e i due termini si possono scambiare, ma di solito si parla di post-addestramento quando lo fanno gli sviluppatori del modello: per esempio OpenAI può post-addestrare un modello per fargli seguire meglio le istruzioni prima di rilasciarlo. Il testo aggiunge che pre-addestramento e post-addestramento formano uno spettro, con processi e strumenti molto simili.",
+  "domande": [
+   {
+    "d": "Perché un modello viene post-addestrato prima del rilascio?",
+    "r": "Ad esempio per migliorarne la capacità di seguire le istruzioni (esempio di OpenAI)."
+   },
+   {
+    "d": "Cosa intende il testo con «spettro»?",
+    "r": "Che pre-addestramento e post-addestramento hanno processi e strumenti molto simili; le differenze sono nei capitoli 2 e 7."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-voce-ottimizzazione",
+    "dich": true,
+    "perche": "concetto equivalente"
+   },
+   {
+    "id": "c1-modelli-linguistici",
+    "dich": true,
+    "perche": "il post-addestramento fa sì che il modello risponda invece di completare (p. 4)"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-ingegneria-dataset",
+  "cap": 1,
+  "p": "30-31",
+  "liv": "H4",
+  "padre": "c1-sviluppo-modelli",
+  "titolo": "Ingegneria dei dataset",
+  "cos": "La cura, la generazione e l'annotazione dei dati necessari per addestrare e adattare i modelli di IA.",
+  "punti": [
+   "ML tradizionale: casi d'uso a risposta chiusa (es. spam / non spam); modelli di base: risposta aperta.",
+   "Annotare query aperte è molto più difficile (è più facile dire se un'e-mail è spam che scrivere un saggio).",
+   "ML tradizionale: dati tabellari; modelli di base: dati non strutturati.",
+   "Nell'ingegneria IA: deduplicazione, tokenizzazione, recupero del contesto, controllo di qualità (inclusa rimozione di dati sensibili e tossici).",
+   "Con i modelli come commodity, i dati diventano il principale elemento di differenziazione.",
+   "Quantità di dati: da zero > ottimizzazione > prompt engineering.",
+   "Conoscere i dati di addestramento dà indizi su punti di forza e debolezza del modello."
+  ],
+  "dettagli": [
+   {
+    "t": "Definizione.",
+    "q": "si riferisce alla cura, alla generazione e all’annotazione dei dati necessari per l’addestramento e\nl’adattamento dei modelli",
+    "p": 30
+   },
+   {
+    "t": "Esempio spam vs saggio.",
+    "q": "è più\nfacile determinare se un’e-mail è spam che scrivere un saggio",
+    "p": 30
+   },
+   {
+    "t": "Attività sui dati.",
+    "q": "la deduplicazione, la\ntokenizzazione, il recupero del contesto e il controllo di qualità",
+    "p": 31
+   },
+   {
+    "t": "Ordine dei dati necessari.",
+    "q": "L’addestramento di un modello da zero richiede generalmente più dati rispetto all’ottimizzazione, che a sua volta richiede più dati\nrispetto all’ingegneria dei prompt",
+    "p": 31
+   }
+  ],
+  "risposta": "L'ingegneria dei dataset è la cura, la generazione e l'annotazione dei dati che servono ad addestrare e adattare i modelli. Con i modelli di base diventa più difficile per due motivi. Primo, il ML tradizionale lavora su casi a risposta chiusa, come spam o non spam, mentre i modelli di base sono a risposta aperta, e annotare risposte aperte è molto più difficile: è più facile dire se un'e-mail è spam che scrivere un saggio. Secondo, si passa dai dati tabellari ai dati non strutturati, quindi il lavoro diventa deduplicazione, tokenizzazione, recupero del contesto e controllo di qualità. Molti pensano che, con i modelli ormai commodity, i dati saranno il vero elemento di differenziazione.",
+  "domande": [
+   {
+    "d": "Quali tecniche richiedono più dati?",
+    "r": "Addestramento da zero > ottimizzazione > ingegneria dei prompt."
+   },
+   {
+    "d": "Perché l'annotazione è più difficile con i modelli di base?",
+    "r": "Perché sono a risposta aperta: annotare query aperte è molto più difficile che annotare query chiuse."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-autosupervisione",
+    "dich": false,
+    "perche": "il costo dell'etichettatura"
+   },
+   {
+    "id": "c1-difendibilita",
+    "dich": false,
+    "perche": "i dati come vantaggio competitivo"
+   },
+   {
+    "id": "c1-ottimizzazione-inferenza",
+    "dich": true,
+    "perche": "responsabilità successiva"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-ottimizzazione-inferenza",
+  "cap": 1,
+  "p": "31",
+  "liv": "H4",
+  "padre": "c1-sviluppo-modelli",
+  "titolo": "Ottimizzazione dell'inferenza",
+  "cos": "Rendere i modelli più veloci ed economici; sempre importante nel ML, ancora di più con i modelli di base, che hanno costi e latenze maggiori.",
+  "punti": [
+   "Gli utenti non dicono mai di no a modelli più veloci; le aziende guadagnano da un'inferenza più economica.",
+   "I modelli di base sono spesso autoregressivi: token generati in sequenza.",
+   "Esempio: 10 ms per token → 1 secondo per 100 token.",
+   "Obiettivo difficile: i 100 ms previsti per una tipica applicazione internet.",
+   "Tecniche (quantizzazione, distillazione, parallelismo) nei capitoli 7-9."
+  ],
+  "dettagli": [
+   {
+    "t": "Definizione.",
+    "q": "Ottimizzare l’inferenza significa rendere i modelli più veloci ed economici",
+    "p": 31
+   },
+   {
+    "t": "Esempio 10 ms.",
+    "q": "Se un modello\nimpiega 10 ms per generare un token, ci vorrà un secondo per generare un output di 100 token",
+    "p": 31
+   },
+   {
+    "t": "Obiettivo 100 ms.",
+    "q": "ai 100 ms\nprevisti per una tipica applicazione internet",
+    "p": 31
+   },
+   {
+    "t": "Tecniche.",
+    "q": "tra cui quantizzazione, distillazione e parallelismo",
+    "p": 31
+   }
+  ],
+  "risposta": "Ottimizzare l'inferenza significa rendere i modelli più veloci ed economici. È sempre stato importante, perché gli utenti vogliono velocità e le aziende vogliono spendere meno, ma con i modelli di base lo è ancora di più, perché costi e latenze sono più alti. Il problema è che questi modelli sono spesso autoregressivi, cioè generano un token dopo l'altro: se un token richiede 10 millisecondi, una risposta di 100 token richiede un secondo. Arrivare ai 100 millisecondi tipici di un'applicazione internet è quindi una sfida enorme, ed è diventato un campo di ricerca attivo. Le tecniche, come quantizzazione, distillazione e parallelismo, sono trattate nei capitoli successivi.",
+  "domande": [
+   {
+    "d": "Perché i modelli autoregressivi pongono un problema di latenza?",
+    "r": "Perché generano i token in sequenza: 10 ms per token significa 1 secondo per 100 token, e di più per output più lunghi."
+   },
+   {
+    "d": "Quali tecniche di ottimizzazione nomina il testo?",
+    "r": "Quantizzazione, distillazione e parallelismo (capitoli 7-9)."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-voce-autoregressivo",
+    "dich": true,
+    "perche": "la generazione sequenziale"
+   },
+   {
+    "id": "c10-cache",
+    "dich": false,
+    "perche": "nel cap. 10 la cache riduce latenza e costi"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-sviluppo-app",
+  "cap": 1,
+  "p": "31-33",
+  "liv": "H3",
+  "padre": "c1-ml-confronto",
+  "titolo": "Sviluppo dell'applicazione",
+  "cos": "Con i modelli di base molti team usano lo stesso modello, quindi la differenziazione si ottiene nello sviluppo dell'applicazione, che ha tre responsabilità: valutazione, ingegneria dei prompt, interfaccia IA.",
+  "punti": [
+   "ML tradizionale: la qualità del modello proprietario è il differenziatore.",
+   "Modelli di base: stesso modello per molti → differenziazione nel processo applicativo.",
+   "Tre responsabilità: valutazione, ingegneria dei prompt (e costruzione del contesto), interfaccia IA.",
+   "Tabella 1-6: interfaccia IA da meno importante a importante; prompt engineering da non applicabile a importante; valutazione da importante a più importante."
+  ],
+  "dettagli": [
+   {
+    "t": "Dove si ottiene la differenziazione.",
+    "q": "la differenziazione deve essere\nottenuta attraverso il processo di sviluppo dell’applicazione",
+    "p": 31
+   },
+   {
+    "t": "Tre responsabilità.",
+    "q": "Il livello di sviluppo dell’applicazione consiste in queste responsabilità: valutazione, ingegneria dei prompt e interfaccia IA",
+    "p": 31
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "Tabella 1-6: sviluppo dell'app, ML tradizionale vs modelli di base",
+    "p": 33,
+    "voci": [
+     "Interfaccia IA: meno importante → importante",
+     "Ingegneria del prompt: non applicabile → importante",
+     "Valutazione: importante → più importante"
+    ]
+   }
+  ],
+  "risposta": "Nel ML tradizionale ogni team costruiva il proprio modello, quindi la qualità del modello faceva la differenza. Con i modelli di base molti team usano lo stesso modello, quindi la differenza si fa nello sviluppo dell'applicazione. Questo livello ha tre responsabilità: la valutazione, l'ingegneria dei prompt con la costruzione del contesto, e l'interfaccia IA. La Tabella 1-6 riassume come cambia la loro importanza: l'interfaccia passa da meno importante a importante, il prompt engineering da non applicabile a importante, e la valutazione da importante a ancora più importante.",
+  "domande": [
+   {
+    "d": "Perché la differenziazione si sposta sull'applicazione?",
+    "r": "Perché con i modelli di base molti team usano lo stesso modello, quindi la qualità del modello non distingue più."
+   },
+   {
+    "d": "Cosa dice la Tabella 1-6 sul prompt engineering?",
+    "r": "Nel ML tradizionale non è applicabile; con i modelli di base è importante."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-valutazione",
+    "dich": true,
+    "perche": "responsabilità 1"
+   },
+   {
+    "id": "c1-prompt",
+    "dich": true,
+    "perche": "responsabilità 2"
+   },
+   {
+    "id": "c1-interfaccia",
+    "dich": true,
+    "perche": "responsabilità 3"
+   },
+   {
+    "id": "c1-voce-app",
+    "dich": false,
+    "perche": "stesso livello dello stack"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-valutazione",
+  "cap": 1,
+  "p": "31-32",
+  "liv": "H4",
+  "padre": "c1-sviluppo-app",
+  "titolo": "Valutazione",
+  "cos": "La valutazione serve a mitigare i rischi e a scoprire le opportunità; è necessaria in tutto il processo di adattamento ed è più difficile con i modelli di base.",
+  "punti": [
+   "Serve per: selezionare i modelli, misurare i progressi, decidere se l'app è pronta, trovare problemi e opportunità in produzione.",
+   "Più difficile per la natura aperta e le capacità estese dei modelli: nei compiti chiusi (frodi) c'è una verità di base, nei chatbot no.",
+   "Le tante tecniche di adattamento complicano la valutazione.",
+   "Caso Gemini (dicembre 2023): migliore di ChatGPT su MMLU con CoT@32 (32 esempi contro 5); con 5 esempi ciascuno ChatGPT faceva meglio (Tabella 1-5)."
+  ],
+  "dettagli": [
+   {
+    "t": "Scopo.",
+    "q": "La valutazione serve a mitigare i rischi e a scoprire le opportunità",
+    "p": 31
+   },
+   {
+    "t": "Usi.",
+    "q": "per selezionare i modelli, per fare un benchmark dei progressi, per determinare\nse un’applicazione è pronta per la distribuzione",
+    "p": 31
+   },
+   {
+    "t": "Nessuna verità di base per i chatbot.",
+    "q": "è impossibile stilare un elenco esaustivo di verità di base",
+    "p": 32
+   },
+   {
+    "t": "CoT@32: 32 esempi contro 5.",
+    "q": "a Gemini sono stati mostrati 32 esempi, mentre a ChatGPT\nne sono stati mostrati solo 5",
+    "p": 32
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "Tabella 1-5: MMLU, Gemini vs altri (dati leggibili)",
+    "p": 32,
+    "voci": [
+     "Gemini Ultra: 90,04% (CoT@32); 83,7% (5 esempi)",
+     "Gemini Pro: 79,13% (CoT@8); 71,8% (5 esempi)",
+     "GPT-4: 87,29% (CoT@32, tramite API); 86,4% (5 esempi, segnalati)",
+     "GPT-3.5: 70% (5 esempi)",
+     "PaLM 2-L: 78,4% (5 esempi)",
+     "Claude 2: 78,5% (CoT a 5 esempi)"
+    ]
+   }
+  ],
+  "risposta": "La valutazione serve a ridurre i rischi e a scoprire le opportunità, ed è necessaria in tutto il processo: per scegliere i modelli, misurare i progressi, decidere se l'applicazione è pronta e trovare problemi in produzione. Con i modelli di base è più difficile, soprattutto perché le risposte sono aperte: nel rilevamento frodi c'è una risposta giusta con cui confrontare, ma per un chatbot le risposte possibili sono infinite. Anche la varietà di tecniche di adattamento complica le cose. L'esempio è Gemini: Google disse che batteva ChatGPT sul benchmark MMLU, ma usava una tecnica con 32 esempi contro i 5 dati a ChatGPT; con cinque esempi ciascuno, ChatGPT faceva meglio.",
+  "domande": [
+   {
+    "d": "Cosa mostra il caso di Gemini su MMLU?",
+    "r": "Che il prompt cambia molto i risultati: con CoT@32 Gemini Ultra aveva 90,04%, ma a parità di 5 esempi GPT-4 (86,4%) superava Gemini Ultra (83,7%)."
+   },
+   {
+    "d": "Perché valutare un chatbot è più difficile che valutare un sistema antifrode?",
+    "r": "Perché nel compito chiuso esiste una verità di base; per un chatbot le risposte possibili sono tante che non si può stilarne un elenco esaustivo."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-prompt",
+    "dich": true,
+    "perche": "il caso Gemini mostra l'impatto del prompt"
+   },
+   {
+    "id": "c10-monitoraggio",
+    "dich": false,
+    "perche": "nel cap. 10 valutazione e monitoraggio devono lavorare insieme"
+   },
+   {
+    "id": "c1-ml-confronto",
+    "dich": true,
+    "perche": "output aperti → valutazione più difficile"
+   }
+  ],
+  "aggiunte": [],
+  "note_testo": [
+   "La Tabella 1-5 nel PDF è tagliata a destra: l'ultima colonna (che inizia con «Infl…», 79,6%) non è leggibile per intero."
+  ]
+ },
+ {
+  "id": "c1-prompt",
+  "cap": 1,
+  "p": "32",
+  "liv": "H4",
+  "padre": "c1-sviluppo-app",
+  "titolo": "Ingegneria dei prompt e costruzione del contesto",
+  "cos": "L'ingegneria del prompt consiste nel far esprimere al modello i comportamenti desiderati solo tramite gli input, senza modificarne i pesi; include fornire contesto e strumenti.",
+  "punti": [
+   "Il caso Gemini mostra l'impatto: Gemini Ultra su MMLU dall'83,7% al 90,04% cambiando tecnica di prompt.",
+   "Con le giuste istruzioni il modello esegue il compito nel formato desiderato.",
+   "Non è solo dire cosa fare: è fornire contesto e strumenti.",
+   "Per compiti complessi con contesto lungo può servire un sistema di gestione della memoria.",
+   "Capitolo 5: prompt engineering; capitolo 6: costruzione del contesto."
+  ],
+  "dettagli": [
+   {
+    "t": "Definizione.",
+    "q": "L’ingegneria del prompt consiste nel far sì che i modelli di intelligenza artificiale esprimano i comportamenti desiderati solo in base\nagli input, senza modificare i pesi del modello",
+    "p": 32
+   },
+   {
+    "t": "Da 83,7% a 90,04%.",
+    "q": "passate dall’83,7% al 90,04%",
+    "p": 32
+   },
+   {
+    "t": "Contesto e strumenti.",
+    "q": "Si tratta\nanche di fornire al modello il contesto e gli strumenti necessari",
+    "p": 32
+   }
+  ],
+  "risposta": "L'ingegneria del prompt consiste nel far comportare il modello come vogliamo agendo solo sugli input, senza modificarne i pesi. L'esempio di Gemini lo dimostra: cambiando tecnica di prompt, il punteggio di Gemini Ultra su MMLU è passato dall'83,7% al 90,04%. Con le istruzioni giuste un modello può fare cose incredibili, nel formato che preferisci. Ma non si tratta solo di dire al modello cosa fare: bisogna anche dargli il contesto e gli strumenti necessari, e per compiti complessi con un contesto lungo può servire un sistema di memoria che tenga traccia della storia. Il libro tratta il prompt nel capitolo 5 e la costruzione del contesto nel capitolo 6.",
+  "domande": [
+   {
+    "d": "Il prompt engineering modifica il modello?",
+    "r": "No, non modifica i pesi: agisce solo sugli input (istruzioni, contesto, strumenti)."
+   },
+   {
+    "d": "Quando serve un sistema di gestione della memoria?",
+    "r": "Per compiti complessi con un contesto lungo, perché il modello possa tenere traccia della sua storia."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-valutazione",
+    "dich": true,
+    "perche": "il caso Gemini"
+   },
+   {
+    "id": "c10-contesto",
+    "dich": false,
+    "perche": "nel cap. 10 la costruzione del contesto è il Passo 1 dell'architettura"
+   },
+   {
+    "id": "c1-box-addestramento",
+    "dich": false,
+    "perche": "insegnare tramite il contesto è prompt engineering, non addestramento"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-interfaccia",
+  "cap": 1,
+  "p": "32-33",
+  "liv": "H4",
+  "padre": "c1-sviluppo-app",
+  "titolo": "Interfaccia IA",
+  "cos": "Creare un'interfaccia che consenta agli utenti finali di interagire con le applicazioni di IA, come prodotti autonomi o integrati in altri prodotti.",
+  "punti": [
+   "Prima dei modelli di base l'IA era integrata nei prodotti di chi poteva svilupparla (frodi in Stripe, Venmo, PayPal; raccomandazioni in Netflix, TikTok, Spotify).",
+   "Oggi chiunque crea app IA, autonome (ChatGPT, Perplexity) o integrate (Copilot in VSCode, Grammarly per Google Docs); Midjourney in entrambi i modi.",
+   "Quattro interfacce in diffusione.",
+   "Oltre alla chat: interfacce vocali o incarnate (realtà aumentata e virtuale).",
+   "Le nuove interfacce cambiano la raccolta del feedback: in linguaggio naturale è più facile da dare ma più difficile da estrarre (capitolo 10)."
+  ],
+  "dettagli": [
+   {
+    "t": "Definizione.",
+    "q": "Interfaccia IA significa creare un’interfaccia che consenta agli utenti finali di interagire con le applicazioni IA",
+    "p": 32
+   },
+   {
+    "t": "Prodotti autonomi vs integrati.",
+    "q": "ChatGPT e Perplexity\nsono prodotti autonomi, mentre Copilot di GitHub è comunemente usato come plug-in in VSCode",
+    "p": 32
+   },
+   {
+    "t": "Voce e incarnazione.",
+    "q": "le interfacce di IA possono anche essere basate sulla voce (come nel caso degli\nassistenti vocali) o incarnate",
+    "p": 33
+   },
+   {
+    "t": "Rimando al capitolo 10.",
+    "q": "La progettazione del feedback degli utenti è discussa in Chapter 10",
+    "p": 33
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "4 interfacce che si stanno diffondendo",
+    "p": 32,
+    "voci": [
+     "App web, desktop e mobili autonome",
+     "Estensioni del browser",
+     "Chatbot integrati in app di chat (Slack, Discord, WeChat, WhatsApp)",
+     "API di prodotti (VSCode, Shopify, Microsoft 365) per plug-in e componenti aggiuntivi"
+    ]
+   }
+  ],
+  "risposta": "L'interfaccia IA è il modo in cui gli utenti finali interagiscono con un'applicazione di IA. Prima dei modelli di base, l'IA era nascosta dentro i prodotti di chi poteva svilupparla, come il rilevamento frodi in PayPal o le raccomandazioni in Netflix. Oggi chiunque può creare app di IA, sia autonome, come ChatGPT e Perplexity, sia integrate in altri prodotti, come Copilot dentro VSCode. Il testo elenca quattro interfacce in diffusione: app web, desktop e mobili; estensioni del browser; chatbot dentro app di chat come Slack e WhatsApp; e API di prodotti come VSCode o Shopify per creare plug-in. Oltre alla chat ci sono interfacce vocali e incarnate. Le nuove interfacce cambiano anche il feedback, tema del capitolo 10.",
+  "domande": [
+   {
+    "d": "Quali sono le quattro interfacce in diffusione?",
+    "r": "App autonome (web, desktop, mobili), estensioni del browser, chatbot in app di chat, API di prodotti per plug-in e componenti aggiuntivi."
+   },
+   {
+    "d": "Che legame c'è tra interfaccia e feedback?",
+    "r": "L'interfaccia conversazionale rende più facile dare feedback in linguaggio naturale, ma più difficile estrarlo (capitolo 10)."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-feedback-conversazionale",
+    "dich": true,
+    "perche": "il testo rimanda al capitolo 10 per il feedback"
+   },
+   {
+    "id": "c1-fullstack",
+    "dich": true,
+    "perche": "l'importanza delle interfacce avvicina l'IA al full-stack"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-fullstack",
+  "cap": 1,
+  "p": "33",
+  "liv": "H2",
+  "padre": "c1-stack",
+  "titolo": "Ingegneria dell'intelligenza artificiale contro ingegneria full-stack",
+  "cos": "L'enfasi crescente su applicazioni e interfacce avvicina l'ingegneria dell'IA allo sviluppo full-stack: conta saper iterare velocemente partendo dal prodotto.",
+  "punti": [
+   "Gli strumenti di IA si adattano agli ingegneri frontend: oltre a Python, API JavaScript (LangChain.js, Transformers.js, libreria Node di OpenAI, SDK IA di Vercel).",
+   "Sempre più ingegneri IA vengono dal web o dal full-stack.",
+   "Vantaggio dei full-stack: trasformare rapidamente idee in demo, ricevere feedback, iterare.",
+   "ML tradizionale: prima dati e modello, prodotto per ultimo. Oggi: prima il prodotto, poi dati e modelli se promettente (Figura 1-16, Shawn Wang 2023).",
+   "Gli ingegneri IA sono molto più coinvolti nelle decisioni di prodotto."
+  ],
+  "dettagli": [
+   {
+    "t": "Avvicinamento al full-stack.",
+    "q": "avvicina l’ingegneria dell’intelligenza artificiale\nallo sviluppo full-stack",
+    "p": 33
+   },
+   {
+    "t": "API JavaScript.",
+    "q": "con LangChain.js, Transformers.js, la libreria Node di OpenAI e l’SDK IA di Vercel",
+    "p": 33
+   },
+   {
+    "t": "Prodotto prima.",
+    "q": "è possibile iniziare a\ncostruire il prodotto per primo e investire in dati e modelli solo quando il prodotto si dimostra promettente",
+    "p": 33
+   },
+   {
+    "t": "Fonte della Figura 1-16.",
+    "q": "“The Rise of the IA Engineer” (Shawn Wang, 2023)",
+    "p": 33
+   }
+  ],
+  "risposta": "Questa sottosezione dice che l'ingegneria dell'IA si sta avvicinando allo sviluppo full-stack. Siccome contano sempre di più le applicazioni e le interfacce, gli strumenti si aprono agli ingegneri frontend: il ML era tutto in Python, oggi ci sono anche API JavaScript come LangChain.js, Transformers.js e l'SDK IA di Vercel. Molti ingegneri dell'IA vengono dal web, e il loro vantaggio è che sanno trasformare in fretta un'idea in una demo, raccogliere feedback e iterare. Cambia anche l'ordine del lavoro: prima si raccoglievano dati e si addestrava il modello, e il prodotto veniva per ultimo; oggi si parte dal prodotto e si investe in dati e modelli solo se funziona. Così gli ingegneri IA sono molto più coinvolti nel prodotto.",
+  "domande": [
+   {
+    "d": "Come cambia l'ordine del flusso di lavoro?",
+    "r": "ML tradizionale: dati → modello → prodotto. Ingegneria IA: prodotto prima, poi dati e modelli solo se il prodotto è promettente (Figura 1-16)."
+   },
+   {
+    "d": "Che vantaggio hanno gli ingegneri full-stack?",
+    "r": "La capacità di trasformare rapidamente le idee in demo, ricevere feedback e iterare."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-interfaccia",
+    "dich": true,
+    "perche": "l'importanza delle interfacce"
+   },
+   {
+    "id": "c10-riepilogo",
+    "dich": true,
+    "perche": "il riepilogo del cap. 10 riprende l'idea che l'ingegneria IA si avvicina al prodotto"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-riepilogo",
+  "cap": 1,
+  "p": "34",
+  "liv": "H1",
+  "padre": null,
+  "titolo": "Riepilogo",
+  "titolo_pdf": "Riepilogo",
+  "cos": "Il riepilogo del capitolo 1: obiettivo duplice (spiegare la nascita dell'ingegneria dell'IA e dare una panoramica del processo) e sintesi dei temi.",
+  "punti": [
+   "Obiettivo 1: spiegare la nascita dell'ingegneria dell'IA grazie ai modelli di base.",
+   "Obiettivo 2: panoramica del processo per costruire applicazioni su questi modelli.",
+   "Percorso: modelli linguistici → LLM (auto-supervisione) → modelli di base (altre modalità) → ingegneria dell'IA.",
+   "Casi d'uso di successo, ma siamo ancora agli inizi.",
+   "Domanda spesso trascurata: è il caso di costruirla?",
+   "L'ingegneria IA si è evoluta dall'ingegneria ML: molti principi valgono ancora, ma ci sono nuove sfide (lo stack).",
+   "Serve un quadro di riferimento per navigare un settore travolgente: è ciò che il libro vuole offrire."
+  ],
+  "dettagli": [
+   {
+    "t": "Obiettivo duplice.",
+    "q": "L’obiettivo di questo capitolo è duplice",
+    "p": 34
+   },
+   {
+    "t": "Domanda trascurata.",
+    "q": "una domanda importante ma spesso trascurata è se sia il caso di costruirla",
+    "p": 34
+   },
+   {
+    "t": "Quadro di riferimento.",
+    "q": "Più uno spazio è travolgente,\npiù è importante avere un quadro di riferimento che ci aiuti a navigarlo",
+    "p": 34
+   }
+  ],
+  "risposta": "Il capitolo ha un obiettivo duplice: spiegare come è nata l'ingegneria dell'IA grazie ai modelli di base e dare una panoramica del processo per costruire applicazioni. Ha seguito l'evoluzione dai modelli linguistici agli LLM, grazie all'auto-supervisione, poi ai modelli di base, grazie ad altre modalità di dati, fino all'ingegneria dell'IA. Ha mostrato i casi d'uso di maggior successo, ricordando che siamo ancora agli inizi. Ha posto una domanda spesso trascurata: è davvero il caso di costruire questa applicazione? E ha spiegato che l'ingegneria dell'IA nasce dall'ingegneria ML, di cui conserva molti principi, ma con nuove sfide, descritte nello stack. In un settore così travolgente serve un quadro di riferimento, ed è quello che il libro vuole dare.",
+  "domande": [
+   {
+    "d": "Quali sono i due obiettivi del capitolo?",
+    "r": "Spiegare la nascita dell'ingegneria dell'IA come disciplina grazie ai modelli di base; dare una panoramica del processo per costruire applicazioni su di essi."
+   },
+   {
+    "d": "Quale domanda viene spesso trascurata?",
+    "r": "Se sia il caso di costruire l'applicazione."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-ascesa",
+    "dich": true,
+    "perche": "sintetizza la prima sezione"
+   },
+   {
+    "id": "c1-casi-uso",
+    "dich": true,
+    "perche": "sintetizza i casi d'uso"
+   },
+   {
+    "id": "c1-pianificare",
+    "dich": true,
+    "perche": "sintetizza la pianificazione"
+   },
+   {
+    "id": "c1-stack",
+    "dich": true,
+    "perche": "sintetizza lo stack"
+   }
+  ],
+  "aggiunte": []
+ }
+]

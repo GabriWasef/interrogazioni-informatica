@@ -1,0 +1,1137 @@
+[
+ {
+  "id": "c1-intro",
+  "cap": 1,
+  "p": "1",
+  "liv": "INTRO",
+  "padre": null,
+  "titolo": "Introduzione al capitolo 1 (Introduzione alla costruzione di applicazioni di IA con modelli di base)",
+  "cos": "L'apertura del capitolo: dopo il 2020 la parola chiave dell'IA è «scala». La scala ha due conseguenze, che hanno fatto nascere l'ingegneria dell'IA come disciplina.",
+  "punti": [
+   "La parola che descrive l'IA dopo il 2020 è «scala»: i modelli consumano una porzione non banale dell'elettricità mondiale e rischiano di esaurire i dati internet pubblici.",
+   "Prima conseguenza: i modelli diventano più potenti e svolgono più compiti, quindi permettono più applicazioni.",
+   "Seconda conseguenza: addestrare LLM richiede dati, calcolo e talenti che solo poche organizzazioni hanno; nasce il «model as a service».",
+   "Risultato: la domanda di applicazioni IA cresce, la barriera all'ingresso scende. L'ingegneria dell'IA è il processo di costruire applicazioni su modelli facilmente disponibili.",
+   "Costruire applicazioni su modelli ML non è nuovo (raccomandazioni, frodi, previsione dei licenziamenti), ma i modelli su larga scala portano nuove possibilità e sfide.",
+   "Piano del capitolo: modelli di base, casi d'uso, nuovo stack dell'IA e differenza tra ingegnere IA e ingegnere ML."
+  ],
+  "dettagli": [
+   {
+    "t": "Esempi di applicazioni su modelli in scala: ChatGPT, Gemini di Google, Midjourney.",
+    "q": "applicazioni come ChatGPT, Gemini di Google e Midjourney",
+    "p": 1
+   },
+   {
+    "t": "Definizione di ingegneria dell'IA.",
+    "q": "il processo di costruzione di applicazioni sulla base di modelli facilmente disponibili",
+    "p": 1
+   },
+   {
+    "t": "Model as a service: i modelli di poche organizzazioni messi a disposizione di altri.",
+    "q": "Questo ha portato alla nascita dei modelli come servizio",
+    "p": 1
+   },
+   {
+    "t": "Esempi di IA prima degli LLM.",
+    "q": "le raccomandazioni sui prodotti, il rilevamento delle frodi e la previsione dei licenziamenti",
+    "p": 1
+   }
+  ],
+  "risposta": "Il capitolo parte da una parola: scala. Dopo il 2020 i modelli di IA, come quelli dietro ChatGPT, Gemini e Midjourney, sono diventati così grandi da consumare una parte non banale dell'elettricità mondiale. Questo ha due conseguenze. Primo, i modelli sono più potenti e fanno più compiti, quindi si possono costruire più applicazioni. Secondo, addestrarli costa così tanto che solo poche organizzazioni possono farlo, e così nasce il modello come servizio: chiunque può usarli senza costruirli. Quindi la domanda di applicazioni sale e la barriera d'ingresso scende, e l'ingegneria dell'IA, cioè costruire applicazioni su modelli già disponibili, diventa una delle discipline in più rapida crescita. Il capitolo poi presenta i modelli di base, i casi d'uso, la pianificazione e lo stack dell'IA.",
+  "domande": [
+   {
+    "d": "Quali sono le due conseguenze della scala dei modelli?",
+    "r": "Modelli più potenti che svolgono più compiti (più applicazioni) e costi di addestramento così alti che solo poche organizzazioni possono farlo, da cui il «model as a service»."
+   },
+   {
+    "d": "L'IA nelle applicazioni è una novità?",
+    "r": "No: l'IA era già alla base di raccomandazioni, rilevamento frodi e previsione dei licenziamenti. La novità sono i modelli su larga scala e facilmente disponibili."
+   },
+   {
+    "d": "Come definisce il libro l'ingegneria dell'IA?",
+    "r": "Il processo di costruzione di applicazioni sulla base di modelli facilmente disponibili."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-base-ingegneria",
+    "dich": false,
+    "perche": "il model as a service torna come Fattore 3 (bassa barriera d'ingresso)"
+   },
+   {
+    "id": "c1-riepilogo",
+    "dich": false,
+    "perche": "il riepilogo riprende lo stesso percorso"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-ascesa",
+  "cap": 1,
+  "p": "1",
+  "liv": "H1",
+  "padre": null,
+  "titolo": "L'ascesa dell'ingegneria dell'intelligenza artificiale",
+  "cos": "La prima grande sezione: ricostruisce la catena modelli linguistici → grandi modelli linguistici → modelli di base → ingegneria dell'IA.",
+  "punti": [
+   "I modelli di base nascono dagli LLM, che a loro volta nascono da semplici modelli linguistici.",
+   "ChatGPT e GitHub Copilot sembrano nati dal nulla, ma sono il culmine di decenni di progressi; i primi modelli linguistici risalgono agli anni Cinquanta.",
+   "Tre passaggi (le tre sottosezioni): dai modelli linguistici agli LLM grazie all'auto-supervisione; dagli LLM ai modelli di base grazie alla multimodalità; dai modelli di base all'ingegneria dell'IA grazie a tre fattori.",
+   "Chiude con il box sul perché del termine «IA Engineering»."
+  ],
+  "dettagli": [
+   {
+    "t": "Origine dei modelli di base.",
+    "q": "I modelli di base sono nati da modelli linguistici di grandi dimensioni che, a loro volta, sono nati come semplici modelli linguistici.",
+    "p": 1
+   },
+   {
+    "t": "Primi modelli linguistici: anni Cinquanta.",
+    "q": "con i primi modelli linguistici emersi negli anni Cinquanta",
+    "p": 1
+   },
+   {
+    "t": "Esempi di applicazioni «apparentemente nate dal nulla».",
+    "q": "Sebbene applicazioni come ChatGPT e GitHub’s Copilot possano sembrare nate dal nulla",
+    "p": 1
+   }
+  ],
+  "risposta": "Questa sezione racconta come si è arrivati all'ingegneria dell'IA. L'idea centrale è una catena: i modelli di base nascono dai grandi modelli linguistici, che a loro volta nascono da semplici modelli linguistici. Prodotti come ChatGPT o GitHub Copilot sembrano nati dal nulla, ma sono il risultato di decenni di progressi, perché i primi modelli linguistici risalgono agli anni Cinquanta. La sezione segue tre passaggi: prima i modelli linguistici diventano grandi grazie all'auto-supervisione; poi si aprono ad altre modalità, come le immagini, e diventano modelli di base; infine la disponibilità di questi modelli fa nascere l'ingegneria dell'IA, spinta da tre fattori. Chiude un box che spiega perché l'autore usa proprio il termine IA Engineering.",
+  "domande": [
+   {
+    "d": "Quali sono i tre passaggi della sezione?",
+    "r": "Dai modelli linguistici agli LLM; dagli LLM ai modelli di base; dai modelli di base all'ingegneria dell'IA."
+   },
+   {
+    "d": "Da quando esistono i modelli linguistici secondo il testo?",
+    "r": "I primi sono emersi negli anni Cinquanta."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-llm",
+    "dich": true,
+    "perche": "prima sottosezione"
+   },
+   {
+    "id": "c1-llm-base",
+    "dich": true,
+    "perche": "seconda sottosezione"
+   },
+   {
+    "id": "c1-base-ingegneria",
+    "dich": true,
+    "perche": "terza sottosezione"
+   },
+   {
+    "id": "c1-box-termine",
+    "dich": true,
+    "perche": "box finale della sezione"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-llm",
+  "cap": 1,
+  "p": "1",
+  "liv": "H2",
+  "padre": "c1-ascesa",
+  "titolo": "Dai modelli linguistici ai grandi modelli linguistici",
+  "cos": "Sottosezione che spiega cos'è un modello linguistico e perché l'auto-supervisione gli ha permesso di raggiungere le dimensioni attuali.",
+  "punti": [
+   "I modelli linguistici esistono da tempo, ma solo grazie all'auto-supervisione hanno raggiunto le dimensioni attuali.",
+   "Contiene due parti: «Modelli linguistici» e «Auto-supervisione».",
+   "Chiude con la domanda: perché i modelli più grandi hanno bisogno di più dati?"
+  ],
+  "dettagli": [
+   {
+    "t": "Tesi della sottosezione.",
+    "q": "I modelli linguistici esistono da tempo, ma solo grazie all’auto-supervisione hanno potuto raggiungere le dimensioni attuali",
+    "p": 1
+   }
+  ],
+  "risposta": "Questa sottosezione spiega il primo passaggio, cioè come si passa dai modelli linguistici ai grandi modelli linguistici, gli LLM. La tesi è semplice: i modelli linguistici esistono da molto tempo, ma sono diventati così grandi solo grazie all'auto-supervisione. Per spiegarlo, il testo prima definisce il modello linguistico: un modello che codifica informazioni statistiche su una lingua, lavora con i token e prevede il token successivo o quello mancante. Poi spiega l'auto-supervisione: il modello ricava le etichette dai dati stessi, quindi non serve etichettare a mano e si può addestrare su enormi quantità di testo. È proprio questo che permette di scalare fino agli LLM.",
+  "domande": [
+   {
+    "d": "Qual è la causa principale della crescita dei modelli linguistici?",
+    "r": "L'auto-supervisione, che elimina il collo di bottiglia dell'etichettatura dei dati."
+   },
+   {
+    "d": "Quali parti contiene la sottosezione?",
+    "r": "Modelli linguistici e Auto-supervisione."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-modelli-linguistici",
+    "dich": true,
+    "perche": "sottoparte"
+   },
+   {
+    "id": "c1-autosupervisione",
+    "dich": true,
+    "perche": "sottoparte"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-modelli-linguistici",
+  "cap": 1,
+  "p": "2-4",
+  "liv": "H3",
+  "padre": "c1-llm",
+  "titolo": "Modelli linguistici",
+  "cos": "Un modello linguistico codifica informazioni statistiche su una o più lingue: dice quanto è probabile che una parola appaia in un certo contesto. La sua unità di base è il token.",
+  "punti": [
+   "Esempio: dato «Il mio colore preferito è __», un modello per l'inglese dovrebbe prevedere «blu» più spesso di «auto».",
+   "La natura statistica delle lingue è nota da secoli: Sherlock Holmes (1905) e Claude Shannon (1951).",
+   "Token: carattere, parola o parte di parola; tokenizzazione = scomposizione del testo in token; vocabolario = insieme dei token del modello.",
+   "Due tipi: mascherato (riempie i vuoti usando il contesto prima e dopo, es. BERT) e autoregressivo (prevede il token successivo usando solo i precedenti).",
+   "Gli output sono aperti: con un vocabolario finito si generano infiniti output; un modello così è «generativo», da cui IA generativa.",
+   "Il modello linguistico è una «macchina di completamento»: molti compiti (traduzione, riassunto, spam) si possono formulare come completamento, ma completare non è conversare."
+  ],
+  "dettagli": [
+   {
+    "t": "Racconto di Sherlock Holmes del 1905: la lettera più comune in inglese è la E.",
+    "q": "Nel racconto del 1905 “L’avventura degli uomini che ballano”",
+    "p": 2
+   },
+   {
+    "t": "Claude Shannon, 1951: «Prediction and Entropy of Printed English»; concetti come l'entropia.",
+    "q": "Il suo lavoro su come modellare l’inglese fu pubblicato nel 1951",
+    "p": 2
+   },
+   {
+    "t": "GPT-4 divide la frase di esempio in nove token (Figura 1-1); «can't» diventa can e 't.",
+    "q": "in nove token, come mostrato in Figure 1-1",
+    "p": 2
+   },
+   {
+    "t": "Per GPT-4 un token medio è circa ¾ di una parola: 100 token ≈ 75 parole.",
+    "q": "100 token corrispondono a circa 75 parole",
+    "p": 2
+   },
+   {
+    "t": "Vocabolari: Mixtral 8x7B 32.000; GPT-4 100.256.",
+    "q": "Il modello Mixtral 8x7B ha un vocabolario di 32.000 parole. Il vocabolario del GPT-4 è di 100.256.",
+    "p": 2
+   },
+   {
+    "t": "Esempio di modello mascherato: BERT (Devlin et al., 2018).",
+    "q": "dalle rappresentazioni bidirezionali dei trasformatori (BERT)(Devlin et al., 2018)",
+    "p": 3
+   },
+   {
+    "t": "Esempio di completamento: «Essere o non essere» → «, questo è il dilemma.»",
+    "q": "Completamento (dal modello linguistico): \", questo è il dilemma.\"",
+    "p": 3
+   },
+   {
+    "t": "Completamento come classificatore di spam.",
+    "q": "trasformando il modello linguistico in un classificatore di spam",
+    "p": 4
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "I due tipi principali di modelli linguistici",
+    "p": 2,
+    "voci": [
+     "Mascherato: prevede i token mancanti in qualsiasi punto, usando il contesto prima e dopo (es. BERT).",
+     "Autoregressivo: prevede il token successivo usando solo i token precedenti; preferito per la generazione di testo."
+    ]
+   }
+  ],
+  "risposta": "Un modello linguistico codifica informazioni statistiche su una lingua: in pratica sa quanto è probabile una parola in un certo contesto, per esempio che dopo «il mio colore preferito è» venga «blu» più che «auto». L'idea è antica: già Sherlock Holmes nel 1905 e Claude Shannon nel 1951 usavano la statistica dell'inglese. L'unità di base è il token, che può essere un carattere, una parola o un pezzo di parola: per GPT-4, cento token sono circa settantacinque parole. Ci sono due tipi: il modello mascherato, come BERT, che riempie i vuoti guardando prima e dopo, e quello autoregressivo, che prevede il token successivo e quindi genera testo. Gli output sono aperti, per questo si parla di IA generativa, e il modello si può vedere come una macchina di completamento.",
+  "domande": [
+   {
+    "d": "Che differenza c'è tra modello mascherato e autoregressivo?",
+    "r": "Il mascherato prevede token mancanti usando il contesto prima e dopo (utile per compiti non generativi come sentiment, classificazione, debug del codice); l'autoregressivo prevede il successivo usando solo i precedenti ed è il preferito per generare testo."
+   },
+   {
+    "d": "Perché si parla di IA «generativa»?",
+    "r": "Perché gli output dei modelli linguistici sono aperti: con un vocabolario finito possono costruire infiniti output; un modello che genera output aperti si dice generativo."
+   },
+   {
+    "d": "Il completamento è la stessa cosa di una conversazione?",
+    "r": "No: una macchina di completamento potrebbe rispondere a una domanda aggiungendo un'altra domanda. Far rispondere il modello in modo appropriato è compito del post-addestramento."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-nota-token",
+    "dich": true,
+    "perche": "box sul perché dei token"
+   },
+   {
+    "id": "c1-nota-autoregressivo",
+    "dich": true,
+    "perche": "box: nel libro «modello linguistico» = autoregressivo"
+   },
+   {
+    "id": "c1-voce-mascherato",
+    "dich": true,
+    "perche": "voce dell'elenco"
+   },
+   {
+    "id": "c1-voce-autoregressivo",
+    "dich": true,
+    "perche": "voce dell'elenco"
+   },
+   {
+    "id": "c1-ottimizzazione-inferenza",
+    "dich": false,
+    "perche": "la generazione sequenziale dei modelli autoregressivi crea il problema della latenza"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-nota-token",
+  "cap": 1,
+  "p": "2",
+  "liv": "NOTA",
+  "padre": "c1-modelli-linguistici",
+  "titolo": "Box NOTE (senza titolo): perché il token come unità invece della parola o del carattere",
+  "cos": "Box senza titolo nel testo (etichetta NOTE). Spiega le tre ragioni per cui i modelli linguistici usano il token invece della parola o del carattere.",
+  "punti": [
+   "Ragione 1: rispetto ai caratteri, i token scompongono le parole in componenti significative («cooking» → «cook» + «ing»).",
+   "Ragione 2: ci sono meno token unici che parole uniche, quindi il vocabolario è più piccolo e il modello più efficiente.",
+   "Ragione 3: i token aiutano con le parole sconosciute («chatgpting» → «chatgpt» + «ing»).",
+   "Sintesi: meno unità delle parole, ma più significato dei singoli caratteri."
+  ],
+  "dettagli": [
+   {
+    "t": "Le ragioni sono tre.",
+    "q": "Le ragioni principali sono tre",
+    "p": 2
+   },
+   {
+    "t": "Esempio di parola inventata.",
+    "q": "una parola inventata come “chatgpting”",
+    "p": 2
+   },
+   {
+    "t": "Sintesi del vantaggio.",
+    "q": "avere meno unità rispetto alle parole, pur mantenendo un significato maggiore rispetto ai singoli caratteri",
+    "p": 2
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "Le 3 ragioni per usare i token",
+    "p": 2,
+    "voci": [
+     "Scompongono le parole in componenti con significato (cook + ing).",
+     "Meno token unici che parole uniche: vocabolario più piccolo, modello più efficiente.",
+     "Gestiscono parole sconosciute (chatgpt + ing)."
+    ]
+   }
+  ],
+  "risposta": "Questo box risponde a una domanda: perché i modelli usano i token e non le parole o i caratteri? Le ragioni sono tre. Primo, rispetto ai caratteri, i token spezzano le parole in parti con un significato, come «cooking» in «cook» e «ing». Secondo, ci sono meno token unici che parole uniche, quindi il vocabolario è più piccolo e il modello più efficiente. Terzo, i token aiutano con le parole sconosciute: una parola inventata come «chatgpting» diventa «chatgpt» più «ing». In sintesi, il token è un compromesso: meno unità delle parole, ma più significato dei caratteri.",
+  "domande": [
+   {
+    "d": "Fai un esempio di parola sconosciuta gestita con i token.",
+    "r": "«chatgpting» può essere suddivisa in «chatgpt» e «ing», e il modello ne capisce la struttura."
+   },
+   {
+    "d": "Perché un vocabolario più piccolo è un vantaggio?",
+    "r": "Perché rende il modello più efficiente (il testo rimanda al capitolo 2)."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-modelli-linguistici",
+    "dich": true,
+    "perche": "box dentro questa sezione"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-voce-mascherato",
+  "cap": 1,
+  "p": "2-3",
+  "liv": "VOCE",
+  "padre": "c1-modelli-linguistici",
+  "titolo": "Modello linguistico mascherato",
+  "cos": "Voce dell'elenco sui tipi di modelli linguistici: un modello addestrato a prevedere i token mancanti in qualsiasi punto di una sequenza, usando il contesto sia prima sia dopo.",
+  "punti": [
+   "In sostanza è addestrato a «riempire i vuoti».",
+   "Esempio: «Il mio __ preferito è il blu» → «colore».",
+   "Esempio noto: BERT.",
+   "Usi: compiti non generativi (sentiment, classificazione dei testi) e compiti che richiedono il contesto generale, come il debug del codice."
+  ],
+  "dettagli": [
+   {
+    "t": "Esempio di BERT.",
+    "q": "Un noto esempio di modello linguistico mascherato è rappresentato",
+    "p": 3
+   },
+   {
+    "t": "Uso nel debug del codice.",
+    "q": "come il debug del codice, dove un modello deve comprendere sia il codice precedente che quello successivo",
+    "p": 3
+   }
+  ],
+  "risposta": "Il modello linguistico mascherato è addestrato a prevedere i token che mancano in qualsiasi punto di una frase, usando il contesto sia prima sia dopo: in pratica riempie i vuoti. Per esempio, in «Il mio __ preferito è il blu» deve capire che manca «colore». L'esempio classico è BERT. Oggi si usa soprattutto per compiti non generativi, come l'analisi del sentiment e la classificazione dei testi, ma anche per il debug del codice, dove bisogna guardare sia il codice prima sia quello dopo.",
+  "domande": [
+   {
+    "d": "Qual è un esempio famoso di modello mascherato?",
+    "r": "BERT (Devlin et al., 2018)."
+   },
+   {
+    "d": "Perché è utile per il debug del codice?",
+    "r": "Perché il modello deve comprendere sia il codice precedente sia quello successivo per identificare gli errori."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-voce-autoregressivo",
+    "dich": true,
+    "perche": "l'altro tipo dell'elenco"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-voce-autoregressivo",
+  "cap": 1,
+  "p": "3",
+  "liv": "VOCE",
+  "padre": "c1-modelli-linguistici",
+  "titolo": "Modello linguistico autoregressivo",
+  "cos": "Voce dell'elenco sui tipi di modelli linguistici: un modello addestrato a prevedere il token successivo usando solo i token precedenti.",
+  "punti": [
+   "Prevede ciò che viene dopo in «Il mio colore preferito è __».",
+   "Può generare continuamente un token dopo l'altro.",
+   "È il modello preferito per generare testo, quindi molto più popolare del mascherato.",
+   "Nel libro, «modello linguistico» significa modello autoregressivo, salvo indicazione contraria."
+  ],
+  "dettagli": [
+   {
+    "t": "Definizione.",
+    "q": "viene addestrato per prevedere il token successivo in una sequenza, utilizzando solo i token",
+    "p": 3
+   },
+   {
+    "t": "Perché è più popolare.",
+    "q": "Oggi i modelli linguistici autoregressivi sono i modelli preferiti per la generazione di testi",
+    "p": 3
+   }
+  ],
+  "risposta": "Il modello linguistico autoregressivo è addestrato a prevedere il token successivo di una sequenza, guardando solo i token che vengono prima. Per esempio, dato «Il mio colore preferito è», prevede cosa viene dopo. Siccome può generare un token dopo l'altro senza fermarsi, è il modello preferito per generare testo, e per questo oggi è molto più diffuso del modello mascherato. Infatti nel libro, quando si dice «modello linguistico», si intende un modello autoregressivo.",
+  "domande": [
+   {
+    "d": "Perché l'autoregressivo è più popolare del mascherato?",
+    "r": "Perché può generare continuamente un token dopo l'altro, quindi è il preferito per la generazione di testi."
+   },
+   {
+    "d": "Che legame c'è con la latenza?",
+    "r": "Generando i token in modo sequenziale, output lunghi richiedono più tempo: se un token richiede 10 ms, 100 token richiedono un secondo (p. 31)."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-voce-mascherato",
+    "dich": true,
+    "perche": "l'altro tipo dell'elenco"
+   },
+   {
+    "id": "c1-nota-autoregressivo",
+    "dich": true,
+    "perche": "il box fissa la convenzione del libro"
+   },
+   {
+    "id": "c1-ottimizzazione-inferenza",
+    "dich": true,
+    "perche": "a p. 31 il testo ricorda che i modelli di base sono spesso autoregressivi"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-nota-autoregressivo",
+  "cap": 1,
+  "p": "3",
+  "liv": "NOTA",
+  "padre": "c1-modelli-linguistici",
+  "titolo": "Box NOTE (senza titolo): nel libro «modello linguistico» = modello autoregressivo",
+  "cos": "Box senza titolo nel testo (etichetta NOTE). Fissa una convenzione: nel libro, salvo indicazione esplicita, «modello linguistico» significa modello autoregressivo.",
+  "punti": [
+   "Convenzione del libro: modello linguistico = autoregressivo.",
+   "Subito dopo il box il testo spiega che gli output sono aperti e quindi il modello è «generativo».",
+   "Il modello linguistico come «macchina di completamento»: dato un prompt, cerca di completarlo."
+  ],
+  "dettagli": [
+   {
+    "t": "Testo della convenzione.",
+    "q": "il modello linguistico si riferirà a un modello autoregressivo",
+    "p": 3
+   },
+   {
+    "t": "Definizione di generativo, subito dopo il box.",
+    "q": "Un modello in grado di generare output aperti è detto generativo, da cui il termine IA generativa",
+    "p": 3
+   }
+  ],
+  "risposta": "È una breve nota con una convenzione importante: in tutto il libro, salvo indicazione esplicita, quando si parla di modello linguistico si intende un modello autoregressivo, cioè uno che prevede il token successivo. Ha senso perché sono questi i modelli che generano testo. Subito dopo, il testo aggiunge che gli output dei modelli linguistici sono aperti, quindi infiniti, e che un modello capace di output aperti si chiama generativo: da qui il nome IA generativa.",
+  "domande": [
+   {
+    "d": "Perché il libro adotta questa convenzione?",
+    "r": "Il box non lo spiega; il testo vicino dice che gli autoregressivi sono i preferiti per la generazione di testi e molto più popolari."
+   },
+   {
+    "d": "Cosa significa «macchina di completamento»?",
+    "r": "Dato un testo (prompt), il modello cerca di completarlo; molti compiti possono essere formulati come completamento."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-voce-autoregressivo",
+    "dich": true,
+    "perche": "definisce l'autoregressivo"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-autosupervisione",
+  "cap": 1,
+  "p": "4-5",
+  "liv": "H3",
+  "padre": "c1-llm",
+  "titolo": "Auto-supervisione",
+  "cos": "Metodo di addestramento in cui il modello deduce le etichette dai dati di input invece di richiedere etichette esplicite. È ciò che ha permesso ai modelli linguistici di scalare.",
+  "punti": [
+   "Supervisione = addestrare con dati etichettati, costosi e lenti da ottenere (es. frode / non frode).",
+   "Gli anni 2010 erano basati sulla supervisione: AlexNet (2012), ImageNet, oltre 1 milione di immagini in 1.000 categorie.",
+   "Costo dell'etichettatura: 5 centesimi a immagine → 50.000 dollari per un milione; 1 milione di categorie → 50 milioni di dollari.",
+   "Con l'auto-supervisione ogni sequenza fornisce sia le etichette (token da prevedere) sia i contesti: «Amo il cibo di strada» dà sei campioni (Tabella 1-1).",
+   "<BOS> ed <EOS> segnano inizio e fine sequenza; l'EOS aiuta il modello a sapere quando smettere.",
+   "Il testo è ovunque, quindi i dati sono enormi: i modelli scalano fino agli LLM.",
+   "LLM non è un termine scientifico: la dimensione si misura in parametri (GPT 2018: 117 milioni; GPT-2 2019: 1,5 miliardi; oggi «grande» = 100 miliardi).",
+   "I modelli più grandi hanno più capacità di apprendimento, quindi servono più dati per massimizzarne le prestazioni."
+  ],
+  "dettagli": [
+   {
+    "t": "AlexNet (Krizhevsky et al., 2012) era supervisionato.",
+    "q": "AlexNet (Krizhevsky et al., 2012), era supervisionato",
+    "p": 4
+   },
+   {
+    "t": "Costo stimato: 50.000 dollari per un milione di immagini.",
+    "q": "etichettare un milione di immagini per ImageNet costerebbe 50.000 dollari",
+    "p": 4
+   },
+   {
+    "t": "Per 1 milione di categorie: 50 milioni di dollari.",
+    "q": "il solo costo dell’etichettatura salirebbe a 50",
+    "p": 4
+   },
+   {
+    "t": "Sei campioni di addestramento dalla frase di esempio (Tabella 1-1).",
+    "q": "fornisce sei campioni di addestramento, come mostrato in Table 1-1",
+    "p": 4
+   },
+   {
+    "t": "Il marcatore di fine sequenza.",
+    "q": "Il marcatore di fine sequenza è particolarmente importante perché aiuta i modelli linguistici a sapere quando terminare le loro risposte",
+    "p": 5
+   },
+   {
+    "t": "Parametro: variabile aggiornata durante l'addestramento.",
+    "q": "Un parametro è una variabile all’interno di un modello ML che viene aggiornata durante il processo di addestramento",
+    "p": 5
+   },
+   {
+    "t": "GPT (giugno 2018): 117 milioni di parametri; GPT-2 (febbraio 2019): 1,5 miliardi.",
+    "q": "OpenAI ha introdotto il GPT-2 con 1,5 miliardi di parametri",
+    "p": 5
+   },
+   {
+    "t": "Oggi un modello con 100 miliardi di parametri è considerato grande.",
+    "q": "un modello con 100 miliardi di",
+    "p": 5
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "Tabella 1-1: campioni dalla frase «Amo il cibo di strada»",
+    "p": 5,
+    "voci": [
+     "<BOS> → I",
+     "<BOS>, Io → amo",
+     "… un campione per ogni token successivo …",
+     "<BOS>, Io amo il cibo di strada, . → <EOS>"
+    ]
+   }
+  ],
+  "risposta": "L'auto-supervisione è il motivo per cui i modelli linguistici sono diventati grandi. Con la supervisione classica servono dati etichettati a mano, per esempio transazioni marcate come frode o non frode, e costa molto: etichettare un milione di immagini a cinque centesimi l'una costa cinquantamila dollari. Con l'auto-supervisione, invece, il modello ricava le etichette dai dati stessi: in una frase ogni token è l'etichetta da prevedere e quelli prima sono il contesto, così «Amo il cibo di strada» dà sei esempi di addestramento. Siccome il testo è ovunque, i dati diventano enormi e i modelli possono crescere fino agli LLM. Il testo nota anche che LLM non è un termine scientifico: GPT nel 2018 aveva 117 milioni di parametri, oggi «grande» vuol dire circa 100 miliardi.",
+  "domande": [
+   {
+    "d": "A cosa servono i marcatori <BOS> ed <EOS>?",
+    "r": "Indicano inizio e fine sequenza, permettono di lavorare con sequenze multiple; l'EOS aiuta il modello a sapere quando terminare la risposta."
+   },
+   {
+    "d": "Perché i modelli più grandi hanno bisogno di più dati?",
+    "r": "Perché hanno più capacità di apprendimento e servono più dati per massimizzarne le prestazioni; un modello grande su pochi dati è uno spreco di calcolo."
+   },
+   {
+    "d": "Perché «LLM» non è un termine scientifico?",
+    "r": "Perché non c'è una soglia: ciò che oggi è grande domani può essere piccolo (117 milioni di parametri nel 2018 erano tanti, poi declassati)."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-nota-autosupervisione",
+    "dich": true,
+    "perche": "box sulla differenza con la non supervisione"
+   },
+   {
+    "id": "c1-llm-base",
+    "dich": true,
+    "perche": "l'auto-supervisione funziona anche per i modelli multimodali (CLIP)"
+   },
+   {
+    "id": "c1-ingegneria-dataset",
+    "dich": false,
+    "perche": "il costo dell'annotazione torna come sfida dell'ingegneria dei dataset"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-nota-autosupervisione",
+  "cap": 1,
+  "p": "5",
+  "liv": "NOTA",
+  "padre": "c1-autosupervisione",
+  "titolo": "Box NOTE (senza titolo): auto-supervisione ≠ non supervisione",
+  "cos": "Box senza titolo nel testo (etichetta NOTE). Distingue l'apprendimento auto-supervisionato da quello non supervisionato.",
+  "punti": [
+   "Auto-supervisione: le etichette vengono dedotte dai dati di input.",
+   "Non supervisione: le etichette non servono affatto.",
+   "Quindi l'auto-supervisione usa comunque etichette, ma non richiede di produrle a mano."
+  ],
+  "dettagli": [
+   {
+    "t": "Testo del box.",
+    "q": "L’auto-supervisione differisce dalla non supervisione",
+    "p": 5
+   },
+   {
+    "t": "Non supervisione.",
+    "q": "Nell’apprendimento non supervisionato, invece, non servono affatto le etichette",
+    "p": 5
+   }
+  ],
+  "risposta": "Questo box chiarisce una confusione frequente: auto-supervisione e non supervisione non sono la stessa cosa. Nell'apprendimento auto-supervisionato le etichette ci sono, ma vengono dedotte dai dati di input: nel caso del linguaggio, il token successivo è l'etichetta. Nell'apprendimento non supervisionato, invece, le etichette non servono proprio. Quindi l'auto-supervisione sta a metà: usa etichette come la supervisione, ma non richiede di produrle a mano.",
+  "domande": [
+   {
+    "d": "Nella modellazione linguistica, qual è l'etichetta?",
+    "r": "Il token da prevedere; il contesto sono i token precedenti."
+   },
+   {
+    "d": "Quale delle due usa etichette?",
+    "r": "L'auto-supervisione (dedotte dai dati); la non supervisione non usa etichette."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-autosupervisione",
+    "dich": true,
+    "perche": "box dentro questa sezione"
+   }
+  ],
+  "aggiunte": [
+   "L'espressione «sta a metà» è una mia sintesi, non del testo."
+  ]
+ },
+ {
+  "id": "c1-llm-base",
+  "cap": 1,
+  "p": "5-9",
+  "liv": "H2",
+  "padre": "c1-ascesa",
+  "titolo": "Dai modelli linguistici di grandi dimensioni ai modelli di base",
+  "cos": "Sottosezione su come i modelli linguistici, limitati al testo, si estendono ad altre modalità (immagini, video…) e diventano modelli di base, cioè modelli generali adattabili a molti compiti.",
+  "punti": [
+   "I modelli linguistici sono limitati al testo; per operare nel mondo reale servono altre modalità.",
+   "GPT-4V e Claude 3 comprendono immagini e testo; altri anche video, oggetti 3D, strutture proteiche.",
+   "«Di base» indica sia l'importanza nelle applicazioni sia la possibilità di svilupparli per esigenze diverse.",
+   "Svolta rispetto alla ricerca divisa per modalità (NLP solo testo, computer vision solo visione, audio per STT e TTS).",
+   "Modello multimodale = lavora con più modalità; se generativo è un LMM.",
+   "L'auto-supervisione funziona anche qui: CLIP addestrato con 400 milioni di coppie (immagine, testo) trovate su internet.",
+   "Passaggio da modelli specifici per un compito a modelli di uso generale (benchmark Super-NaturalInstructions, Figura 1-4).",
+   "Tre tecniche per adattare un modello: prompt engineering, RAG, perfezionamento (finetuning).",
+   "Adattare un modello esistente è molto più facile che costruirne uno da zero; resta la classica domanda «compra o costruisci»."
+  ],
+  "dettagli": [
+   {
+    "t": "GPT-4V e Claude 3 capiscono immagini e testi.",
+    "q": "GPT-4V e Claude 3 sono in grado di comprendere immagini e testi",
+    "p": 5
+   },
+   {
+    "t": "Il significato di «di base».",
+    "q": "Il termine di base indica sia l’importanza di questi modelli nelle applicazioni di IA",
+    "p": 6
+   },
+   {
+    "t": "LMM: grande modello multimodale.",
+    "q": "Un modello multimodale generativo è anche chiamato grande modello multimodale (LMM)",
+    "p": 6
+   },
+   {
+    "t": "CLIP: 400 milioni di coppie, 400 volte ImageNet.",
+    "q": "Sono riusciti a generare un dataset di 400 milioni di coppie (immagine, testo), 400 volte più grande di ImageNet",
+    "p": 6
+   },
+   {
+    "t": "Supervisione del linguaggio naturale: variante dell'auto-supervisione usata da OpenAI per CLIP.",
+    "q": "una variante dell’auto-supervisione chiamata supervisione del",
+    "p": 6
+   },
+   {
+    "t": "RAG: generazione aumentata dal reperimento.",
+    "q": "è chiamato generazione aumentata dal reperimento (RAG)",
+    "p": 8
+   },
+   {
+    "t": "Dieci esempi e un weekend contro un milione di esempi e sei mesi.",
+    "q": "dieci esempi e un weekend contro un milione di esempi e sei mesi",
+    "p": 8
+   },
+   {
+    "t": "I modelli specifici restano vantaggiosi: più piccoli, veloci ed economici.",
+    "q": "possono essere molto più piccoli e quindi più veloci ed economici da usare",
+    "p": 8
+   },
+   {
+    "t": "Compra o costruisci.",
+    "q": "la classica domanda “compra o costruisci”",
+    "p": 9
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "Tre tecniche comuni per adattare un modello",
+    "p": 8,
+    "voci": [
+     "Prompt engineering: istruzioni dettagliate con esempi.",
+     "RAG: collegare il modello a un database (es. recensioni dei clienti).",
+     "Perfezionamento/ottimizzazione: addestrare ulteriormente su dati di alta qualità."
+    ]
+   }
+  ],
+  "risposta": "Qui si spiega il secondo passaggio: dagli LLM ai modelli di base. I modelli linguistici lavorano solo sul testo, ma noi percepiamo il mondo anche con la vista e l'udito. Per questo i modelli sono stati estesi ad altre modalità: GPT-4V e Claude 3, per esempio, capiscono immagini e testo. Un modello così si chiama multimodale e, se è generativo, LMM. È una svolta, perché prima la ricerca era divisa per modalità. L'auto-supervisione funziona anche qui: OpenAI ha addestrato CLIP su 400 milioni di coppie immagine-testo prese da internet. I modelli di base sono di uso generale e si adattano con tre tecniche: prompt engineering, RAG e perfezionamento. Adattare costa molto meno che costruire da zero, per esempio dieci esempi e un weekend contro un milione di esempi e sei mesi.",
+  "domande": [
+   {
+    "d": "Quali sono le tre tecniche per adattare un modello di base?",
+    "r": "Prompt engineering, RAG (generazione aumentata dal reperimento) e perfezionamento/ottimizzazione (finetuning)."
+   },
+   {
+    "d": "Come è stato addestrato CLIP senza etichette manuali?",
+    "r": "Con la supervisione del linguaggio naturale: coppie (immagine, testo) che coesistevano su internet, 400 milioni, 400 volte ImageNet."
+   },
+   {
+    "d": "Ci sono ancora vantaggi nei modelli specifici per un compito?",
+    "r": "Sì: possono essere molto più piccoli, quindi più veloci ed economici da usare."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-nota-modelli-base",
+    "dich": true,
+    "perche": "box sul termine e su CLIP"
+   },
+   {
+    "id": "c1-autosupervisione",
+    "dich": true,
+    "perche": "l'auto-supervisione si estende ai multimodali"
+   },
+   {
+    "id": "c1-ml-confronto",
+    "dich": false,
+    "perche": "le tecniche di adattamento (prompt vs ottimizzazione) sono riprese lì"
+   },
+   {
+    "id": "c1-prompt",
+    "dich": false,
+    "perche": "prompt engineering"
+   }
+  ],
+  "aggiunte": [
+   "«Finetuning» è il termine inglese corrente per il perfezionamento/ottimizzazione: nel testo italiano non compare, l'ho aggiunto io."
+  ]
+ },
+ {
+  "id": "c1-nota-modelli-base",
+  "cap": 1,
+  "p": "6",
+  "liv": "NOTA",
+  "padre": "c1-llm-base",
+  "titolo": "Box NOTE (senza titolo): il termine «modelli di base»; CLIP non è generativo",
+  "cos": "Box senza titolo nel testo (etichetta NOTE). Definisce l'uso del termine nel libro e precisa che CLIP è un modello di embedding, non generativo.",
+  "punti": [
+   "Nel libro «modelli di base» indica sia i grandi modelli linguistici sia i grandi modelli multimodali.",
+   "CLIP non è generativo: non è addestrato a produrre output aperti.",
+   "CLIP è un modello di embedding: produce embedding congiunti di testi e immagini.",
+   "Embedding = vettori che mirano a catturare il significato dei dati originali.",
+   "I modelli di embedding multimodali come CLIP sono le fondamenta di modelli generativi multimodali come Flamingo, LLaVA e Gemini (prima Bard)."
+  ],
+  "dettagli": [
+   {
+    "t": "CLIP non è generativo.",
+    "q": "Si noti che CLIP non è un modello generativo",
+    "p": 6
+   },
+   {
+    "t": "Embedding come vettori di significato.",
+    "q": "puoi pensare agli embeddings come a vettori che mirano a catturare i significati dei dati originali",
+    "p": 6
+   },
+   {
+    "t": "Modelli generativi multimodali costruiti su queste fondamenta.",
+    "q": "come Flamingo, LLaVA e Gemini (precedentemente",
+    "p": 6
+   }
+  ],
+  "risposta": "Questo box fa due precisazioni. La prima è terminologica: nel libro «modelli di base» indica sia i grandi modelli linguistici sia i grandi modelli multimodali. La seconda riguarda CLIP, citato poco prima: CLIP non è un modello generativo, perché non produce output aperti. È un modello di embedding, cioè produce vettori che cercano di catturare il significato di testi e immagini nello stesso spazio. Però è importante, perché modelli di embedding multimodali come CLIP sono le fondamenta dei modelli generativi multimodali come Flamingo, LLaVA e Gemini, che prima si chiamava Bard.",
+  "domande": [
+   {
+    "d": "Cos'è un embedding secondo il testo?",
+    "r": "Un vettore che mira a catturare il significato dei dati originali."
+   },
+   {
+    "d": "Quali modelli generativi poggiano su modelli come CLIP?",
+    "r": "Flamingo, LLaVA e Gemini (precedentemente Bard)."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-llm-base",
+    "dich": true,
+    "perche": "box dentro questa sezione"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-base-ingegneria",
+  "cap": 1,
+  "p": "9-11",
+  "liv": "H2",
+  "padre": "c1-ascesa",
+  "titolo": "Dai modelli di base all'ingegneria dell'intelligenza artificiale",
+  "cos": "Sottosezione che definisce l'ingegneria dell'IA (costruire applicazioni su modelli di base) e spiega i tre fattori che ne hanno causato la rapida crescita.",
+  "punti": [
+   "Ingegneria ML tradizionale (o MLOps) = sviluppare modelli; ingegneria dell'IA = sfruttare quelli esistenti.",
+   "Fattore 1: capacità di IA per scopi generali.",
+   "Fattore 2: aumento degli investimenti nell'IA.",
+   "Fattore 3: bassa barriera d'ingresso (model as a service, API, poco codice, linguaggio naturale).",
+   "Solo grandi aziende, governi e startup ben finanziate possono sviluppare modelli di base; per la maggior parte delle persone l'opportunità è adattarli (Sam Altman, settembre 2022).",
+   "Strumenti open source di ingegneria IA (AutoGPT, Stable Diffusion web UI, LangChain, Ollama) hanno superato Bitcoin in stelle su GitHub in due anni (Figura 1-6).",
+   "LinkedIn, agosto 2023: termini come «Generative IA» o «Prompt Engineering» nei profili +75% al mese."
+  ],
+  "dettagli": [
+   {
+    "t": "Definizione.",
+    "q": "si riferisce al processo di costruzione di applicazioni sulla base di modelli di base",
+    "p": 9
+   },
+   {
+    "t": "Chi può sviluppare modelli di base.",
+    "q": "le grandi aziende (Google, Meta,",
+    "p": 10
+   },
+   {
+    "t": "Sam Altman, settembre 2022.",
+    "q": "In un’intervista del settembre 2022, Sam Altman, CEO di OpenAI",
+    "p": 10
+   },
+   {
+    "t": "Quattro strumenti open source con più stelle di Bitcoin.",
+    "q": "In soli due anni, quattro strumenti open source per l’ingegneria",
+    "p": 10
+   },
+   {
+    "t": "Aumento del 75% al mese su LinkedIn.",
+    "q": "è aumentato in media del 75% ogni mese",
+    "p": 11
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "I 3 fattori della crescita dell'ingegneria dell'IA",
+    "p": 9,
+    "voci": [
+     "Fattore 1: capacità di IA per scopi generali.",
+     "Fattore 2: aumento degli investimenti nell'IA.",
+     "Fattore 3: bassa barriera d'ingresso per la creazione di applicazioni di IA."
+    ]
+   }
+  ],
+  "risposta": "Questa sottosezione definisce l'ingegneria dell'IA: costruire applicazioni sulla base di modelli di base. La differenza con l'ingegneria ML tradizionale, o MLOps, è che quella sviluppa modelli, mentre l'ingegneria dell'IA sfrutta modelli già esistenti. Il testo indica tre fattori che ne spiegano la crescita. Primo, le capacità generali dei modelli, che rendono possibili nuove applicazioni. Secondo, l'aumento degli investimenti dopo ChatGPT. Terzo, la bassa barriera d'ingresso: con il model as a service basta chiamare un'API, l'IA scrive il codice e si lavora in linguaggio naturale. Solo pochi possono creare modelli di base, ma tutti possono adattarli, come ha detto Sam Altman nel 2022. Infatti strumenti come LangChain e Ollama hanno superato Bitcoin per stelle su GitHub.",
+  "domande": [
+   {
+    "d": "Qual è la differenza tra ingegneria ML tradizionale e ingegneria dell'IA?",
+    "r": "L'ingegneria ML prevede lo sviluppo di modelli ML; l'ingegneria dell'IA sfrutta modelli esistenti."
+   },
+   {
+    "d": "Chi può sviluppare modelli di base secondo il testo?",
+    "r": "Grandi aziende (Google, Meta, Microsoft, Baidu, Tencent), governi (Giappone, Emirati Arabi Uniti) e startup ben finanziate (OpenAI, Anthropic, Mistral)."
+   },
+   {
+    "d": "Quali strumenti open source hanno superato Bitcoin in stelle?",
+    "r": "AutoGPT, Stable Diffusion web UI, LangChain, Ollama."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-voce-fattore1",
+    "dich": true,
+    "perche": "voce dell'elenco"
+   },
+   {
+    "id": "c1-voce-fattore2",
+    "dich": true,
+    "perche": "voce dell'elenco"
+   },
+   {
+    "id": "c1-voce-fattore3",
+    "dich": true,
+    "perche": "voce dell'elenco"
+   },
+   {
+    "id": "c1-box-termine",
+    "dich": true,
+    "perche": "il box segue e giustifica il nome"
+   },
+   {
+    "id": "c1-ml-confronto",
+    "dich": false,
+    "perche": "il confronto IA/ML viene approfondito nello stack"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-voce-fattore1",
+  "cap": 1,
+  "p": "9",
+  "liv": "VOCE",
+  "padre": "c1-base-ingegneria",
+  "titolo": "Fattore 1: Capacità di IA per scopi generali",
+  "cos": "Primo fattore della crescita dell'ingegneria dell'IA: i modelli di base svolgono meglio i compiti esistenti e anche più attività, rendendo possibili applicazioni nuove.",
+  "punti": [
+   "Applicazioni ritenute impossibili sono ora possibili; ne emergono di nuove.",
+   "Più aspetti della vita coperti → più utenti e più domanda di applicazioni.",
+   "L'IA scrive bene come gli umani: può (parzialmente) automatizzare ogni attività che richiede comunicazione.",
+   "Esempi: e-mail, assistenza clienti, contratti; immagini e video; sintesi di dati di addestramento e scrittura di codice."
+  ],
+  "dettagli": [
+   {
+    "t": "Più attività, non solo migliori.",
+    "q": "Sono potenti anche perché possono svolgere più attività",
+    "p": 9
+   },
+   {
+    "t": "Comunicazione: praticamente tutto.",
+    "q": "ogni attività che richiede la comunicazione, cioè praticamente tutto",
+    "p": 9
+   }
+  ],
+  "risposta": "Il primo fattore sono le capacità generali dei modelli di base. Non solo fanno meglio i compiti che già esistevano, ma ne fanno molti di più, quindi applicazioni ritenute impossibili diventano possibili e ne nascono di nuove. Siccome l'IA ormai scrive bene quanto una persona, può automatizzare in tutto o in parte ogni attività che richiede comunicazione, cioè praticamente tutto: e-mail, assistenza clienti, spiegazione di contratti, ma anche immagini e video. Questo amplia gli utenti e la domanda di applicazioni.",
+  "domande": [
+   {
+    "d": "Perché la capacità di scrivere è così importante?",
+    "r": "Perché permette di automatizzare ogni attività che richiede comunicazione, «cioè praticamente tutto»."
+   },
+   {
+    "d": "Che effetto ha questo fattore sul mercato?",
+    "r": "Aumenta notevolmente sia la base di utenti sia la domanda di applicazioni di IA."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-voce-fattore2",
+    "dich": true,
+    "perche": "fattore successivo"
+   },
+   {
+    "id": "c1-casi-uso",
+    "dich": false,
+    "perche": "i casi d'uso mostrano in concreto queste capacità"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-voce-fattore2",
+  "cap": 1,
+  "p": "9-10",
+  "liv": "VOCE",
+  "padre": "c1-base-ingegneria",
+  "titolo": "Fattore 2: Aumento degli investimenti nell'IA",
+  "cos": "Secondo fattore: dopo il successo di ChatGPT gli investimenti nell'IA sono aumentati fortemente, perché le applicazioni costano meno e arrivano prima sul mercato.",
+  "punti": [
+   "Scribd: costo stimato dell'IA sceso di due ordini di grandezza da aprile 2022 ad aprile 2023 (Matt Ross).",
+   "Goldman Sachs: investimenti fino a 100 miliardi di dollari negli USA e 200 miliardi nel mondo entro il 2025.",
+   "FactSet: una società su tre dell'S&P 500 ha citato l'IA nelle earning call del Q2 2023, tre volte l'anno precedente (Figura 1-5).",
+   "WallStreetZen: chi cita l'IA ha visto il titolo salire in media del 4,6% contro il 2,4%; non è chiaro se sia causalità o correlazione."
+  ],
+  "dettagli": [
+   {
+    "t": "Scribd.",
+    "q": "è sceso di",
+    "p": 9
+   },
+   {
+    "t": "Goldman Sachs Research.",
+    "q": "potrebbero raggiungere i 100 miliardi di dollari negli Stati Uniti",
+    "p": 9
+   },
+   {
+    "t": "FactSet.",
+    "q": "una società su tre dell’S&P 500 ha menzionato l’IA",
+    "p": 9
+   },
+   {
+    "t": "WallStreetZen: 4,6% contro 2,4%.",
+    "q": "un aumento medio del 4,6% rispetto al 2,4%",
+    "p": 10
+   }
+  ],
+  "risposta": "Il secondo fattore è l'aumento degli investimenti. Il successo di ChatGPT ha spinto venture capitalist e aziende a investire, anche perché le applicazioni di IA costano meno e arrivano prima sul mercato. Il testo dà alcuni numeri: per Scribd il costo dell'IA è sceso di due ordini di grandezza in un anno; Goldman Sachs stima cento miliardi di dollari di investimenti negli Stati Uniti e duecento nel mondo entro il 2025; nel secondo trimestre del 2023 una società su tre dell'S&P 500 ha citato l'IA. Le aziende che la citano hanno visto le azioni salire del 4,6% contro il 2,4%, ma non è chiaro se sia causa o correlazione.",
+  "domande": [
+   {
+    "d": "Cosa ha rilevato FactSet?",
+    "r": "Una società su tre dell'S&P 500 ha menzionato l'IA nelle chiamate agli utili del secondo trimestre 2023, tre volte più dell'anno precedente."
+   },
+   {
+    "d": "Il dato di WallStreetZen dimostra che l'IA fa salire le azioni?",
+    "r": "No: non è chiaro se sia causalità o correlazione (aziende veloci ad adattarsi alle nuove tecnologie)."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-voce-fattore3",
+    "dich": true,
+    "perche": "fattore successivo"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-voce-fattore3",
+  "cap": 1,
+  "p": "10",
+  "liv": "VOCE",
+  "padre": "c1-base-ingegneria",
+  "titolo": "Fattore 3: bassa barriera d'ingresso per la creazione di applicazioni di IA",
+  "cos": "Terzo fattore: con il «model as a service» i modelli sono accessibili tramite API, e l'IA permette di creare applicazioni con pochissimo codice.",
+  "punti": [
+   "Model as a service (diffuso da OpenAI e altri): modelli esposti tramite API, senza infrastruttura propria per ospitarli.",
+   "L'IA scrive il codice per te, anche per chi non ha formazione di ingegneria del software.",
+   "Si lavora con i modelli in linguaggio semplice invece che in un linguaggio di programmazione.",
+   "«Chiunque, e intendo chiunque, può ora sviluppare applicazioni di intelligenza artificiale»."
+  ],
+  "dettagli": [
+   {
+    "t": "Model as a service tramite API.",
+    "q": "i modelli sono esposti tramite API che ricevono le query degli utenti e restituiscono i risultati",
+    "p": 10
+   },
+   {
+    "t": "Chiunque può sviluppare.",
+    "q": "Chiunque, e intendo chiunque, può ora sviluppare applicazioni",
+    "p": 10
+   }
+  ],
+  "risposta": "Il terzo fattore è la bassa barriera d'ingresso. Con l'approccio model as a service, diffuso da OpenAI e da altri fornitori, i modelli si usano tramite API: si manda una richiesta e si riceve il risultato, senza dover ospitare il modello. In più si possono creare applicazioni con pochissimo codice, per due motivi: l'IA stessa può scrivere il codice, anche per chi non è un ingegnere, e con i modelli si può lavorare in linguaggio naturale. Per questo l'autore dice che chiunque ormai può sviluppare applicazioni di IA.",
+  "domande": [
+   {
+    "d": "Cosa serve per usare un modello senza API?",
+    "r": "L'infrastruttura per ospitare e servire il modello."
+   },
+   {
+    "d": "Quali sono i due modi in cui l'IA riduce il codice necessario?",
+    "r": "Scrive il codice per te e permette di lavorare in linguaggio semplice invece che in un linguaggio di programmazione."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-intro",
+    "dich": false,
+    "perche": "riprende il model as a service dell'introduzione"
+   },
+   {
+    "id": "c1-difendibilita",
+    "dich": false,
+    "perche": "la bassa barriera è «una benedizione e una maledizione» per la difendibilità"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-box-termine",
+  "cap": 1,
+  "p": "11",
+  "liv": "BOX",
+  "padre": "c1-ascesa",
+  "titolo": "Perché il termine «IA Engineering»?",
+  "titolo_pdf": "PERCHÉ IL TERMINE “IA ENGINEERING”?",
+  "cos": "Box con titolo in cui l'autore spiega perché ha scelto «ingegneria dell'intelligenza artificiale» invece di ML engineering, MLOps, AIOps, LLMOps.",
+  "punti": [
+   "Non «ingegneria ML»: lavorare con i modelli di base differisce per aspetti importanti dal lavorare con i modelli ML tradizionali (rimando a «Ingegneria dell'IA ed ingegneria del ML a confronto»); però ML engineering è un buon termine ombrello per entrambi.",
+   "Non i termini in «-Ops»: ci sono componenti operative, ma il focus è sulla modifica (ingegnerizzazione) dei modelli di base.",
+   "L'autore ha intervistato 20 persone: la maggioranza preferiva «ingegneria dell'intelligenza artificiale»."
+  ],
+  "dettagli": [
+   {
+    "t": "Termini alternativi.",
+    "q": "ML\nengineering, MLOps, AIOps, LLMOps",
+    "p": 11
+   },
+   {
+    "t": "Intervista a 20 persone.",
+    "q": "ho intervistato 20 persone",
+    "p": 11
+   },
+   {
+    "t": "Decisione finale.",
+    "q": "Ho deciso di seguire la maggioranza",
+    "p": 11
+   }
+  ],
+  "risposta": "In questo box l'autore spiega perché usa il termine ingegneria dell'intelligenza artificiale. Le alternative erano molte: ML engineering, MLOps, AIOps, LLMOps. Ha scartato ingegneria ML perché lavorare con i modelli di base è diverso in aspetti importanti dal lavorare con i modelli tradizionali, anche se ingegneria ML resta un buon termine ombrello per entrambi. Ha scartato i termini che finiscono in Ops perché, anche se c'è una parte operativa, il cuore del lavoro è modificare, cioè ingegnerizzare, i modelli di base. Infine ha chiesto a 20 persone che costruivano applicazioni su modelli di base: la maggior parte preferiva ingegneria dell'IA, e l'autore ha seguito la maggioranza.",
+  "domande": [
+   {
+    "d": "Perché non ha scelto i termini in «Ops»?",
+    "r": "Perché, pur esistendo componenti operative, l'attenzione è sulla modifica (ingegnerizzazione) dei modelli di base."
+   },
+   {
+    "d": "Quante persone ha intervistato e con quale esito?",
+    "r": "20 persone; la maggior parte ha preferito «ingegneria dell'intelligenza artificiale»."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-ml-confronto",
+    "dich": true,
+    "perche": "il box rimanda esplicitamente a quella sezione"
+   },
+   {
+    "id": "c1-base-ingegneria",
+    "dich": true,
+    "perche": "segue la definizione di ingegneria dell'IA"
+   }
+  ],
+  "aggiunte": []
+ }
+]

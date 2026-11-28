@@ -1,0 +1,1039 @@
+[
+ {
+  "id": "c10-monitoraggio",
+  "cap": 10,
+  "p": "13-14",
+  "liv": "H2",
+  "padre": "c10-architettura",
+  "titolo": "Monitoraggio e osservabilità a confronto (sezione)",
+  "titolo_pdf": "Monitoraggio e osservabilità a confronto",
+  "cos": "Sezione sull'osservabilità delle applicazioni di IA: deve essere parte integrante della progettazione; l'obiettivo del monitoraggio è ridurre i rischi e scoprire opportunità, e la sua qualità si misura con MTTD, MTTR e CFR.",
+  "punti": [
+   "Attenzione: lo stesso titolo è usato anche per il box di p. 14. La sezione (p. 13) è il discorso generale; il box spiega la differenza tra i due termini.",
+   "L'osservabilità va progettata da subito, non come ripensamento; più il prodotto è complesso, più è fondamentale.",
+   "È una pratica universale dell'ingegneria del software: qui ci si concentra su ciò che è unico per le app su modelli di base.",
+   "Obiettivo del monitoraggio = come la valutazione: ridurre i rischi (malfunzionamenti, attacchi, derive) e scoprire opportunità (miglioramento, risparmio).",
+   "Tre metriche DevOps: MTTD, MTTR, CFR.",
+   "Un CFR alto non indica per forza un cattivo monitoraggio, ma va ripensata la pipeline di valutazione.",
+   "Valutazione e monitoraggio lavorano insieme: le metriche di valutazione diventano metriche di monitoraggio, e i problemi visti in monitoraggio tornano nella valutazione.",
+   "Tre sottosezioni: metriche, log e tracce, rilevamento del drift."
+  ],
+  "dettagli": [
+   {
+    "t": "Non un ripensamento.",
+    "q": "dovrebbe essere parte integrante della progettazione di un prodotto,\npiuttosto che un ripensamento",
+    "p": 13
+   },
+   {
+    "t": "Obiettivo del monitoraggio.",
+    "q": "L’obiettivo del monitoraggio è lo stesso della valutazione: ridurre i rischi e scoprire le opportunità",
+    "p": 13
+   },
+   {
+    "t": "MTTD.",
+    "q": "MTTD (tempo medio di rilevamento)",
+    "p": 13
+   },
+   {
+    "t": "MTTR.",
+    "q": "MTTR (tempo medio di risposta)",
+    "p": 13
+   },
+   {
+    "t": "CFR.",
+    "q": "CFR (change failure rate): la percentuale di modifiche o implementazioni che si traducono in fallimenti",
+    "p": 13
+   },
+   {
+    "t": "Se non conosci il CFR.",
+    "q": "Se non conosci il tuo CFR, è ora di riprogettare la tua piattaforma per renderlo più osservabile",
+    "p": 13
+   },
+   {
+    "t": "Valutazione e monitoraggio insieme.",
+    "q": "La valutazione e il monitoraggio devono\nlavorare a stretto contatto",
+    "p": 13
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "3 metriche DevOps per la qualità dell'osservabilità",
+    "p": 13,
+    "voci": [
+     "MTTD (tempo medio di rilevamento): quanto ci vuole a rilevare un problema.",
+     "MTTR (tempo medio di risposta): dopo il rilevamento, quanto ci vuole a risolverlo.",
+     "CFR (change failure rate): % di modifiche o rilasci che causano fallimenti da correggere o annullare (rollback)."
+    ]
+   }
+  ],
+  "risposta": "Questa sezione parla dell'osservabilità, che secondo l'autore va progettata fin dall'inizio e non aggiunta dopo: più un prodotto è complesso, più è fondamentale. L'obiettivo del monitoraggio è lo stesso della valutazione: ridurre i rischi, come malfunzionamenti, attacchi e derive, e scoprire opportunità di miglioramento e risparmio. Per misurare la qualità dell'osservabilità si usano tre metriche nate nel DevOps: MTTD, il tempo medio per rilevare un problema; MTTR, il tempo medio per risolverlo; e CFR, la percentuale di modifiche che causano fallimenti. Un CFR alto non vuol dire per forza un cattivo monitoraggio, ma che la pipeline di valutazione va ripensata. Attenzione: lo stesso titolo è usato anche per il box che segue.",
+  "domande": [
+   {
+    "d": "Cosa significano MTTD, MTTR e CFR?",
+    "r": "MTTD = tempo medio di rilevamento; MTTR = tempo medio di risposta/risoluzione; CFR = change failure rate, percentuale di modifiche che si traducono in fallimenti che richiedono correzioni o rollback."
+   },
+   {
+    "d": "Che rapporto c'è tra valutazione e monitoraggio?",
+    "r": "Stesso obiettivo (ridurre rischi, scoprire opportunità); le metriche di valutazione devono tradursi in metriche di monitoraggio e i problemi del monitoraggio vanno inseriti nella pipeline di valutazione."
+   },
+   {
+    "d": "Quali rischi aiuta a mitigare il monitoraggio?",
+    "r": "Malfunzionamenti delle applicazioni, attacchi alla sicurezza e derive."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-box-monitoraggio",
+    "dich": true,
+    "perche": "box con lo stesso titolo"
+   },
+   {
+    "id": "c10-metriche",
+    "dich": true,
+    "perche": "sottosezione"
+   },
+   {
+    "id": "c10-log",
+    "dich": true,
+    "perche": "sottosezione"
+   },
+   {
+    "id": "c10-drift",
+    "dich": true,
+    "perche": "sottosezione"
+   },
+   {
+    "id": "c1-valutazione",
+    "dich": false,
+    "perche": "stesso obiettivo della valutazione (cap. 1)"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-box-monitoraggio",
+  "cap": 10,
+  "p": "14",
+  "liv": "BOX",
+  "padre": "c10-monitoraggio",
+  "titolo": "Monitoraggio e osservabilità a confronto (box)",
+  "titolo_pdf": "MONITORAGGIO E OSSERVABILITÀ A CONFRONTO",
+  "cos": "Box con titolo che spiega la differenza tra monitoraggio e osservabilità e come il libro usa i due termini.",
+  "punti": [
+   "Dalla metà degli anni '90 il settore usa «osservabilità» invece di «monitoraggio».",
+   "Monitoraggio: non presuppone una relazione tra stato interno e output; si osservano gli output esterni, senza garanzia di capire cosa non va.",
+   "Osservabilità: presupposto più forte, gli stati interni si possono dedurre dagli output.",
+   "In un sistema osservabile capisci cosa è andato storto da log e metriche, senza inviare nuovo codice.",
+   "Osservabilità = strumentare il sistema per raccogliere abbastanza informazioni sul runtime.",
+   "Nel libro: monitoraggio = tracciare le informazioni; osservabilità = intero processo di strumentazione, tracciamento e debug."
+  ],
+  "dettagli": [
+   {
+    "t": "Dagli anni '90.",
+    "q": "Dalla metà degli anni ’90, il settore ha adottato il termine “osservabilità” invece di “monitoraggio”",
+    "p": 14
+   },
+   {
+    "t": "Presupposto dell'osservabilità.",
+    "q": "gli stati interni di un sistema possono\nessere dedotti dalla conoscenza dei suoi output",
+    "p": 14
+   },
+   {
+    "t": "Senza nuovo codice.",
+    "q": "senza dover inviare nuovo codice al sistema",
+    "p": 14
+   },
+   {
+    "t": "Uso dei termini nel libro.",
+    "q": "userò il termine “monitoraggio” per riferirmi all’atto di tracciare le informazioni di un sistema",
+    "p": 14
+   }
+  ],
+  "risposta": "Questo box spiega la differenza tra monitoraggio e osservabilità. Dalla metà degli anni '90 il settore preferisce parlare di osservabilità. Il monitoraggio guarda gli output esterni del sistema per capire quando qualcosa non va, ma non presuppone un legame con lo stato interno, quindi non garantisce di capire cosa si è rotto. L'osservabilità parte da un'ipotesi più forte: lo stato interno si può dedurre dagli output. In un sistema osservabile, quando qualcosa va storto, lo capisci guardando log e metriche, senza dover scrivere nuovo codice; per questo bisogna strumentare il sistema in anticipo. Nel libro, monitoraggio vuol dire tracciare le informazioni, osservabilità l'intero processo di strumentazione, tracciamento e debug.",
+  "domande": [
+   {
+    "d": "Qual è il presupposto dell'osservabilità che il monitoraggio non ha?",
+    "r": "Che gli stati interni del sistema possano essere dedotti dai suoi output."
+   },
+   {
+    "d": "Come usa il libro i due termini?",
+    "r": "Monitoraggio = atto di tracciare le informazioni di un sistema; osservabilità = intero processo di strumentazione, tracciamento e debug."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-monitoraggio",
+    "dich": true,
+    "perche": "sezione con lo stesso titolo"
+   },
+   {
+    "id": "c10-log",
+    "dich": false,
+    "perche": "log e metriche sono gli strumenti dell'osservabilità"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-metriche",
+  "cap": 10,
+  "p": "14-15",
+  "liv": "H3",
+  "padre": "c10-monitoraggio",
+  "titolo": "Metriche",
+  "cos": "Le metriche servono a dire quando qualcosa non va e a trovare opportunità di miglioramento; vanno progettate a partire dalle modalità di errore che si vogliono rilevare.",
+  "punti": [
+   "Le metriche non sono l'obiettivo: alle aziende non interessa un punteggio se non serve a qualcosa.",
+   "Prima le modalità di errore, poi le metriche (es. allucinazioni → si può dedurre l'output dal contesto?; costi → token per richiesta, costo e tasso di successo della cache).",
+   "Errori di formato: i più facili da monitorare (JSON non valido, e quanti facilmente correggibili).",
+   "Generazioni aperte: coerenza dei fatti, concisione, creatività, positività; spesso con giudici IA.",
+   "Sicurezza: tossicità, dati privati in input e output, frequenza di attivazione dei guardrail e dei rifiuti, query anomale.",
+   "Segnali dagli utenti: interruzioni, turni per conversazione, token per input e per output, distribuzione dei token in uscita.",
+   "Metriche per componente (RAG: rilevanza e precisione del contesto; database vettoriale: memoria e tempo di query).",
+   "Correlarle con la metrica della «stella polare» (DAU, durata sessione, abbonamenti).",
+   "Latenza: TTFT, TPOT, latenza totale, per utente. Costi: numero di query, volume di token, TPS, richieste al secondo.",
+   "Controlli a campione vs esaustivi; metriche suddivisibili per utenti, release, versioni di prompt/chain, tempo."
+  ],
+  "dettagli": [
+   {
+    "t": "Scopo di una metrica.",
+    "q": "Lo scopo di una metrica è quello di dirti quando qualcosa non va e di identificare le opportunità di\nmiglioramento",
+    "p": 14
+   },
+   {
+    "t": "Errori di formato.",
+    "q": "I tipi di errore più semplici da monitorare sono quelli di formato",
+    "p": 14
+   },
+   {
+    "t": "Giudici IA.",
+    "q": "Molte di queste metriche possono essere calcolate utilizzando giudici IA",
+    "p": 14
+   },
+   {
+    "t": "Stella polare.",
+    "q": "DAU (daily active user), durata della sessione",
+    "p": 15
+   },
+   {
+    "t": "TTFT.",
+    "q": "Tempo per il primo token (TTFT): il tempo necessario per generare il primo token",
+    "p": 15
+   },
+   {
+    "t": "TPS.",
+    "q": "come i token al secondo (TPS)",
+    "p": 15
+   },
+   {
+    "t": "Controlli a campione vs esaustivi.",
+    "q": "puoi scegliere tra controlli a campione e controlli esaustivi",
+    "p": 15
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "Segnali di conversazione da monitorare (5 domande)",
+    "p": 14,
+    "voci": [
+     "Quanto spesso gli utenti interrompono una generazione?",
+     "Numero medio di turni per conversazione?",
+     "Numero medio di token per input?",
+     "Numero medio di token per output?",
+     "Distribuzione dei token in uscita e come cambia nel tempo?"
+    ]
+   },
+   {
+    "titolo": "Metriche di latenza",
+    "p": 15,
+    "voci": [
+     "TTFT: tempo per il primo token.",
+     "TPOT: tempo per ogni token di uscita.",
+     "Latenza totale: tempo per completare la risposta."
+    ]
+   }
+  ],
+  "risposta": "Le metriche non sono un fine: servono a dirti quando qualcosa va storto e dove puoi migliorare. Per questo si parte dalle modalità di errore: se temi le allucinazioni, crei metriche che le rilevino; se temi i costi, tracci i token per richiesta. Gli errori più facili da monitorare sono quelli di formato, come un JSON non valido. Per le risposte aperte si misurano coerenza dei fatti, concisione o creatività, spesso con giudici IA; per la sicurezza la tossicità e quante volte scattano i guardrail. Utili anche i segnali degli utenti, come le interruzioni o i turni per conversazione. Poi la latenza, con TTFT, TPOT e latenza totale, e i costi. Le metriche vanno correlate con la stella polare dell'azienda, per esempio gli utenti attivi giornalieri.",
+  "domande": [
+   {
+    "d": "Da dove si parte per progettare le metriche?",
+    "r": "Dalle modalità di errore che si vogliono individuare (es. allucinazioni, costi API)."
+   },
+   {
+    "d": "Quali sono le metriche di latenza?",
+    "r": "TTFT (tempo per il primo token), TPOT (tempo per token di uscita), latenza totale; da tracciare per utente."
+   },
+   {
+    "d": "Perché correlare le metriche con la «stella polare»?",
+    "r": "Le metriche fortemente correlate danno idee su come migliorarla; quelle non correlate dicono cosa non ottimizzare."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-log",
+    "dich": true,
+    "perche": "le metriche dicono che qualcosa è andato storto, i log cosa"
+   },
+   {
+    "id": "c1-aspettative",
+    "dich": false,
+    "perche": "TTFT, TPOT e latenza totale già nel cap. 1"
+   },
+   {
+    "id": "c10-feedback-linguaggio",
+    "dich": false,
+    "perche": "i segnali di conversazione sono forme di feedback"
+   },
+   {
+    "id": "c10-guardrail-output",
+    "dich": false,
+    "perche": "frequenza di attivazione dei guardrail"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-log",
+  "cap": 10,
+  "p": "15-17",
+  "liv": "H3",
+  "padre": "c10-monitoraggio",
+  "titolo": "Log e tracce di esecuzione",
+  "cos": "Le metriche sono aggregate e dicono «che cosa» va male; i log registrano gli eventi e le tracce li collegano in una linea temporale per capire «dove» e «perché».",
+  "punti": [
+   "Metriche = misure numeriche aggregate; log = registrazione degli eventi.",
+   "Debug in produzione in 3 passi (metriche → log → correlazione).",
+   "Rilevamento rapido → metriche calcolate velocemente; risposta rapida → log subito disponibili (log in ritardo di 15 minuti per un problema di 5 minuti fa).",
+   "Regola generale: registra tutto (configurazioni, endpoint, nome del modello, campionamento: temperatura, top-p, top-k, condizione di arresto; template del prompt; query, prompt finale, output intermedi, chiamate e risultati di strumenti, inizio/fine/blocchi dei componenti), con tag e ID.",
+   "I log crescono rapidamente: analisi automatica e rilevamento anomalie, spesso con IA.",
+   "Ispezionare manualmente i dati di produzione ogni giorno (Shankar et al., 2024: la percezione di buono/cattivo cambia guardando più dati).",
+   "Traccia = percorso di esecuzione di una richiesta attraverso componenti e servizi; mostra azioni, documenti recuperati, prompt finale, tempi e costi (Figura 10-11, LangSmith).",
+   "Ideale: individuare il passaggio esatto in cui una query è fallita."
+  ],
+  "dettagli": [
+   {
+    "t": "Metriche vs log.",
+    "q": "Se le metriche sono misure numeriche che rappresentano gli attributi e gli eventi, i log sono una registrazione degli eventi",
+    "p": 15
+   },
+   {
+    "t": "Ritardo di 15 minuti.",
+    "q": "Se i log hanno un ritardo di 15 minuti",
+    "p": 15
+   },
+   {
+    "t": "Registra tutto.",
+    "q": "la regola generale per la registrazione è quella di registrare tutto",
+    "p": 15
+   },
+   {
+    "t": "Impostazioni di campionamento.",
+    "q": "(temperatura, top-p, top-k, condizione di arresto, ecc.)",
+    "p": 15
+   },
+   {
+    "t": "Shankar et al. (2024).",
+    "q": "Shankar et al. (2024) hanno scoperto che la percezione degli sviluppatori",
+    "p": 16
+   },
+   {
+    "t": "Definizione di traccia.",
+    "q": "una traccia\nè la registrazione dettagliata del percorso di esecuzione di una richiesta",
+    "p": 16
+   },
+   {
+    "t": "LangSmith.",
+    "q": "Una traccia di richiesta visualizzata da LangSmith",
+    "p": 17
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "Processo di debug in produzione (3 passi)",
+    "p": 15,
+    "voci": [
+     "Le metriche dicono che qualcosa è andato storto cinque minuti fa, ma non cosa.",
+     "Guardi i log degli eventi di circa cinque minuti fa.",
+     "Correli gli errori nei log con le metriche per confermare il problema."
+    ]
+   }
+  ],
+  "risposta": "Le metriche sono aggregate: ti dicono a colpo d'occhio come sta andando il sistema, ma non rispondono a tutte le domande. I log invece registrano i singoli eventi. Il debug tipico è: le metriche ti dicono che cinque minuti fa qualcosa è andato storto, tu guardi i log di quel momento e poi correli log e metriche per essere sicuro. Per questo le metriche devono essere calcolate in fretta e i log subito disponibili. La regola è registrare tutto: configurazione, modello, parametri come la temperatura, prompt, output intermedi, chiamate agli strumenti, con tag e ID. Le tracce collegano gli eventi in una linea temporale: mostrano il percorso di una richiesta, con tempi e costi, così puoi trovare il passaggio esatto in cui è fallita, come in LangSmith.",
+  "domande": [
+   {
+    "d": "Che differenza c'è tra log e tracce?",
+    "r": "I log sono eventi disgiunti; le tracce collegano gli eventi correlati in una linea temporale completa del percorso di una richiesta attraverso i componenti."
+   },
+   {
+    "d": "Cosa bisogna registrare?",
+    "r": "Tutto: configurazioni (endpoint, nome modello, impostazioni di campionamento, template del prompt), query, prompt finale, output e output intermedi, chiamate e risultati degli strumenti, inizio/fine/blocchi dei componenti, con tag e ID."
+   },
+   {
+    "d": "Perché ispezionare manualmente i dati ogni giorno?",
+    "r": "Per capire come gli utenti usano l'app; secondo Shankar et al. (2024) la percezione di cosa è buono o cattivo cambia guardando più dati, permettendo di riscrivere i prompt e aggiornare la valutazione."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-metriche",
+    "dich": true,
+    "perche": "metriche e log si usano insieme nel debug"
+   },
+   {
+    "id": "c10-box-monitoraggio",
+    "dich": false,
+    "perche": "osservabilità = capire cosa è andato storto da log e metriche"
+   }
+  ],
+  "aggiunte": [
+   "«Template» è il termine inglese che uso per il «modello di prompt» del testo."
+  ]
+ },
+ {
+  "id": "c10-drift",
+  "cap": 10,
+  "p": "17-18",
+  "liv": "H3",
+  "padre": "c10-monitoraggio",
+  "titolo": "Rilevamento del drift",
+  "cos": "Più parti ha un sistema, più cose possono cambiare nel tempo (deriva): il prompt di sistema, il comportamento degli utenti, il modello sottostante.",
+  "punti": [
+   "Tre tipi di cambiamento nelle applicazioni di IA.",
+   "Modifiche al prompt di sistema: possono avvenire a tua insaputa; basta una logica semplice per rilevarle.",
+   "Cambiamenti nel comportamento dell'utente: gli utenti si adattano alla tecnologia; serve indagine per capire le cause.",
+   "Modifiche al modello sottostante: l'API resta uguale ma il modello cambia, e i fornitori non sempre lo dicono."
+  ],
+  "dettagli": [
+   {
+    "t": "Premessa.",
+    "q": "Più parti ha un sistema, più cose possono cambiare",
+    "p": 17
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "3 tipi di drift",
+    "p": 17,
+    "voci": [
+     "Modifiche al prompt del sistema",
+     "Cambiamenti nel comportamento dell'utente",
+     "Modifiche al modello sottostante"
+    ]
+   }
+  ],
+  "risposta": "Il rilevamento del drift parte da un'idea semplice: più parti ha un sistema, più cose possono cambiare nel tempo senza che te ne accorga. Nelle applicazioni di IA il testo indica tre tipi di cambiamento. Il primo è la modifica del prompt di sistema, per esempio perché è stato aggiornato il template o un collega ha corretto un refuso: basta una logica semplice per accorgersene. Il secondo è il cambiamento nel comportamento degli utenti, che imparano a usare l'applicazione in modo diverso, per esempio chiedendo risposte più concise. Il terzo è la modifica del modello sottostante: l'API resta la stessa, ma il fornitore aggiorna il modello senza dirlo, e le prestazioni possono cambiare.",
+  "domande": [
+   {
+    "d": "Quali sono i tre tipi di drift?",
+    "r": "Modifiche al prompt di sistema, cambiamenti nel comportamento degli utenti, modifiche al modello sottostante."
+   },
+   {
+    "d": "Perché il drift del modello è insidioso?",
+    "r": "Perché l'API può restare invariata mentre il modello viene aggiornato, e i fornitori non sempre lo rivelano."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-voce-prompt",
+    "dich": true,
+    "perche": "voce dell'elenco"
+   },
+   {
+    "id": "c10-voce-utente",
+    "dich": true,
+    "perche": "voce dell'elenco"
+   },
+   {
+    "id": "c10-voce-modello",
+    "dich": true,
+    "perche": "voce dell'elenco"
+   },
+   {
+    "id": "c10-monitoraggio",
+    "dich": true,
+    "perche": "il monitoraggio mitiga le derive"
+   }
+  ],
+  "aggiunte": [
+   "«Drift» significa deriva: il testo usa la parola inglese nel titolo e «derive» nella sezione sul monitoraggio.",
+   "«Template» è il termine inglese che uso per il «modello di prompt» del testo."
+  ]
+ },
+ {
+  "id": "c10-voce-prompt",
+  "cap": 10,
+  "p": "17",
+  "liv": "VOCE",
+  "padre": "c10-drift",
+  "titolo": "Modifiche al prompt del sistema",
+  "cos": "Primo tipo di drift: il prompt di sistema dell'applicazione può cambiare a tua insaputa.",
+  "punti": [
+   "Può essere costruito su un template di prompt che è stato aggiornato.",
+   "Un collega può aver trovato e corretto un errore di battitura.",
+   "Una semplice logica basta per capire quando il prompt di sistema cambia."
+  ],
+  "dettagli": [
+   {
+    "t": "Cambia a tua insaputa.",
+    "q": "Ci sono molte ragioni per cui il prompt di sistema della tua applicazione potrebbe cambiare a tua insaputa",
+    "p": 17
+   },
+   {
+    "t": "Errore di battitura.",
+    "q": "Un collega potrebbe aver trovato un\nerrore di battitura e averlo corretto",
+    "p": 17
+   },
+   {
+    "t": "Logica semplice.",
+    "q": "Una semplice logica dovrebbe essere sufficiente",
+    "p": 17
+   }
+  ],
+  "risposta": "È il primo tipo di drift. Il prompt di sistema della tua applicazione può cambiare senza che tu lo sappia, per molti motivi: per esempio era costruito a partire da un template di prompt che nel frattempo è stato aggiornato, oppure un collega ha trovato un errore di battitura e l'ha corretto. La buona notizia è che questo drift è facile da rilevare: basta una logica semplice che controlli quando il prompt di sistema cambia.",
+  "domande": [
+   {
+    "d": "Fai due esempi di modifica del prompt a tua insaputa.",
+    "r": "Il template su cui si basa è stato aggiornato; un collega ha corretto un errore di battitura."
+   },
+   {
+    "d": "È difficile da rilevare?",
+    "r": "No: una semplice logica dovrebbe bastare per capire quando cambia."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-voce-utente",
+    "dich": true,
+    "perche": "tipo successivo"
+   },
+   {
+    "id": "c10-log",
+    "dich": false,
+    "perche": "registrare il template del prompt aiuta a rilevarlo"
+   }
+  ],
+  "aggiunte": [
+   "«Template» è il termine inglese che uso per il «modello di prompt» del testo."
+  ]
+ },
+ {
+  "id": "c10-voce-utente",
+  "cap": 10,
+  "p": "18",
+  "liv": "VOCE",
+  "padre": "c10-drift",
+  "titolo": "Cambiamenti nel comportamento dell'utente",
+  "cos": "Secondo tipo di drift: con il tempo gli utenti adattano i loro comportamenti alla tecnologia per ottenere risultati migliori.",
+  "punti": [
+   "Esempi: query su Google Search, SEO, persone che intimidiscono le auto a guida autonoma per avere la precedenza (Liu et al., 2020).",
+   "Gli utenti possono imparare a chiedere risposte più concise → calo graduale della lunghezza delle risposte.",
+   "Guardando solo le metriche la causa non è evidente: serve un'indagine."
+  ],
+  "dettagli": [
+   {
+    "t": "Auto a guida autonoma.",
+    "q": "hanno già capito come intimidire le auto a guida autonoma per\nottenere il diritto di precedenza (Liu et al., 2020)",
+    "p": 18
+   },
+   {
+    "t": "Calo della lunghezza.",
+    "q": "Questo potrebbe causare una graduale diminuzione della lunghezza delle risposte nel tempo",
+    "p": 18
+   },
+   {
+    "t": "Serve un'indagine.",
+    "q": "È necessaria un’indagine per capire la causa principale",
+    "p": 18
+   }
+  ],
+  "risposta": "È il secondo tipo di drift: gli utenti cambiano comportamento per ottenere di più dalla tecnologia. Il testo fa esempi fuori dall'IA: le persone hanno imparato a scrivere le query per Google o a posizionare i loro articoli, e chi vive dove circolano auto a guida autonoma ha imparato a intimidirle per avere la precedenza. Nella tua applicazione gli utenti potrebbero imparare a chiedere risposte più brevi, e quindi vedresti un calo graduale della lunghezza delle risposte. Guardando solo le metriche non capiresti perché: serve un'indagine per trovare la causa.",
+  "domande": [
+   {
+    "d": "Che effetto può avere sulle metriche?",
+    "r": "Ad esempio una graduale diminuzione della lunghezza delle risposte, se gli utenti imparano a chiedere risposte più concise."
+   },
+   {
+    "d": "Basta guardare le metriche per capirlo?",
+    "r": "No: la causa può non essere evidente, serve un'indagine sulla causa principale."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-voce-modello",
+    "dich": true,
+    "perche": "tipo successivo"
+   },
+   {
+    "id": "c10-metriche",
+    "dich": false,
+    "perche": "token per input e output nel tempo"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-voce-modello",
+  "cap": 10,
+  "p": "18",
+  "liv": "VOCE",
+  "padre": "c10-drift",
+  "titolo": "Modifiche al modello sottostante",
+  "cos": "Terzo tipo di drift: usando un modello via API, l'API può restare invariata mentre il modello sottostante viene aggiornato.",
+  "punti": [
+   "I fornitori potrebbero non rivelare gli aggiornamenti: tocca a te rilevarli (capitolo 4).",
+   "Versioni diverse della stessa API possono cambiare molto le prestazioni.",
+   "Chen et al. (2023): differenze nei benchmark tra versioni di GPT-4 e GPT-3.5 di marzo e giugno 2023.",
+   "Voiceflow: calo del 10% passando da GPT-3.5-turbo-0301 a GPT-3.5-turbo-1106."
+  ],
+  "dettagli": [
+   {
+    "t": "API invariata, modello aggiornato.",
+    "q": "è possibile che l’API rimanga invariata mentre il modello sottostante viene\naggiornato",
+    "p": 18
+   },
+   {
+    "t": "Chen et al. (2023).",
+    "q": "Chen et al. (2023) hanno osservato notevoli differenze nei punteggi dei benchmark",
+    "p": 18
+   },
+   {
+    "t": "Voiceflow: -10%.",
+    "q": "Voiceflow ha registrato un calo delle prestazioni del 10%",
+    "p": 18
+   }
+  ],
+  "risposta": "È il terzo tipo di drift. Quando usi un modello tramite API, l'API può restare la stessa mentre il modello dietro viene aggiornato, e i fornitori non sempre lo dicono, quindi tocca a te accorgertene. Il problema è reale, perché versioni diverse dello stesso modello possono avere prestazioni molto diverse. Chen e colleghi nel 2023 hanno visto differenze notevoli nei benchmark tra le versioni di GPT-4 e GPT-3.5 di marzo e di giugno. E Voiceflow ha registrato un calo del 10% delle prestazioni passando da una versione di GPT-3.5-turbo alla successiva.",
+  "domande": [
+   {
+    "d": "Che esempio concreto cita il testo?",
+    "r": "Voiceflow: calo del 10% passando da GPT-3.5-turbo-0301 a GPT-3.5-turbo-1106; e Chen et al. (2023) sulle versioni di marzo e giugno 2023 di GPT-4 e GPT-3.5."
+   },
+   {
+    "d": "Perché tocca a te rilevare il cambiamento?",
+    "r": "Perché i fornitori di modelli potrebbero non rivelare sempre gli aggiornamenti."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-voce-prompt",
+    "dich": true,
+    "perche": "primo tipo dello stesso elenco"
+   },
+   {
+    "id": "c1-manutenzione",
+    "dich": false,
+    "perche": "il cap. 1 avverte che ogni modello ha peculiarità e cambiare richiede adattamenti"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-orchestrazione",
+  "cap": 10,
+  "p": "18-19",
+  "liv": "H2",
+  "padre": "c10-architettura",
+  "titolo": "Orchestrazione della pipeline IA",
+  "cos": "Un orchestratore specifica come i componenti (modelli, database, strumenti) lavorano insieme in una pipeline end-to-end e fa fluire i dati tra loro. Opera in due fasi: definizione dei componenti e concatenamento.",
+  "punti": [
+   "Le applicazioni IA diventano complesse: più modelli, più database, molti strumenti.",
+   "Due fasi: definizione dei componenti e concatenamento (pipelining).",
+   "Esempio di pipeline in 6 passi.",
+   "L'orchestratore passa i dati tra i componenti, controlla i formati e avvisa se il flusso si interrompe.",
+   "Strumenti: LangChain, LlamaIndex, Flowise, Langflow, Haystack; molti framework RAG e agenti sono anche orchestratori.",
+   "Consiglio: inizia senza orchestratore; ogni strumento esterno aggiunge complessità e può nascondere dettagli critici.",
+   "Più avanti, valuta gli orchestratori su tre aspetti."
+  ],
+  "dettagli": [
+   {
+    "t": "Scopo dell'orchestratore.",
+    "q": "Un orchestratore ti aiuta a specificare come questi diversi\ncomponenti lavorano insieme per creare una pipeline end-to-end",
+    "p": 18
+   },
+   {
+    "t": "Due fasi.",
+    "q": "un orchestratore opera in due fasi: la definizione dei componenti e il concatenamento",
+    "p": 18
+   },
+   {
+    "t": "Strumenti.",
+    "q": "LangChain, LlamaIndex, Flowise, Langflow e Haystack",
+    "p": 19
+   },
+   {
+    "t": "Iniziare senza.",
+    "q": "è meglio iniziare a\ncostruire la tua applicazione senza uno strumento",
+    "p": 19
+   },
+   {
+    "t": "Può astrarre dettagli critici.",
+    "q": "Un orchestratore\npuò astrarre i dettagli critici del funzionamento del sistema",
+    "p": 19
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "Esempio di concatenamento in 6 passi",
+    "p": 18,
+    "voci": [
+     "Elaborare la query grezza.",
+     "Recuperare i dati rilevanti.",
+     "Combinare query e dati in un prompt nel formato del modello.",
+     "Il modello genera la risposta.",
+     "Valutare la risposta.",
+     "Se buona, restituirla; altrimenti inoltrare a un operatore umano."
+    ]
+   },
+   {
+    "titolo": "3 aspetti per valutare un orchestratore",
+    "p": 19,
+    "voci": [
+     "Integrazione ed estensibilità",
+     "Supporto per pipeline complesse",
+     "Facilità d'uso, prestazioni e scalabilità"
+    ]
+   }
+  ],
+  "risposta": "Quando un'applicazione usa più modelli, database e strumenti, serve un orchestratore che dica come i componenti lavorano insieme in una pipeline completa e faccia scorrere i dati tra loro. Lavora in due fasi: prima definisci i componenti, cioè modelli, fonti di dati e strumenti; poi li concateni, indicando i passaggi dalla query alla risposta. Per esempio: elaborare la query, recuperare i dati, costruire il prompt, generare la risposta, valutarla, e restituirla o passarla a un umano. Esistono molti strumenti, come LangChain, LlamaIndex e Haystack. Il consiglio però è iniziare senza orchestratore, perché aggiunge complessità e nasconde dettagli critici. Più avanti, se serve, lo si sceglie guardando integrazione, supporto alle pipeline complesse e facilità d'uso.",
+  "domande": [
+   {
+    "d": "Quali sono le due fasi di un orchestratore?",
+    "r": "Definizione dei componenti e concatenamento (pipelining)."
+   },
+   {
+    "d": "Perché conviene iniziare senza orchestratore?",
+    "r": "Ogni strumento esterno aggiunge complessità; l'orchestratore può astrarre dettagli critici rendendo difficile capire e debuggare il sistema."
+   },
+   {
+    "d": "Quali strumenti di orchestrazione cita il testo?",
+    "r": "LangChain, LlamaIndex, Flowise, Langflow, Haystack."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-voce-definizione",
+    "dich": true,
+    "perche": "fase 1"
+   },
+   {
+    "id": "c10-voce-concatenamento",
+    "dich": true,
+    "perche": "fase 2"
+   },
+   {
+    "id": "c10-warning-orchestratore",
+    "dich": true,
+    "perche": "box WARNING"
+   },
+   {
+    "id": "c10-voce-integrazione",
+    "dich": true,
+    "perche": "criterio di valutazione"
+   },
+   {
+    "id": "c10-gateway",
+    "dich": true,
+    "perche": "un gateway rende più facile aggiungere un modello"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-voce-definizione",
+  "cap": 10,
+  "p": "18",
+  "liv": "VOCE",
+  "padre": "c10-orchestrazione",
+  "titolo": "Definizione dei componenti",
+  "cos": "Prima fase dell'orchestratore: indicare quali componenti usa il sistema.",
+  "punti": [
+   "Modelli diversi, fonti di dati esterne per il recupero, strumenti utilizzabili.",
+   "Un model gateway rende più facile aggiungere un modello.",
+   "Si può indicare anche se si usano strumenti di valutazione e monitoraggio."
+  ],
+  "dettagli": [
+   {
+    "t": "Cosa si definisce.",
+    "q": "compresi i diversi modelli, le fonti di dati esterne per il\nrecupero e gli strumenti che il sistema può utilizzare",
+    "p": 18
+   },
+   {
+    "t": "Ruolo del gateway.",
+    "q": "Un gateway di modello può rendere più facile l’aggiunta di un modello",
+    "p": 18
+   }
+  ],
+  "risposta": "È la prima delle due fasi in cui lavora un orchestratore. Devi dire all'orchestratore quali componenti usa il tuo sistema: i diversi modelli, le fonti di dati esterne da cui recuperare informazioni e gli strumenti che il sistema può usare. Puoi anche dirgli se usi strumenti di valutazione e di monitoraggio. Il testo nota che avere un model gateway rende più facile aggiungere un modello all'orchestratore.",
+  "domande": [
+   {
+    "d": "Quali componenti si dichiarano all'orchestratore?",
+    "r": "Modelli, fonti di dati esterne per il recupero, strumenti; eventualmente strumenti di valutazione e monitoraggio."
+   },
+   {
+    "d": "Cosa facilita l'aggiunta di un modello?",
+    "r": "Un gateway di modello."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-voce-concatenamento",
+    "dich": true,
+    "perche": "fase successiva"
+   },
+   {
+    "id": "c10-gateway",
+    "dich": true,
+    "perche": "il gateway facilita l'aggiunta di modelli"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-voce-concatenamento",
+  "cap": 10,
+  "p": "18",
+  "liv": "VOCE",
+  "padre": "c10-orchestrazione",
+  "titolo": "Concatenamento",
+  "cos": "Seconda fase dell'orchestratore: è fondamentalmente una composizione di funzioni; si indicano i passaggi dalla ricezione della query al completamento dell'attività.",
+  "punti": [
+   "Composizione di funzioni (componenti).",
+   "Detto anche pipelining.",
+   "Esempio in 6 passi: elaborare la query, recuperare, combinare in un prompt, generare, valutare, restituire o inoltrare a un umano.",
+   "L'orchestratore deve garantire che l'output di una fase sia nel formato atteso dalla successiva e avvisare se il flusso si interrompe."
+  ],
+  "dettagli": [
+   {
+    "t": "Composizione di funzioni.",
+    "q": "Il concatenamento è fondamentalmente una composizione di funzioni",
+    "p": 18
+   },
+   {
+    "t": "Formato tra le fasi.",
+    "q": "garantire che l’output\ndella fase corrente sia nel formato previsto dalla fase successiva",
+    "p": 18
+   }
+  ],
+  "risposta": "È la seconda fase dell'orchestratore. Il concatenamento, o pipelining, è in sostanza una composizione di funzioni: indichi all'orchestratore i passaggi che il sistema compie dalla query dell'utente fino al completamento. Il testo fa un esempio in sei passi: elaborare la query, recuperare i dati rilevanti, combinarli in un prompt, far generare la risposta al modello, valutarla e, se va bene, restituirla, altrimenti passarla a un operatore umano. L'orchestratore deve anche controllare che l'output di ogni fase sia nel formato atteso dalla successiva.",
+  "domande": [
+   {
+    "d": "Elenca i 6 passi dell'esempio.",
+    "r": "Elaborare la query grezza; recuperare i dati; combinare query e dati in un prompt; generare la risposta; valutarla; restituirla se buona, altrimenti inoltrare a un umano."
+   },
+   {
+    "d": "Cosa deve controllare l'orchestratore tra le fasi?",
+    "r": "Che l'output di una fase sia nel formato previsto dalla successiva; idealmente avvisare se il flusso si interrompe per guasti o mancata corrispondenza dei dati."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-voce-definizione",
+    "dich": true,
+    "perche": "fase precedente"
+   },
+   {
+    "id": "c10-warning-orchestratore",
+    "dich": false,
+    "perche": "il parallelismo tra passi"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-warning-orchestratore",
+  "cap": 10,
+  "p": "19",
+  "liv": "NOTA",
+  "padre": "c10-orchestrazione",
+  "titolo": "Box WARNING (senza titolo): orchestratore IA ≠ orchestratore di workflow",
+  "cos": "Box senza titolo nel testo (etichetta WARNING). Avverte che un orchestratore di pipeline IA è diverso da un orchestratore di workflow generale come Airflow o Metaflow.",
+  "punti": [
+   "Orchestratore di pipeline IA ≠ orchestratore di workflow generale (Airflow, Metaflow).",
+   "Subito dopo il box: con requisiti di latenza rigidi, fai il più possibile in parallelo.",
+   "Esempio: routing e rimozione delle PII possono girare contemporaneamente."
+  ],
+  "dettagli": [
+   {
+    "t": "Testo del box.",
+    "q": "Un orchestratore di pipeline di IA è diverso da un orchestratore di workflow generale, come Airflow o Metaflow",
+    "p": 19
+   },
+   {
+    "t": "Parallelismo.",
+    "q": "cerca di fare il più possibile in parallelo",
+    "p": 19
+   },
+   {
+    "t": "Routing e PII in parallelo.",
+    "q": "entrambi possono essere\neseguiti contemporaneamente",
+    "p": 19
+   }
+  ],
+  "risposta": "Questo avvertimento chiarisce che un orchestratore di pipeline di IA non è la stessa cosa di un orchestratore di workflow generale, come Airflow o Metaflow. Il box non spiega in dettaglio la differenza. Subito dopo, il testo dà un consiglio collegato: se l'applicazione ha requisiti di latenza rigidi, bisogna fare il più possibile in parallelo. Per esempio, il componente di routing, che decide dove mandare la query, e quello che rimuove le PII possono girare contemporaneamente.",
+  "domande": [
+   {
+    "d": "Quali orchestratori di workflow generali cita il box?",
+    "r": "Airflow e Metaflow."
+   },
+   {
+    "d": "Che consiglio dà il testo sulla latenza?",
+    "r": "Con requisiti rigidi, fare il più possibile in parallelo, ad esempio routing e rimozione delle PII contemporaneamente."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-orchestrazione",
+    "dich": true,
+    "perche": "box dentro la sezione"
+   },
+   {
+    "id": "c10-router",
+    "dich": true,
+    "perche": "il routing come esempio di parallelismo"
+   },
+   {
+    "id": "c10-guardrail-input",
+    "dich": true,
+    "perche": "la rimozione delle PII"
+   }
+  ],
+  "aggiunte": [],
+  "note_testo": [
+   "Il box (nel PDF) contiene solo la prima frase; il consiglio sul parallelismo è nel testo subito dopo. Il box non spiega in che cosa consista la differenza."
+  ]
+ },
+ {
+  "id": "c10-voce-integrazione",
+  "cap": 10,
+  "p": "19",
+  "liv": "VOCE",
+  "padre": "c10-orchestrazione",
+  "titolo": "Integrazione ed estensibilità",
+  "cos": "Primo aspetto per valutare un orchestratore: supporta i componenti che usi o userai? E se no, quanto è facile estenderlo?",
+  "punti": [
+   "Verifica il supporto ai componenti attuali e futuri (es. un modello Llama).",
+   "Nessun orchestratore può supportare tutto, dato il numero di modelli, database e framework.",
+   "Quindi conta l'estensibilità: quanto è difficile aggiungere un componente non supportato?"
+  ],
+  "dettagli": [
+   {
+    "t": "Esempio Llama.",
+    "q": "se vuoi\nutilizzare un modello Llama, verifica se l’orchestratore lo supporta",
+    "p": 19
+   },
+   {
+    "t": "Impossibile supportare tutto.",
+    "q": "è\nimpossibile che un orchestratore supporti tutto",
+    "p": 19
+   }
+  ],
+  "risposta": "È il primo dei tre aspetti da considerare quando scegli un orchestratore. Devi verificare che supporti i componenti che usi già o che potresti adottare: per esempio, se vuoi usare un modello Llama, l'orchestratore lo supporta? Siccome esistono tantissimi modelli, database e framework, nessun orchestratore può supportare tutto. Per questo conta anche l'estensibilità: se un componente non è supportato, quanto è difficile aggiungerlo?",
+  "domande": [
+   {
+    "d": "Perché l'estensibilità è importante?",
+    "r": "Perché è impossibile che un orchestratore supporti tutti i modelli, database e framework."
+   },
+   {
+    "d": "Che esempio fa il testo?",
+    "r": "Se vuoi usare un modello Llama, verifica che l'orchestratore lo supporti."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-voce-pipeline",
+    "dich": true,
+    "perche": "aspetto successivo"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-voce-pipeline",
+  "cap": 10,
+  "p": "19",
+  "liv": "VOCE",
+  "padre": "c10-orchestrazione",
+  "titolo": "Supporto per pipeline complesse",
+  "cos": "Secondo aspetto per valutare un orchestratore: deve gestire pipeline con più passaggi e logiche condizionali.",
+  "punti": [
+   "Le applicazioni diventano più complesse: più passaggi, logica condizionale.",
+   "Funzioni utili: ramificazione, elaborazione parallela, gestione degli errori."
+  ],
+  "dettagli": [
+   {
+    "t": "Funzioni avanzate.",
+    "q": "funzioni avanzate come la ramificazione, l’elaborazione parallela e\nla gestione degli errori",
+    "p": 19
+   }
+  ],
+  "risposta": "È il secondo aspetto da valutare in un orchestratore. Man mano che l'applicazione cresce, le pipeline diventano complesse, con molti passaggi e logiche condizionali. Un buon orchestratore deve quindi supportare funzioni avanzate come la ramificazione, cioè percorsi diversi a seconda delle condizioni, l'elaborazione parallela e la gestione degli errori. Così aiuta a gestire la complessità in modo efficiente.",
+  "domande": [
+   {
+    "d": "Quali funzioni avanzate cita il testo?",
+    "r": "Ramificazione, elaborazione parallela, gestione degli errori."
+   },
+   {
+    "d": "Perché servono?",
+    "r": "Perché le applicazioni diventano più complesse, con più passaggi e logiche condizionali."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-voce-facilita",
+    "dich": true,
+    "perche": "aspetto successivo"
+   },
+   {
+    "id": "c10-agenti",
+    "dich": false,
+    "perche": "loop, parallelismo e ramificazioni dei modelli agentici"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-voce-facilita",
+  "cap": 10,
+  "p": "19",
+  "liv": "VOCE",
+  "padre": "c10-orchestrazione",
+  "titolo": "Facilità d'uso, prestazioni e scalabilità",
+  "cos": "Terzo aspetto per valutare un orchestratore: deve essere facile da usare, non rallentare l'applicazione e scalare.",
+  "punti": [
+   "Facilità d'uso: API intuitive, documentazione completa, forte supporto della comunità.",
+   "Prestazioni: evita orchestratori che fanno chiamate API nascoste o introducono latenza.",
+   "Scalabilità: al crescere di applicazioni, sviluppatori e traffico."
+  ],
+  "dettagli": [
+   {
+    "t": "Facilità d'uso.",
+    "q": "Cerca API intuitive, una documentazione completa e un forte supporto da parte della\ncomunità",
+    "p": 19
+   },
+   {
+    "t": "Chiamate nascoste.",
+    "q": "Evita gli orchestratori che\navviano chiamate API nascoste",
+    "p": 19
+   }
+  ],
+  "risposta": "È il terzo aspetto da valutare in un orchestratore. Primo, la facilità d'uso: API intuitive, documentazione completa e una comunità forte riducono la curva di apprendimento per te e per il team. Secondo, le prestazioni: bisogna evitare orchestratori che fanno chiamate API nascoste o che aggiungono latenza all'applicazione. Terzo, la scalabilità: l'orchestratore deve reggere la crescita del numero di applicazioni, di sviluppatori e di traffico.",
+  "domande": [
+   {
+    "d": "Quali segnali indicano un orchestratore facile da usare?",
+    "r": "API intuitive, documentazione completa, forte supporto della comunità."
+   },
+   {
+    "d": "Cosa evitare per le prestazioni?",
+    "r": "Orchestratori che avviano chiamate API nascoste o introducono latenza."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-voce-integrazione",
+    "dich": true,
+    "perche": "primo aspetto dello stesso elenco"
+   }
+  ],
+  "aggiunte": []
+ }
+]

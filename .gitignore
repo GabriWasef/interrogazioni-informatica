@@ -1,0 +1,16 @@
+# Whitelist: si pubblica solo il sito e i sorgenti delle schede.
+*
+!.gitignore
+!vercel.json
+!README.md
+!site/
+!site/*.html
+!studio/
+!studio/dati/
+!studio/dati/*.json
+!studio/build/
+!studio/build/*.py
+!studio/build/modello.html
+!studio/build/ripasso_modello.html
+!studio/inventario.md
+!studio/verifica.md

@@ -1,0 +1,168 @@
+# Inventario dei capitoli 1 e 10
+
+Struttura ricavata dai livelli tipografici del PDF (vedi `build/estrai.py`). Le pagine sono quelle del PDF:
+ogni capitolo riparte da p. 1. Ogni voce ha la sua scheda in `interrogazione.html`, con lo stesso numero §.
+
+
+## Capitolo 1
+
+- **§ 1.0** Introduzione al capitolo 1 (Introduzione alla costruzione di applicazioni di IA con modelli di base) — *introduzione*, p. 1
+- **§ 1.1** L'ascesa dell'ingegneria dell'intelligenza artificiale — *sezione*, p. 1
+  - **§ 1.1.1** Dai modelli linguistici ai grandi modelli linguistici — *sottosezione*, p. 1
+    - **§ 1.1.1.1** Modelli linguistici — *paragrafo*, p. 2-4
+      - elenco/tabella: I due tipi principali di modelli linguistici (p. 2)
+      - **§ 1.1.1.1.1** Box NOTE (senza titolo): perché il token come unità invece della parola o del carattere — *box senza titolo*, p. 2
+        - elenco/tabella: Le 3 ragioni per usare i token (p. 2)
+      - **§ 1.1.1.1.2** Modello linguistico mascherato — *voce di elenco*, p. 2-3
+      - **§ 1.1.1.1.3** Modello linguistico autoregressivo — *voce di elenco*, p. 3
+      - **§ 1.1.1.1.4** Box NOTE (senza titolo): nel libro «modello linguistico» = modello autoregressivo — *box senza titolo*, p. 3
+    - **§ 1.1.1.2** Auto-supervisione — *paragrafo*, p. 4-5
+      - elenco/tabella: Tabella 1-1: campioni dalla frase «Amo il cibo di strada» (p. 5)
+      - **§ 1.1.1.2.1** Box NOTE (senza titolo): auto-supervisione ≠ non supervisione — *box senza titolo*, p. 5
+  - **§ 1.1.2** Dai modelli linguistici di grandi dimensioni ai modelli di base — *sottosezione*, p. 5-9
+    - elenco/tabella: Tre tecniche comuni per adattare un modello (p. 8)
+    - **§ 1.1.2.1** Box NOTE (senza titolo): il termine «modelli di base»; CLIP non è generativo — *box senza titolo*, p. 6
+  - **§ 1.1.3** Dai modelli di base all'ingegneria dell'intelligenza artificiale — *sottosezione*, p. 9-11
+    - elenco/tabella: I 3 fattori della crescita dell'ingegneria dell'IA (p. 9)
+    - **§ 1.1.3.1** Fattore 1: Capacità di IA per scopi generali — *voce di elenco*, p. 9
+    - **§ 1.1.3.2** Fattore 2: Aumento degli investimenti nell'IA — *voce di elenco*, p. 9-10
+    - **§ 1.1.3.3** Fattore 3: bassa barriera d'ingresso per la creazione di applicazioni di IA — *voce di elenco*, p. 10
+  - **§ 1.1.4** Perché il termine «IA Engineering»? — *box con titolo*, p. 11
+- **§ 1.2** Casi d'uso dei modelli di base — *sezione*, p. 12-15
+  - elenco/tabella: Le 8 categorie di casi d'uso (Tabella 1-3) (p. 13)
+  - elenco/tabella: Tabella 1-2: professioni più esposte (esempi) (p. 12)
+  - **§ 1.2.1** Codifica — *sottosezione*, p. 15-16
+    - elenco/tabella: Attività di codifica specializzate (7 esempi) (p. 15)
+  - **§ 1.2.2** Produzione di immagini e video — *sottosezione*, p. 16-17
+  - **§ 1.2.3** Scrittura — *sottosezione*, p. 17
+  - **§ 1.2.4** Educazione — *sottosezione*, p. 18
+  - **§ 1.2.5** Bot conversazionali — *sottosezione*, p. 18-19
+  - **§ 1.2.6** Aggregazione di informazioni — *sottosezione*, p. 19
+  - **§ 1.2.7** Organizzazione dei dati — *sottosezione*, p. 19
+  - **§ 1.2.8** Automazione del flusso di lavoro — *sottosezione*, p. 20
+- **§ 1.3** Pianificare le applicazioni dell'IA — *sezione*, p. 20-24
+  - **§ 1.3.1** Valutazione del caso d'uso — *sottosezione*, p. 20-22
+    - elenco/tabella: 3 livelli di rischio (perché costruire), da alto a basso (p. 20)
+    - **§ 1.3.1.1** Il ruolo dell'IA e degli umani nell'applicazione — *paragrafo*, p. 21-22
+      - elenco/tabella: 3 modi di usare l'IA in un chatbot di assistenza clienti (p. 21)
+      - elenco/tabella: Crawl-Walk-Run (Microsoft, 2023) (p. 21)
+      - **§ 1.3.1.1.1** Critico o complementare — *voce di elenco*, p. 21
+      - **§ 1.3.1.1.2** Reattivo o proattivo — *voce di elenco*, p. 21
+      - **§ 1.3.1.1.3** Dinamico o statico — *voce di elenco*, p. 21
+    - **§ 1.3.1.2** Difendibilità del prodotto IA — *paragrafo*, p. 22
+      - elenco/tabella: 3 tipi di vantaggio competitivo nell'IA (p. 22)
+  - **§ 1.3.2** Definire le aspettative — *sottosezione*, p. 22-23
+    - elenco/tabella: Metriche di business di un chatbot di assistenza (4 domande) (p. 22)
+    - elenco/tabella: Gruppi di metriche per la soglia di utilità (p. 23)
+  - **§ 1.3.3** Pianificazione delle pietre miliari — *sottosezione*, p. 23
+  - **§ 1.3.4** Manutenzione — *sottosezione*, p. 23-24
+- **§ 1.4** Lo stack dell'ingegneria dell'intelligenza artificiale — *sezione*, p. 25-28
+  - **§ 1.4.1** I tre livelli dello stack dell'IA — *sottosezione*, p. 26-27
+    - elenco/tabella: Figura 1-14: i tre livelli e le loro responsabilità (dalla figura) (p. 27)
+    - **§ 1.4.1.1** Sviluppo dell'applicazione (livello dello stack) — *voce di elenco*, p. 26
+    - **§ 1.4.1.2** Sviluppo di modelli (livello dello stack) — *voce di elenco*, p. 26
+    - **§ 1.4.1.3** Infrastruttura (livello dello stack) — *voce di elenco*, p. 26
+  - **§ 1.4.2** Ingegneria dell'IA ed ingegneria del ML a confronto — *sottosezione*, p. 28-29
+    - elenco/tabella: 3 differenze tra ingegneria IA e ingegneria ML (p. 28)
+    - elenco/tabella: 2 categorie di adattamento del modello (p. 28)
+    - **§ 1.4.2.1** Sviluppo di modelli — *paragrafo*, p. 29-31
+      - elenco/tabella: Tabella 1-4: sviluppo del modello, ML tradizionale vs modelli di base (p. 31)
+      - **§ 1.4.2.1.1** Modellazione e addestramento — *sottoparagrafo*, p. 29
+      - **§ 1.4.2.1.2** Sulle differenze tra addestramento, pre-addestramento, perfezionamento e post-addestramento — *box con titolo*, p. 30
+        - elenco/tabella: Le 3 fasi di addestramento (p. 30)
+        - **§ 1.4.2.1.2.1** Pre-addestramento — *voce di elenco*, p. 30
+        - **§ 1.4.2.1.2.2** Ottimizzazione (perfezionamento) — *voce di elenco*, p. 30
+        - **§ 1.4.2.1.2.3** Post-addestramento — *voce di elenco*, p. 30
+      - **§ 1.4.2.1.3** Ingegneria dei dataset — *sottoparagrafo*, p. 30-31
+      - **§ 1.4.2.1.4** Ottimizzazione dell'inferenza — *sottoparagrafo*, p. 31
+    - **§ 1.4.2.2** Sviluppo dell'applicazione — *paragrafo*, p. 31-33
+      - elenco/tabella: Tabella 1-6: sviluppo dell'app, ML tradizionale vs modelli di base (p. 33)
+      - **§ 1.4.2.2.1** Valutazione — *sottoparagrafo*, p. 31-32
+        - elenco/tabella: Tabella 1-5: MMLU, Gemini vs altri (dati leggibili) (p. 32)
+      - **§ 1.4.2.2.2** Ingegneria dei prompt e costruzione del contesto — *sottoparagrafo*, p. 32
+      - **§ 1.4.2.2.3** Interfaccia IA — *sottoparagrafo*, p. 32-33
+        - elenco/tabella: 4 interfacce che si stanno diffondendo (p. 32)
+  - **§ 1.4.3** Ingegneria dell'intelligenza artificiale contro ingegneria full-stack — *sottosezione*, p. 33
+- **§ 1.5** Riepilogo — *sezione*, p. 34
+
+## Capitolo 10
+
+- **§ 10.0** Introduzione al capitolo 10 (Architettura dell'ingegneria dell'IA e feedback degli utenti) — *introduzione*, p. 1
+- **§ 10.1** Architettura dell'intelligenza artificiale — *sezione*, p. 1-2
+  - elenco/tabella: I 5 passi per far crescere l'architettura (p. 2)
+  - elenco/tabella: Figura 10-10: architettura finale (componenti, dalla figura) (p. 13)
+  - **§ 10.1.1** Fase 1. Migliorare il contesto — *sottosezione*, p. 2-3
+  - **§ 10.1.2** Passo 2. Inserire i guardrail — *sottosezione*, p. 3-6
+    - **§ 10.1.2.1** Guardrail sugli input — *paragrafo*, p. 3-4
+      - elenco/tabella: 3 modi in cui le informazioni private escono (p. 3)
+      - elenco/tabella: Classi comuni di dati sensibili (p. 3)
+    - **§ 10.1.2.2** Guardrail sugli output — *paragrafo*, p. 4-5
+      - elenco/tabella: Fallimenti di output: qualità e sicurezza (p. 4)
+    - **§ 10.1.2.3** Implementazione dei guardrail — *paragrafo*, p. 5-6
+  - **§ 10.1.3** Passo 3. Aggiungi router e gateway per i modelli — *sottosezione*, p. 6-9
+    - **§ 10.1.3.1** Router — *paragrafo*, p. 6-7
+      - elenco/tabella: Esempi di instradamento in un chatbot di assistenza (p. 6)
+    - **§ 10.1.3.2** Gateway — *paragrafo*, p. 7-9
+      - **§ 10.1.3.2.1** Box NOTE (senza titolo): il gateway di strumenti — *box senza titolo*, p. 9
+  - **§ 10.1.4** Passo 4. Ridurre la latenza con la cache — *sottosezione*, p. 9-11
+    - **§ 10.1.4.1** Exact caching — *paragrafo*, p. 10
+      - **§ 10.1.4.1.1** Box WARNING (senza titolo): la cache può causare perdite di dati — *box senza titolo*, p. 10
+    - **§ 10.1.4.2** Semantic caching — *paragrafo*, p. 10-11
+      - elenco/tabella: Similarità semantica in 3 passi (p. 10)
+  - **§ 10.1.5** Passo 5. Aggiungere modelli di agenti — *sottosezione*, p. 11-13
+  - **§ 10.1.6** Monitoraggio e osservabilità a confronto (sezione) — *sottosezione*, p. 13-14
+    - elenco/tabella: 3 metriche DevOps per la qualità dell'osservabilità (p. 13)
+    - **§ 10.1.6.1** Monitoraggio e osservabilità a confronto (box) — *box con titolo*, p. 14
+    - **§ 10.1.6.2** Metriche — *paragrafo*, p. 14-15
+      - elenco/tabella: Segnali di conversazione da monitorare (5 domande) (p. 14)
+      - elenco/tabella: Metriche di latenza (p. 15)
+    - **§ 10.1.6.3** Log e tracce di esecuzione — *paragrafo*, p. 15-17
+      - elenco/tabella: Processo di debug in produzione (3 passi) (p. 15)
+    - **§ 10.1.6.4** Rilevamento del drift — *paragrafo*, p. 17-18
+      - elenco/tabella: 3 tipi di drift (p. 17)
+      - **§ 10.1.6.4.1** Modifiche al prompt del sistema — *voce di elenco*, p. 17
+      - **§ 10.1.6.4.2** Cambiamenti nel comportamento dell'utente — *voce di elenco*, p. 18
+      - **§ 10.1.6.4.3** Modifiche al modello sottostante — *voce di elenco*, p. 18
+  - **§ 10.1.7** Orchestrazione della pipeline IA — *sottosezione*, p. 18-19
+    - elenco/tabella: Esempio di concatenamento in 6 passi (p. 18)
+    - elenco/tabella: 3 aspetti per valutare un orchestratore (p. 19)
+    - **§ 10.1.7.1** Definizione dei componenti — *voce di elenco*, p. 18
+    - **§ 10.1.7.2** Concatenamento — *voce di elenco*, p. 18
+    - **§ 10.1.7.3** Box WARNING (senza titolo): orchestratore IA ≠ orchestratore di workflow — *box senza titolo*, p. 19
+    - **§ 10.1.7.4** Integrazione ed estensibilità — *voce di elenco*, p. 19
+    - **§ 10.1.7.5** Supporto per pipeline complesse — *voce di elenco*, p. 19
+    - **§ 10.1.7.6** Facilità d'uso, prestazioni e scalabilità — *voce di elenco*, p. 19
+- **§ 10.2** Feedback dell'utente — *sezione*, p. 19
+  - **§ 10.2.1** Estrazione del feedback conversazionale — *sottosezione*, p. 20-23
+    - elenco/tabella: 3 usi del feedback estratto dalle conversazioni (p. 20)
+    - **§ 10.2.1.1** Feedback in linguaggio naturale — *paragrafo*, p. 20-22
+      - elenco/tabella: Segnali di feedback in linguaggio naturale (p. 21)
+      - **§ 10.2.1.1.1** Terminazione anticipata — *sottoparagrafo*, p. 21
+      - **§ 10.2.1.1.2** Correzione degli errori — *sottoparagrafo*, p. 21-22
+      - **§ 10.2.1.1.3** Reclami — *sottoparagrafo*, p. 22
+        - elenco/tabella: Tabella 10-1: 8 gruppi di feedback (FITS) (p. 22)
+      - **§ 10.2.1.1.4** Sentiment — *sottoparagrafo*, p. 22
+    - **§ 10.2.1.2** Altri feedback conversazionali — *paragrafo*, p. 22-23
+      - elenco/tabella: Feedback dalle azioni dell'utente (p. 22)
+      - **§ 10.2.1.2.1** Rigenerazione — *sottoparagrafo*, p. 22-23
+      - **§ 10.2.1.2.2** Organizzazione delle conversazioni — *sottoparagrafo*, p. 23
+      - **§ 10.2.1.2.3** Lunghezza della conversazione — *sottoparagrafo*, p. 23
+      - **§ 10.2.1.2.4** Diversità di dialogo — *sottoparagrafo*, p. 23
+  - **§ 10.2.2** Design del feedback — *sottosezione*, p. 23-31
+    - **§ 10.2.2.1** Quando raccogliere il feedback — *paragrafo*, p. 24-27
+      - elenco/tabella: 3 momenti in cui il feedback è prezioso (p. 24)
+      - **§ 10.2.2.1.1** All'inizio — *sottoparagrafo*, p. 24
+      - **§ 10.2.2.1.2** Quando succede qualcosa di brutto — *sottoparagrafo*, p. 24-25
+      - **§ 10.2.2.1.3** Quando il modello ha poca fiducia — *sottoparagrafo*, p. 26-27
+    - **§ 10.2.2.2** Come raccogliere i feedback — *paragrafo*, p. 28-31
+      - elenco/tabella: Le 3 opzioni di Midjourney e il loro segnale (p. 28)
+  - **§ 10.2.3** Limiti del feedback — *sottosezione*, p. 31
+    - **§ 10.2.3.1** Pregiudizi — *paragrafo*, p. 31-32
+      - elenco/tabella: 4 pregiudizi del feedback (p. 31)
+      - **§ 10.2.3.1.1** Pregiudizio di indulgenza — *voce di elenco*, p. 31-32
+        - elenco/tabella: Le 5 opzioni testuali al posto delle stelle (esempio Uber, non convalidate) (p. 32)
+      - **§ 10.2.3.1.2** Casualità — *voce di elenco*, p. 32
+      - **§ 10.2.3.1.3** Pregiudizio di posizione — *voce di elenco*, p. 32
+      - **§ 10.2.3.1.4** Pregiudizio delle preferenze — *voce di elenco*, p. 32
+    - **§ 10.2.3.2** Ciclo di feedback degenerato — *paragrafo*, p. 32-33
+- **§ 10.3** Riepilogo — *sezione*, p. 33

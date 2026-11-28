@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ripasso finale · __TITOLO__</title>
+<style>
+@page { size: A4 landscape; margin: 7mm 8mm; }
+:root { --ink:#1B2A3A; --mute:#5B6B7B; --hl:#F2D74E; --paper:#fff; }
+* { box-sizing:border-box; }
+body { margin:0; font: 6.4pt/1.28 "Segoe UI", system-ui, -apple-system, sans-serif; color:var(--ink); background:var(--paper); }
+header { display:flex; justify-content:space-between; align-items:baseline; border-bottom:1.2pt solid var(--ink); padding-bottom:1.5mm; margin-bottom:1.8mm; }
+h1 { font: 600 11pt/1.1 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; margin:0; }
+h1 mark { background: linear-gradient(transparent 45%, var(--hl) 45% 92%, transparent 92%); color:inherit; padding:0 .2em; }
+.leg { color:var(--mute); }
+.leg .ln { margin-left:.6em; }
+ul { list-style:none; margin:0; padding:0; columns:3; column-gap:4.5mm; column-rule: .4pt solid #C8D2DC; }
+li { break-inside:avoid; padding: .45mm 0 .45mm calc(var(--p) * 2.6mm); }
+li b { font-variant-numeric: tabular-nums; color:var(--mute); font-weight:600; }
+li .t { font-weight:650; }
+li i { color:var(--mute); font-style:normal; }
+li .c { color:#2E3E4E; }
+li.h1 { margin-top:1mm; border-top:.6pt solid var(--ink); padding-top:.8mm; }
+li.h1 .t { font: 650 7.6pt/1.2 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; background: linear-gradient(transparent 50%, var(--hl) 50% 92%, transparent 92%); }
+li.box .t::before { content:"▣ "; }
+li.voce .t { font-weight:500; font-style:italic; }
+.ln { white-space:nowrap; color:#1D5E8C; font-weight:600; }
+.ln.pr { color:#7A6A2E; font-weight:500; }
+@media screen { body { max-width: 297mm; margin: 8mm auto; padding: 6mm; box-shadow: 0 0 0 1px #C8D2DC; } }
+</style>
+</head>
+<body>
+<header>
+ <h1><mark>Ripasso finale</mark> · __TITOLO__</h1>
+ <div class="leg">▣ box · <i>corsivo</i> = voce di elenco · <span class="ln">→ 1.2</span> collegamento dichiarato nel testo <span class="ln pr">→ 1.2</span> collegamento proposto (mio) · p. = pagina del PDF</div>
+</header>
+<ul>
+__RIGHE__
+</ul>
+</body>
+</html>

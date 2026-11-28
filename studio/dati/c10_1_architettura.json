@@ -1,0 +1,1244 @@
+[
+ {
+  "id": "c10-intro",
+  "cap": 10,
+  "p": "1",
+  "liv": "INTRO",
+  "padre": null,
+  "titolo": "Introduzione al capitolo 10 (Architettura dell'ingegneria dell'IA e feedback degli utenti)",
+  "cos": "L'apertura del capitolo: dopo aver visto le singole tecniche, si vede come unirle in prodotti di successo (architettura) e come raccogliere il feedback degli utenti.",
+  "punti": [
+   "Il libro finora ha trattato le tecniche per adattare i modelli di base; qui si uniscono per realizzare prodotti.",
+   "Approccio graduale: si parte dall'architettura più semplice e si aggiungono componenti per risolverne le sfide.",
+   "L'unico modo per sapere se un'applicazione funziona è metterla davanti agli utenti.",
+   "Per l'IA il feedback è ancora più cruciale: è una fonte di dati per migliorare i modelli.",
+   "L'interfaccia conversazionale rende più facile dare feedback, ma più difficile estrarre i segnali."
+  ],
+  "dettagli": [
+   {
+    "t": "Scopo del capitolo.",
+    "q": "si parlerà di come unire queste tecniche per realizzare prodotti di successo",
+    "p": 1
+   },
+   {
+    "t": "Approccio graduale.",
+    "q": "questo capitolo adotta un approccio graduale",
+    "p": 1
+   },
+   {
+    "t": "Feedback come fonte di dati.",
+    "q": "il feedback degli utenti ha un ruolo\nancora più cruciale come fonte di dati per migliorare i modelli",
+    "p": 1
+   },
+   {
+    "t": "Facile da dare, difficile da estrarre.",
+    "q": "L’interfaccia conversazionale rende più facile per gli utenti fornire\nfeedback ma più difficile per gli sviluppatori estrarre segnali",
+    "p": 1
+   }
+  ],
+  "risposta": "Il capitolo 10 mette insieme tutto il libro. Finora si sono viste tante tecniche separate per adattare i modelli di base; qui si vede come unirle per costruire prodotti di successo. Siccome la scelta può sembrare opprimente, il capitolo procede per gradi: parte dall'architettura più semplice, mostra i suoi problemi e aggiunge componenti per risolverli. La seconda parte riguarda il feedback degli utenti, perché l'unico modo per sapere se un'applicazione funziona è metterla davanti agli utenti. Per l'IA il feedback conta ancora di più, perché è anche una fonte di dati per migliorare i modelli. L'interfaccia conversazionale rende facile dare feedback, ma difficile per gli sviluppatori estrarne i segnali.",
+  "domande": [
+   {
+    "d": "Quali sono le due parti del capitolo?",
+    "r": "L'architettura comune delle applicazioni di IA (costruita per passi) e il feedback degli utenti."
+   },
+   {
+    "d": "Perché il feedback è più importante per le applicazioni di IA?",
+    "r": "Perché, oltre a guidare il prodotto, è una fonte di dati per migliorare i modelli."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-architettura",
+    "dich": true,
+    "perche": "prima parte"
+   },
+   {
+    "id": "c10-feedback",
+    "dich": true,
+    "perche": "seconda parte"
+   },
+   {
+    "id": "c1-stack",
+    "dich": false,
+    "perche": "il cap. 1 ha presentato le tecniche che qui si uniscono"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-architettura",
+  "cap": 10,
+  "p": "1-2",
+  "liv": "H1",
+  "padre": null,
+  "titolo": "Architettura dell'intelligenza artificiale",
+  "cos": "Sezione che costruisce passo dopo passo un'architettura generale per applicazioni di IA: dalla forma più semplice (query → modello → risposta) all'aggiunta di contesto, guardrail, router e gateway, cache e modelli di agenti; poi monitoraggio e orchestrazione.",
+  "punti": [
+   "Le applicazioni di IA condividono molti componenti; l'architettura è stata convalidata da diverse aziende, ma alcune app possono discostarsene.",
+   "Forma più semplice (Figura 10-1): query → modello → risposta, senza contesto, guardrail né ottimizzazione.",
+   "Il riquadro Model API comprende sia API di terze parti (OpenAI, Google, Anthropic) sia modelli self-hosted.",
+   "Cinque passi da aggiungere secondo le esigenze; l'ordine va adattato alla propria applicazione.",
+   "Monitoraggio e osservabilità alla fine del processo; poi l'orchestrazione (concatenazione dei componenti)."
+  ],
+  "dettagli": [
+   {
+    "t": "Architettura convalidata.",
+    "q": "L’architettura qui proposta è stata convalidata da diverse aziende",
+    "p": 1
+   },
+   {
+    "t": "Forma più semplice.",
+    "q": "Nella sua forma più semplice, l’applicazione riceve una query e la invia al modello",
+    "p": 1
+   },
+   {
+    "t": "Nessun aumento del contesto, guardrail, ottimizzazione.",
+    "q": "Non c'è nessun aumento del contesto, nessun guardrail e nessuna ottimizzazione",
+    "p": 1
+   },
+   {
+    "t": "Model API: terze parti e self-hosted.",
+    "q": "si riferisce sia alle API di terze parti (ad esempio OpenAI, Google, Anthropic) che ai modelli self-hosted",
+    "p": 1
+   },
+   {
+    "t": "Seguire l'ordine più sensato.",
+    "q": "Dovresti\nseguire l’ordine che ha più senso per la tua applicazione",
+    "p": 2
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "I 5 passi per far crescere l'architettura",
+    "p": 2,
+    "voci": [
+     "Migliorare il contesto: accesso a fonti di dati e strumenti esterni.",
+     "Mettere protezioni (guardrail) per sistema e utenti.",
+     "Aggiungere router di modelli e gateway.",
+     "Ottimizzare latenza e costi con la cache.",
+     "Aggiungere logica complessa e azioni di scrittura."
+    ]
+   },
+   {
+    "titolo": "Figura 10-10: architettura finale (componenti, dalla figura)",
+    "p": 13,
+    "voci": [
+     "Cache (sulla query e sulle azioni di lettura)",
+     "Costruzione del contesto (RAG, agente, riscrittura della query)",
+     "Azioni di sola lettura e database",
+     "Guardrail di input (es. redazione delle PII)",
+     "Model gateway con instradamento, generazione, punteggio",
+     "Guardrail di output (sicurezza/verifica, output strutturati)",
+     "Azioni di scrittura (ordini, e-mail)"
+    ]
+   }
+  ],
+  "risposta": "Questa sezione costruisce un'architettura generale per le applicazioni di IA, partendo dalla forma più semplice: l'applicazione riceve una query, la manda al modello e restituisce la risposta, senza contesto, senza protezioni e senza ottimizzazioni. Il modello può essere un'API di terze parti, come OpenAI o Anthropic, oppure self-hosted. Poi si aggiungono componenti in cinque passi: primo, migliorare il contesto dando al modello accesso a dati e strumenti; secondo, i guardrail; terzo, router e gateway; quarto, la cache per latenza e costi; quinto, logica complessa e azioni di scrittura, cioè gli agenti. L'autore precisa che l'ordine va adattato all'applicazione. Alla fine si parla di monitoraggio e osservabilità e di orchestrazione della pipeline.",
+  "domande": [
+   {
+    "d": "Quali sono i cinque passi?",
+    "r": "1 migliorare il contesto; 2 guardrail; 3 router e gateway; 4 cache; 5 logica complessa e azioni di scrittura (modelli di agenti)."
+   },
+   {
+    "d": "Com'è l'architettura più semplice?",
+    "r": "Query → modello → risposta all'utente (Figura 10-1), senza aumento del contesto, guardrail né ottimizzazione."
+   },
+   {
+    "d": "L'ordine dei passi è obbligatorio?",
+    "r": "No: è la progressione comune in produzione, ma si deve seguire l'ordine che ha più senso per la propria applicazione."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-contesto",
+    "dich": true,
+    "perche": "passo 1"
+   },
+   {
+    "id": "c10-guardrail",
+    "dich": true,
+    "perche": "passo 2"
+   },
+   {
+    "id": "c10-router-gateway",
+    "dich": true,
+    "perche": "passo 3"
+   },
+   {
+    "id": "c10-cache",
+    "dich": true,
+    "perche": "passo 4"
+   },
+   {
+    "id": "c10-agenti",
+    "dich": true,
+    "perche": "passo 5"
+   },
+   {
+    "id": "c10-monitoraggio",
+    "dich": true,
+    "perche": "trattato alla fine del processo"
+   },
+   {
+    "id": "c10-orchestrazione",
+    "dich": true,
+    "perche": "trattata in seguito"
+   }
+  ],
+  "aggiunte": [],
+  "note_testo": [
+   "Il testo chiama il primo passo «Fase 1» e i successivi «Passo 2–5»: è la stessa sequenza di cinque passi.",
+   "L'elenco «Figura 10-10» è letto dall'immagine, non dal testo."
+  ]
+ },
+ {
+  "id": "c10-contesto",
+  "cap": 10,
+  "p": "2-3",
+  "liv": "H2",
+  "padre": "c10-architettura",
+  "titolo": "Fase 1. Migliorare il contesto",
+  "cos": "Primo passo: aggiungere meccanismi che costruiscono il contesto pertinente per ogni query, con il recupero di dati (testi, immagini, tabelle) e con strumenti (API di ricerca web, notizie, meteo…).",
+  "punti": [
+   "Il contesto si costruisce con meccanismi di recupero (capitolo 6) e con strumenti che raccolgono informazioni tramite API.",
+   "La costruzione del contesto è come l'ingegneria delle caratteristiche per i modelli di base.",
+   "È quasi universalmente supportata dai fornitori (OpenAI, Claude, Gemini: caricare file e usare strumenti).",
+   "I fornitori si differenziano: limiti su tipi e numero di documenti; una soluzione RAG specializzata può caricarne quanti ne tiene il database vettoriale.",
+   "I framework differiscono anche per algoritmi di recupero e configurazioni (dimensione dei chunk) e, per gli strumenti, per i tipi supportati e l'esecuzione (funzioni parallele, lavori lunghi).",
+   "Risultato: Figura 10-2."
+  ],
+  "dettagli": [
+   {
+    "t": "Come l'ingegneria delle caratteristiche.",
+    "q": "La costruzione del contesto è come l’ingegneria delle caratteristiche per i modelli di base",
+    "p": 2
+   },
+   {
+    "t": "Supporto dei fornitori.",
+    "q": "fornitori come OpenAI, Claude e Gemini permettono agli\nutenti di caricare file e ai loro modelli di utilizzare strumenti",
+    "p": 2
+   },
+   {
+    "t": "RAG specializzata vs API generica.",
+    "q": "Una soluzione RAG specializzata potrebbe permetterti di caricare tutti i documenti che il tuo database vettoriale è in grado di\ncontenere",
+    "p": 2
+   },
+   {
+    "t": "Dimensione dei chunk.",
+    "q": "come le dimensioni dei chunk",
+    "p": 2
+   }
+  ],
+  "risposta": "Il primo passo per far crescere l'architettura è migliorare il contesto, cioè fare in modo che per ogni query il sistema raccolga le informazioni che servono al modello per rispondere. Lo si fa con meccanismi di recupero, per testi, immagini e dati tabellari, e con strumenti che il modello può usare tramite API, come la ricerca web, le notizie o il meteo. L'autore dice che la costruzione del contesto è per i modelli di base quello che l'ingegneria delle caratteristiche era per il ML tradizionale. Per questo quasi tutti i fornitori la supportano: OpenAI, Claude e Gemini permettono di caricare file e usare strumenti. Però ci sono differenze, per esempio nel numero di documenti caricabili, negli algoritmi di recupero e nei tipi di strumenti supportati.",
+  "domande": [
+   {
+    "d": "A cosa paragona l'autore la costruzione del contesto?",
+    "r": "All'ingegneria delle caratteristiche per i modelli di base: fornisce al modello le informazioni necessarie per produrre l'output."
+   },
+   {
+    "d": "In cosa possono differire le soluzioni di costruzione del contesto?",
+    "r": "Tipi e numero di documenti caricabili, algoritmi e configurazioni di recupero (es. dimensione dei chunk), tipi di strumenti e modalità di esecuzione (funzioni parallele, lavori di lunga durata)."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-guardrail",
+    "dich": true,
+    "perche": "passo successivo"
+   },
+   {
+    "id": "c1-prompt",
+    "dich": false,
+    "perche": "il cap. 1 introduce la costruzione del contesto insieme al prompt engineering"
+   },
+   {
+    "id": "c1-llm-base",
+    "dich": false,
+    "perche": "la RAG introdotta nel cap. 1"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-guardrail",
+  "cap": 10,
+  "p": "3-6",
+  "liv": "H2",
+  "padre": "c10-architettura",
+  "titolo": "Passo 2. Inserire i guardrail",
+  "cos": "Secondo passo: i guardrail riducono i rischi e proteggono te e gli utenti; vanno messi ovunque ci siano rischi e si dividono in guardrail sugli input e sugli output.",
+  "punti": [
+   "I guardrail vanno posizionati ogni volta che ci sono rischi.",
+   "Due famiglie: guardrail sugli input e guardrail sugli output.",
+   "Implementarli comporta compromessi (affidabilità vs latenza).",
+   "Risultato: Figura 10-4."
+  ],
+  "dettagli": [
+   {
+    "t": "Scopo.",
+    "q": "I guardrail aiutano a ridurre i rischi e a proteggere te e i tuoi utenti",
+    "p": 3
+   },
+   {
+    "t": "Divisione.",
+    "q": "possono essere suddivisi in guardrail sugli input e sugli output",
+    "p": 3
+   }
+  ],
+  "risposta": "Il secondo passo è inserire i guardrail, cioè protezioni che riducono i rischi per te e per i tuoi utenti. La regola è metterli dovunque ci sia un rischio. Si dividono in due famiglie. I guardrail sugli input proteggono soprattutto dalla fuga di informazioni private verso API esterne e dai prompt dannosi. I guardrail sugli output intercettano le risposte sbagliate o pericolose e stabiliscono come gestirle, per esempio ripetendo la richiesta o passando a un umano. Poi c'è il tema dell'implementazione, che comporta compromessi, soprattutto tra affidabilità e latenza.",
+  "domande": [
+   {
+    "d": "Dove vanno messi i guardrail?",
+    "r": "Ogni volta che ci sono dei rischi."
+   },
+   {
+    "d": "In quali due categorie si dividono?",
+    "r": "Guardrail sugli input e guardrail sugli output."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-guardrail-input",
+    "dich": true,
+    "perche": "sottosezione"
+   },
+   {
+    "id": "c10-guardrail-output",
+    "dich": true,
+    "perche": "sottosezione"
+   },
+   {
+    "id": "c10-guardrail-impl",
+    "dich": true,
+    "perche": "sottosezione"
+   },
+   {
+    "id": "c10-router-gateway",
+    "dich": true,
+    "perche": "passo successivo; alcuni gateway offrono guardrail"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-guardrail-input",
+  "cap": 10,
+  "p": "3-4",
+  "liv": "H3",
+  "padre": "c10-guardrail",
+  "titolo": "Guardrail sugli input",
+  "cos": "Protezioni sugli input che difendono da due rischi: la fuga di informazioni private verso API esterne e l'esecuzione di prompt dannosi che compromettono il sistema.",
+  "punti": [
+   "Due rischi: fuga di informazioni private verso API esterne; prompt sbagliati che compromettono il sistema (hacking dei prompt, capitolo 5).",
+   "I rischi si possono mitigare ma mai eliminare del tutto.",
+   "La fuga di dati è specifica delle API esterne: dati inviati fuori dall'organizzazione.",
+   "Tre cause di fuga di dati (elenco).",
+   "Strumenti che rilevano automaticamente i dati sensibili, spesso basati sull'IA.",
+   "Classi comuni di dati sensibili: informazioni personali, volti, parole chiave legate a proprietà intellettuale.",
+   "Due opzioni: bloccare l'intera query o rimuovere le informazioni sensibili (es. mascherare con [NUMERO DI TELEFONO]).",
+   "Dizionario inverso PII: rimappa il segnaposto all'informazione originale (Figura 10-3)."
+  ],
+  "dettagli": [
+   {
+    "t": "Due rischi.",
+    "q": "la fuga di informazioni private verso API esterne e l’esecuzione di\nprompt sbagliati che compromettono il sistema",
+    "p": 3
+   },
+   {
+    "t": "Mai eliminati del tutto.",
+    "q": "questi non potranno mai essere eliminati del tutto",
+    "p": 3
+   },
+   {
+    "t": "Nessun modo sicuro con API di terze parti.",
+    "q": "Non esiste un modo sicuro per eliminare le potenziali fughe di notizie quando si utilizzano API di terze parti",
+    "p": 3
+   },
+   {
+    "t": "Segnaposto [NUMERO DI TELEFONO].",
+    "q": "con il segnaposto [NUMERO DI TELEFONO]",
+    "p": 3
+   },
+   {
+    "t": "Dizionario inverso PII.",
+    "q": "utilizza un dizionario inverso PII che mappa questo segnaposto con le informazioni originali",
+    "p": 3
+   },
+   {
+    "t": "Esempio in nota: dipendente Samsung.",
+    "q": "un dipendente Samsung ha inserito le informazioni proprietarie di Samsung in ChatGPT",
+    "p": 34
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "3 modi in cui le informazioni private escono",
+    "p": 3,
+    "voci": [
+     "Un dipendente copia segreti aziendali o dati di un utente in un prompt verso un'API di terze parti.",
+     "Uno sviluppatore inserisce politiche e dati interni nel prompt di sistema.",
+     "Uno strumento recupera informazioni private da un database interno e le aggiunge al contesto."
+    ]
+   },
+   {
+    "titolo": "Classi comuni di dati sensibili",
+    "p": 3,
+    "voci": [
+     "Informazioni personali (numeri di identità, telefono, conti bancari)",
+     "Volti umani",
+     "Parole chiave e frasi legate a proprietà intellettuale o informazioni privilegiate"
+    ]
+   }
+  ],
+  "risposta": "I guardrail sugli input proteggono da due rischi: la fuga di informazioni private verso API esterne e i prompt dannosi che compromettono il sistema. I rischi si possono ridurre ma mai eliminare. La fuga di dati capita quando devi mandare dati fuori dall'organizzazione, per esempio se un dipendente incolla segreti aziendali in un prompt, se uno sviluppatore mette dati interni nel prompt di sistema o se uno strumento recupera dati privati da un database. Per difendersi si usano strumenti che rilevano i dati sensibili, come informazioni personali, volti o parole legate alla proprietà intellettuale. Poi si può bloccare la query oppure mascherare il dato, per esempio sostituendo il numero di telefono con un segnaposto, e rimetterlo nella risposta con un dizionario inverso PII.",
+  "domande": [
+   {
+    "d": "Come funziona il dizionario inverso PII?",
+    "r": "Il dato sensibile viene sostituito da un segnaposto (es. [NUMERO DI TELEFONO]) prima dell'invio; se la risposta contiene il segnaposto, il dizionario lo rimappa all'informazione originale (Figura 10-3)."
+   },
+   {
+    "d": "Quali sono le due opzioni se una query contiene dati sensibili?",
+    "r": "Bloccare l'intera query oppure rimuovere (mascherare) le informazioni sensibili."
+   },
+   {
+    "d": "Perché la fuga di dati è legata alle API esterne?",
+    "r": "Perché con un'API esterna devi inviare i tuoi dati all'esterno dell'organizzazione."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-guardrail-output",
+    "dich": true,
+    "perche": "l'altra famiglia di guardrail"
+   },
+   {
+    "id": "c10-orchestrazione",
+    "dich": true,
+    "perche": "la rimozione delle PII può girare in parallelo al routing (WARNING p. 19)"
+   },
+   {
+    "id": "c10-guardrail-impl",
+    "dich": false,
+    "perche": "il self-hosting riduce la necessità di guardrail sull'input"
+   }
+  ],
+  "aggiunte": [
+   "PII sta per «personally identifiable information» (informazioni di identificazione personale): il testo usa la sigla senza scioglierla in questo punto."
+  ]
+ },
+ {
+  "id": "c10-guardrail-output",
+  "cap": 10,
+  "p": "4-5",
+  "liv": "H3",
+  "padre": "c10-guardrail",
+  "titolo": "Guardrail sugli output",
+  "cos": "Protezioni sugli output con due funzioni: intercettare i fallimenti degli output e specificare la politica per gestire le diverse modalità di errore.",
+  "punti": [
+   "Bisogna capire come si presentano i fallimenti; il più semplice: risposta vuota quando non dovrebbe.",
+   "Fallimenti di qualità: risposte malformate (JSON non valido), allucinate, generalmente sbagliate.",
+   "Fallimenti di sicurezza: tossiche, con dati privati, che innescano esecuzione di strumenti/codice da remoto, che descrivono male l'azienda o i concorrenti.",
+   "Misurare anche il tasso di falsi rifiuti: un sistema troppo sicuro blocca richieste legittime.",
+   "Logica di retry: i modelli sono probabilistici, riprovare può dare una risposta diversa; ma aumenta latenza e costi.",
+   "Per ridurre la latenza: chiamate in parallelo (due richieste insieme, si sceglie la migliore).",
+   "Passare all'umano per i casi complessi: frasi specifiche, rabbia rilevata dal sentiment, dopo un certo numero di giri."
+  ],
+  "dettagli": [
+   {
+    "t": "Due funzioni.",
+    "q": "Intercettare i fallimenti degli output",
+    "p": 4
+   },
+   {
+    "t": "Esempio di JSON non valido.",
+    "q": "l’applicazione si aspetta un JSON e\nil modello genera un JSON non valido",
+    "p": 4
+   },
+   {
+    "t": "Tasso di falsi rifiuti.",
+    "q": "anche\ndel tasso di falsi rifiuti",
+    "p": 5
+   },
+   {
+    "t": "Latenza raddoppiata.",
+    "q": "la latenza percepita dall’utente raddoppierà",
+    "p": 5
+   },
+   {
+    "t": "Due chiamate in parallelo.",
+    "q": "invia la\nquery al modello due volte allo stesso tempo, ricevi due risposte e scegli quella migliore",
+    "p": 5
+   },
+   {
+    "t": "Trasferimento quando si rileva rabbia.",
+    "q": "quando il suo modello di analisi del sentiment rileva\nla rabbia nei messaggi degli utenti",
+    "p": 5
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "Fallimenti di output: qualità e sicurezza",
+    "p": 4,
+    "voci": [
+     "Qualità: risposte malformate; non coerenti con i fatti (allucinate); generalmente sbagliate.",
+     "Sicurezza: tossiche; con informazioni private e sensibili; che innescano esecuzione di strumenti e codice da remoto; che descrivono in modo errato l'azienda o i concorrenti."
+    ]
+   }
+  ],
+  "risposta": "I guardrail sugli output hanno due funzioni: intercettare gli output sbagliati e decidere come gestire ogni tipo di errore. Il fallimento più semplice è una risposta vuota. Poi ci sono i problemi di qualità, come un JSON non valido, risposte allucinate o semplicemente pessime, e i problemi di sicurezza, come risposte tossiche, con dati privati, che fanno eseguire codice da remoto o che parlano male dell'azienda. Attenzione però anche ai falsi rifiuti: un sistema troppo prudente blocca richieste legittime. Molti errori si risolvono riprovando, perché i modelli sono probabilistici, ma questo aumenta latenza e costi; per contenerli si possono mandare due richieste in parallelo e scegliere la migliore. Per i casi difficili si passa a un operatore umano.",
+  "domande": [
+   {
+    "d": "Perché la logica di retry funziona e qual è il suo costo?",
+    "r": "Funziona perché i modelli sono probabilistici e una nuova richiesta può dare una risposta diversa; costa latenza e chiamate API in più (latenza raddoppiata se si riprova dopo il fallimento)."
+   },
+   {
+    "d": "Cos'è il tasso di falsi rifiuti e perché conta?",
+    "r": "La frequenza con cui il sistema blocca richieste legittime: un sistema troppo sicuro interrompe il lavoro degli utenti e li frustra."
+   },
+   {
+    "d": "Quando si passa a un operatore umano?",
+    "r": "Per richieste complesse: query con frasi specifiche, quando un modello di sentiment rileva rabbia, o dopo un certo numero di giri per evitare loop."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-guardrail-input",
+    "dich": true,
+    "perche": "l'altra famiglia"
+   },
+   {
+    "id": "c10-guardrail-impl",
+    "dich": true,
+    "perche": "implementazione"
+   },
+   {
+    "id": "c10-metriche",
+    "dich": false,
+    "perche": "gli errori di formato sono i più facili da monitorare"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-guardrail-impl",
+  "cap": 10,
+  "p": "5-6",
+  "liv": "H3",
+  "padre": "c10-guardrail",
+  "titolo": "Implementazione dei guardrail",
+  "cos": "Come implementare i guardrail: comportano compromessi (affidabilità vs latenza), funzionano male in streaming, dipendono da self-hosting o API, e possono stare a più livelli.",
+  "punti": [
+   "Compromesso tra affidabilità e latenza: alcuni team danno priorità alla latenza.",
+   "Modalità di completamento in flusso (streaming): i token arrivano man mano, ma le risposte parziali sono difficili da valutare, quindi contenuti non sicuri possono arrivare prima del blocco.",
+   "API di terze parti: i fornitori danno molti guardrail pronti; self-hosting: non invii richieste fuori, servono meno guardrail sull'input.",
+   "Livelli: i fornitori di modelli (equilibrio tra sicurezza e flessibilità) e gli sviluppatori di applicazioni.",
+   "Soluzioni pronte: Purple Llama (Meta), NeMo Guardrails (NVIDIA), PyRIT (Azure), filtri contenuti IA di Azure, API Perspective, API di moderazione di OpenAI.",
+   "Una soluzione guardrail protegge spesso sia input sia output; anche alcuni gateway offrono guardrail.",
+   "Figura 10-4: gli strumenti di scoring sono messi tra le API dei modelli."
+  ],
+  "dettagli": [
+   {
+    "t": "Compromesso affidabilità/latenza.",
+    "q": "Uno di questi è il compromesso tra affidabilità e latenza",
+    "p": 5
+   },
+   {
+    "t": "Streaming.",
+    "q": "I guardrail di output potrebbero non funzionare bene nella modalità di completamento del flusso",
+    "p": 5
+   },
+   {
+    "t": "Risposte parziali difficili da valutare.",
+    "q": "è difficile valutare le risposte parziali",
+    "p": 5
+   },
+   {
+    "t": "Soluzioni pronte.",
+    "q": "Purple Llama di Meta, NeMo Guardrails di\nNVIDIA, PyRIT di Azure",
+    "p": 5
+   },
+   {
+    "t": "Equilibrio dei fornitori.",
+    "q": "devono trovare un equilibrio tra sicurezza e flessibilità",
+    "p": 5
+   }
+  ],
+  "risposta": "Implementare i guardrail significa gestire dei compromessi. Il primo è tra affidabilità e latenza: ogni controllo rallenta, e secondo alcuni team, sentiti dall'autore, la latenza è più importante. Il secondo riguarda lo streaming: se i token arrivano all'utente man mano, è difficile valutare una risposta parziale, quindi un contenuto non sicuro può arrivare prima che il guardrail lo blocchi. Conta anche dove gira il modello: con API di terze parti molti guardrail sono già forniti, mentre con il self-hosting non mandi dati fuori e servono meno guardrail sull'input. I guardrail possono essere messi dai fornitori di modelli, che bilanciano sicurezza e flessibilità, o dagli sviluppatori, con soluzioni pronte come NeMo Guardrails di NVIDIA o l'API di moderazione di OpenAI.",
+  "domande": [
+   {
+    "d": "Perché i guardrail di output funzionano male in streaming?",
+    "r": "Perché i token vengono trasmessi man mano e le risposte parziali sono difficili da valutare: risposte non sicure possono arrivare all'utente prima del blocco."
+   },
+   {
+    "d": "Come cambia il bisogno di guardrail tra API e self-hosting?",
+    "r": "Con API di terze parti i fornitori danno molti guardrail pronti; con il self-hosting non invii richieste all'esterno, quindi servono meno guardrail sull'input."
+   },
+   {
+    "d": "Cita tre soluzioni guardrail pronte.",
+    "r": "Purple Llama di Meta, NeMo Guardrails di NVIDIA, PyRIT di Azure (anche filtri di Azure, API Perspective, API di moderazione di OpenAI)."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-gateway",
+    "dich": true,
+    "perche": "alcuni model gateway offrono guardrail"
+   },
+   {
+    "id": "c10-riepilogo",
+    "dich": true,
+    "perche": "il riepilogo: i guardrail possono stare nel servizio di inferenza, nel gateway o come componente indipendente"
+   }
+  ],
+  "aggiunte": [
+   "«Streaming» è il termine inglese che uso per la «modalità di completamento del flusso» del testo."
+  ]
+ },
+ {
+  "id": "c10-router-gateway",
+  "cap": 10,
+  "p": "6-9",
+  "liv": "H2",
+  "padre": "c10-architettura",
+  "titolo": "Passo 3. Aggiungi router e gateway per i modelli",
+  "cos": "Terzo passo: quando l'applicazione usa più modelli, router e gateway aiutano a gestire complessità e costi del servire più modelli.",
+  "punti": [
+   "Router: manda ogni query alla soluzione più adatta.",
+   "Gateway: interfaccia unificata e sicura verso modelli diversi.",
+   "Nell'architettura il gateway sostituisce il box Model API (Figura 10-7)."
+  ],
+  "dettagli": [
+   {
+    "t": "Scopo.",
+    "q": "nascono i router e i gateway che ti aiutano a gestire la complessità\ne i costi legati al servizio di più modelli",
+    "p": 6
+   },
+   {
+    "t": "Il gateway sostituisce il box Model API.",
+    "q": "il gateway sostituisce il box API del modello",
+    "p": 9
+   }
+  ],
+  "risposta": "Il terzo passo serve quando l'applicazione cresce e usa più modelli: per gestire la complessità e i costi si aggiungono router e gateway. Il router decide dove mandare ogni query: per esempio verso un modello specializzato, verso uno più economico o verso un operatore umano. Il gateway è uno strato intermedio che offre un'interfaccia unica e sicura verso tutti i modelli, sia self-hosted sia commerciali, e gestisce accessi, costi e fallback. Nell'architettura il gateway prende il posto del box Model API, come mostra la Figura 10-7.",
+  "domande": [
+   {
+    "d": "Qual è la differenza tra router e gateway?",
+    "r": "Il router decide verso quale soluzione indirizzare ogni query; il gateway fornisce un'interfaccia unificata e sicura per accedere ai diversi modelli."
+   },
+   {
+    "d": "Che cosa sostituisce il gateway nell'architettura?",
+    "r": "Il box Model API (Figura 10-7)."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-router",
+    "dich": true,
+    "perche": "sottosezione"
+   },
+   {
+    "id": "c10-gateway",
+    "dich": true,
+    "perche": "sottosezione"
+   },
+   {
+    "id": "c10-cache",
+    "dich": true,
+    "perche": "passo successivo"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-router",
+  "cap": 10,
+  "p": "6-7",
+  "liv": "H3",
+  "padre": "c10-router-gateway",
+  "titolo": "Router",
+  "cos": "Componente che, invece di usare un solo modello per tutte le query, indirizza ogni tipo di query verso la soluzione più adatta; di solito è un classificatore di intenti.",
+  "punti": [
+   "Vantaggi: modelli specializzati (es. problemi tecnici, fatturazione) e risparmio (query semplici a modelli economici).",
+   "Classificatore di intenti: prevede cosa vuole fare l'utente e indirizza la query.",
+   "Evita conversazioni fuori tema (es. «per chi voteresti?» → risposta standard, senza chiamata API).",
+   "Rileva query ambigue e chiede chiarimenti («congelamento»: account o meteo?).",
+   "Predittore dell'azione successiva per gli agenti (interprete di codice o API di ricerca?); per la memoria, da quale parte attingere (es. documento su Melbourne vs ricerca web).",
+   "Spesso modelli piccoli adattati (GPT-2, BERT, Llama 7B) o addestrati da zero; devono essere veloci ed economici.",
+   "Adattare il contesto ai limiti: query da 1.000 token, modello da 4K, ricerca che restituisce 8.000 token → troncare o cambiare modello.",
+   "Il routing avviene spesso prima del recupero, ma anche dopo; schema comune: instradamento → recupero → generazione → punteggio (Figura 10-5)."
+  ],
+  "dettagli": [
+   {
+    "t": "Classificatore di intenti.",
+    "q": "Un router consiste in genere in un classificatore di intenti",
+    "p": 6
+   },
+   {
+    "t": "Risposta standard sulle elezioni.",
+    "q": "In quanto chatbot, non ho la possibilità di\nvotare",
+    "p": 6
+   },
+   {
+    "t": "Query ambigua «congelamento».",
+    "q": "Vuoi congelare il tuo account o stai parlando del tempo?",
+    "p": 6
+   },
+   {
+    "t": "Modelli piccoli come classificatori.",
+    "q": "GPT-2, BERT e Llama 7B come classificatori di intenti",
+    "p": 7
+   },
+   {
+    "t": "Esempio dei limiti di contesto.",
+    "q": "Consideriamo una query da 1.000 token destinata a un modello con un limite di contesto di 4K",
+    "p": 7
+   },
+   {
+    "t": "Schema comune.",
+    "q": "instradamento—recupero—generazione—punteggio è un modello di\napplicazione dell’intelligenza artificiale molto più comune",
+    "p": 7
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "Esempi di instradamento in un chatbot di assistenza",
+    "p": 6,
+    "voci": [
+     "Reimpostare la password → pagina FAQ sul recupero password.",
+     "Correggere un errore di fatturazione → operatore umano.",
+     "Problema tecnico → chatbot specializzato nella risoluzione dei problemi."
+    ]
+   }
+  ],
+  "risposta": "Il router evita di usare un solo modello per tutte le query: ogni tipo di query va alla soluzione più adatta. Questo permette di avere modelli specializzati e di risparmiare, mandando le query semplici a modelli economici. Di solito il router è un classificatore di intenti: se l'utente vuole reimpostare la password lo mando alle FAQ, se c'è un errore di fatturazione a un operatore umano, se c'è un problema tecnico a un chatbot specializzato. Il classificatore aiuta anche a rifiutare le domande fuori tema senza sprecare una chiamata API e a chiedere chiarimenti sulle query ambigue. Per gli agenti può prevedere l'azione successiva. I router devono essere veloci ed economici, quindi spesso sono modelli piccoli come BERT o GPT-2.",
+  "domande": [
+   {
+    "d": "Quali sono i due vantaggi principali del routing?",
+    "r": "Modelli specializzati con prestazioni migliori su query specifiche, e risparmio indirizzando le query semplici verso modelli più economici."
+   },
+   {
+    "d": "Perché i router devono essere piccoli?",
+    "r": "Devono essere veloci ed economici, per poterne usare molti senza aggiungere latenza e costi significativi."
+   },
+   {
+    "d": "Cosa fai se il contesto recuperato supera il limite del modello?",
+    "r": "Tronchi il contesto per il modello previsto oppure indirizzi la query a un modello con limite di contesto più ampio."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-gateway",
+    "dich": true,
+    "perche": "componente gemello del passo 3"
+   },
+   {
+    "id": "c10-orchestrazione",
+    "dich": true,
+    "perche": "il routing può girare in parallelo alla rimozione delle PII"
+   },
+   {
+    "id": "c10-guardrail-output",
+    "dich": false,
+    "perche": "anche i guardrail inoltrano agli umani"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-gateway",
+  "cap": 10,
+  "p": "7-9",
+  "liv": "H3",
+  "padre": "c10-router-gateway",
+  "titolo": "Gateway",
+  "cos": "Il model gateway è un livello intermedio che permette di interfacciarsi con modelli diversi (self-hosted e commerciali) in modo unificato e sicuro.",
+  "punti": [
+   "Funzione base: interfaccia unificata; se cambia l'API di un modello aggiorni solo il gateway (Figura 10-6).",
+   "Nella forma più semplice è un wrapper unificato (esempio di codice con OpenAI e Gemini).",
+   "Controllo degli accessi e gestione dei costi: invece di dare a tutti i token organizzativi, si dà accesso solo al gateway; controlli a grana fine; limiti sull'uso delle API.",
+   "Politiche di fallback per limiti di velocità e malfunzionamenti delle API (modelli alternativi, retry).",
+   "Posto naturale per bilanciamento del carico, registrazione (logging), analisi; alcuni offrono cache e guardrail.",
+   "Esempi pronti: Portkey IA Gateway, MLflow IA Gateway, Wealthsimple LLM Gateway, TrueFoundry, Kong, Cloudflare.",
+   "Nell'architettura sostituisce il box Model API (Figura 10-7)."
+  ],
+  "dettagli": [
+   {
+    "t": "Definizione.",
+    "q": "Un model gateway è un livello intermedio che consente alla tua azienda di interfacciarsi con diversi modelli in modo unificato e\nsicuro",
+    "p": 7
+   },
+   {
+    "t": "Manutenzione del codice.",
+    "q": "dovrai aggiornare solo il gateway invece di aggiornare tutte le applicazioni",
+    "p": 7
+   },
+   {
+    "t": "Wrapper unificato.",
+    "q": "Nella sua forma più semplice, un model gateway è un wrapper unificato",
+    "p": 8
+   },
+   {
+    "t": "Punto di accesso centralizzato.",
+    "q": "creando un punto di accesso centralizzato e controllato",
+    "p": 8
+   },
+   {
+    "t": "Fallback.",
+    "q": "implementare politiche di fallback per superare i limiti di velocità",
+    "p": 9
+   },
+   {
+    "t": "Esempi di gateway.",
+    "q": "Portkey IA\nGateway, MLflow IA Gateway, Wealthsimple LLM Gateway, TrueFoundry, Kong e Cloudflare",
+    "p": 9
+   }
+  ],
+  "risposta": "Il model gateway è uno strato intermedio che permette all'azienda di usare modelli diversi, self-hosted o commerciali, attraverso un'unica interfaccia, in modo uniforme e sicuro. Nella forma più semplice è un wrapper: un'unica funzione che, a seconda del tipo, chiama OpenAI o Gemini. Il vantaggio è la manutenzione: se cambia l'API di un modello, aggiorni solo il gateway. Il gateway gestisce anche accessi e costi: invece di distribuire a tutti i token dell'organizzazione, dai accesso solo al gateway, con permessi a grana fine e limiti d'uso. Gestisce i fallback quando un'API non risponde, e siccome tutto ci passa attraverso è il posto giusto per bilanciamento del carico, log, analisi, a volte cache e guardrail. Esempi: Portkey, MLflow, Kong, Cloudflare.",
+  "domande": [
+   {
+    "d": "Perché un gateway migliora la sicurezza?",
+    "r": "Invece di dare i token organizzativi a tutti (facili da divulgare) si dà accesso solo al gateway, punto centralizzato con controlli di accesso a grana fine e limiti d'uso."
+   },
+   {
+    "d": "Cos'è una politica di fallback?",
+    "r": "Quando l'API principale non è disponibile o si superano i limiti di velocità, il gateway indirizza a modelli alternativi, riprova dopo una breve attesa o gestisce il guasto in altro modo."
+   },
+   {
+    "d": "Quali funzioni extra può ospitare un gateway?",
+    "r": "Bilanciamento del carico, registrazione, analisi; alcuni anche cache e guardrail."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-nota-gateway-strumenti",
+    "dich": true,
+    "perche": "box sul gateway di strumenti"
+   },
+   {
+    "id": "c10-router",
+    "dich": true,
+    "perche": "componente gemello"
+   },
+   {
+    "id": "c10-orchestrazione",
+    "dich": true,
+    "perche": "un gateway rende più facile aggiungere modelli all'orchestratore"
+   },
+   {
+    "id": "c1-manutenzione",
+    "dich": false,
+    "perche": "cambiare modello quando i fornitori convergono verso la stessa API"
+   }
+  ],
+  "aggiunte": [
+   "«Logging» è il termine inglese che uso per la «registrazione» del testo."
+  ]
+ },
+ {
+  "id": "c10-nota-gateway-strumenti",
+  "cap": 10,
+  "p": "9",
+  "liv": "NOTA",
+  "padre": "c10-gateway",
+  "titolo": "Box NOTE (senza titolo): il gateway di strumenti",
+  "cos": "Box senza titolo nel testo (etichetta NOTE). Segnala che un livello di astrazione simile al model gateway, un gateway di strumenti, può servire per accedere a molti strumenti.",
+  "punti": [
+   "Gateway di strumenti: stessa idea del model gateway, ma per gli strumenti.",
+   "Utile per accedere a un'ampia gamma di strumenti.",
+   "Non trattato nel libro perché, al momento della stesura, non era un modello comune."
+  ],
+  "dettagli": [
+   {
+    "t": "Testo del box.",
+    "q": "Un livello di astrazione simile, come un gateway di strumenti, può essere utile per accedere a un’ampia gamma di strumenti",
+    "p": 9
+   },
+   {
+    "t": "Perché non è trattato.",
+    "q": "non è un modello comune al momento della stesura",
+    "p": 9
+   }
+  ],
+  "risposta": "È una breve nota dopo la sezione sul gateway. Dice che la stessa idea del model gateway, cioè uno strato di astrazione che unifica l'accesso, si può applicare anche agli strumenti: un gateway di strumenti può essere utile per accedere a un'ampia gamma di strumenti in modo uniforme. L'autore però non lo approfondisce, perché quando ha scritto il libro non era ancora uno schema comune.",
+  "domande": [
+   {
+    "d": "Cos'è un gateway di strumenti?",
+    "r": "Un livello di astrazione simile al model gateway, utile per accedere a un'ampia gamma di strumenti."
+   },
+   {
+    "d": "Perché il libro non lo tratta?",
+    "r": "Perché al momento della stesura non era un modello comune."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-gateway",
+    "dich": true,
+    "perche": "box dentro la sezione Gateway"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-cache",
+  "cap": 10,
+  "p": "9-11",
+  "liv": "H2",
+  "padre": "c10-architettura",
+  "titolo": "Passo 4. Ridurre la latenza con la cache",
+  "cos": "Quarto passo: usare il caching, tecnica classica del software, per ridurre latenza e costi. Il capitolo tratta il caching di sistema, che può essere esatto o semantico.",
+  "punti": [
+   "Il caching è da tempo parte integrante del software per ridurre latenza e costi.",
+   "Caching dell'inferenza (KV cache, prompt cache) → capitolo 9; qui si parla di caching di sistema.",
+   "Due meccanismi principali: exact caching e semantic caching.",
+   "KV cache e prompt cache sono implementate di solito dai fornitori di API, quindi non compaiono nella Figura 10-8 (andrebbero nel riquadro Model API).",
+   "Nuova freccia nella figura: le risposte generate vengono aggiunte alla cache."
+  ],
+  "dettagli": [
+   {
+    "t": "Due meccanismi.",
+    "q": "esistono due\nprincipali meccanismi di caching di sistema",
+    "p": 9
+   },
+   {
+    "t": "Caching di sistema.",
+    "q": "Questa sezione si concentra sul caching di sistema",
+    "p": 9
+   },
+   {
+    "t": "KV e prompt cache dai fornitori.",
+    "q": "La cache KV e la cache prompt sono tipicamente\nimplementate dai fornitori di API del modello",
+    "p": 11
+   }
+  ],
+  "risposta": "Il quarto passo è la cache, una tecnica antichissima nel software per ridurre latenza e costi. Il capitolo distingue il caching dell'inferenza, come la KV cache e la prompt cache, che di solito implementano i fornitori di modelli e sono trattate nel capitolo 9, dal caching di sistema, di cui si occupa qui. Il caching di sistema ha due meccanismi principali. L'exact caching riusa un risultato solo se la richiesta è esattamente la stessa. Il semantic caching lo riusa anche se la richiesta è solo simile nel significato, il che aumenta i riusi ma è più rischioso. Nell'architettura aggiornata, la Figura 10-8, compare una nuova freccia che salva le risposte generate nella cache.",
+  "domande": [
+   {
+    "d": "Quali sono i due meccanismi di caching di sistema?",
+    "r": "Exact caching e semantic caching."
+   },
+   {
+    "d": "Perché KV cache e prompt cache non compaiono nella figura?",
+    "r": "Perché sono tipicamente implementate dai fornitori di API del modello; andrebbero nel riquadro Model API."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-exact",
+    "dich": true,
+    "perche": "sottosezione"
+   },
+   {
+    "id": "c10-semantic",
+    "dich": true,
+    "perche": "sottosezione"
+   },
+   {
+    "id": "c1-ottimizzazione-inferenza",
+    "dich": false,
+    "perche": "nel cap. 1 la latenza è la sfida dell'ottimizzazione dell'inferenza"
+   },
+   {
+    "id": "c10-agenti",
+    "dich": true,
+    "perche": "passo successivo"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-exact",
+  "cap": 10,
+  "p": "10",
+  "liv": "H3",
+  "padre": "c10-cache",
+  "titolo": "Exact caching",
+  "cos": "Cache in cui un elemento salvato viene riusato solo quando viene richiesto esattamente lo stesso.",
+  "punti": [
+   "Esempio: riassunto di un prodotto; se c'è in cache lo recupera, altrimenti lo genera e lo salva.",
+   "Usato anche nel recupero basato su embedding, per evitare ricerche vettoriali ridondanti.",
+   "Utile soprattutto per query a più passaggi (catena di pensiero) o con azioni lunghe (recupero, SQL, ricerca web).",
+   "Implementazione: memoria interna (veloce ma limitata), oppure database come PostgreSQL, Redis o storage a livelli.",
+   "Politica di eviction fondamentale: LRU, LFU, FIFO.",
+   "Non mettere in cache query specifiche per l'utente («stato del mio ordine») o sensibili al tempo («com'è il tempo?»).",
+   "Molti team addestrano un classificatore per prevedere se mettere in cache una query."
+  ],
+  "dettagli": [
+   {
+    "t": "Definizione.",
+    "q": "gli elementi in cache vengono utilizzati solo quando vengono richiesti esattamente",
+    "p": 10
+   },
+   {
+    "t": "Database.",
+    "q": "utilizzando database come PostgreSQL, Redis o uno storage a livelli",
+    "p": 10
+   },
+   {
+    "t": "Politiche di eviction.",
+    "q": "Least Recently Used (LRU), Least Frequently Used (LFU) e First In, First Out\n(FIFO)",
+    "p": 10
+   },
+   {
+    "t": "Query da non mettere in cache.",
+    "q": "non ha senso mettere in cache query sensibili al tempo",
+    "p": 10
+   },
+   {
+    "t": "Classificatore per la cache.",
+    "q": "Molti team addestrano un classificatore per prevedere se una query debba essere messa in cache",
+    "p": 10
+   }
+  ],
+  "risposta": "Con l'exact caching un risultato salvato viene riusato solo se la richiesta è esattamente identica. Per esempio, se un utente chiede il riassunto di un prodotto, il sistema controlla se quel riassunto esiste già: se c'è lo restituisce, altrimenti lo genera e lo salva. Si usa anche per evitare ricerche vettoriali ripetute. È utile soprattutto per query lunghe da calcolare, come catene di pensiero, query SQL o ricerche web. Si implementa in memoria o con database come PostgreSQL e Redis, e serve una politica di eviction come LRU, LFU o FIFO. Non tutto va in cache: le query personali, come «stato del mio ordine», o legate al tempo, come «che tempo fa», no. Molti team addestrano un classificatore per decidere cosa salvare.",
+  "domande": [
+   {
+    "d": "Quali politiche di eviction cita il testo?",
+    "r": "Least Recently Used (LRU), Least Frequently Used (LFU), First In, First Out (FIFO)."
+   },
+   {
+    "d": "Quali query non vanno messe in cache?",
+    "r": "Quelle specifiche per l'utente (es. stato del mio ordine), poco riutilizzabili da altri, e quelle sensibili al tempo (es. com'è il tempo?)."
+   },
+   {
+    "d": "Per quali query la cache è più vantaggiosa?",
+    "r": "Query con più passaggi (catena di pensiero) e/o azioni lunghe (recupero, esecuzione SQL, ricerca web)."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-warning-cache",
+    "dich": true,
+    "perche": "il WARNING sulle perdite di dati"
+   },
+   {
+    "id": "c10-semantic",
+    "dich": true,
+    "perche": "l'altro meccanismo"
+   }
+  ],
+  "aggiunte": [],
+  "note_testo": [
+   "Nel PDF il termine appare una volta come «xact caching» (refuso per «exact caching», p. 9)."
+  ]
+ },
+ {
+  "id": "c10-warning-cache",
+  "cap": 10,
+  "p": "10",
+  "liv": "NOTA",
+  "padre": "c10-exact",
+  "titolo": "Box WARNING (senza titolo): la cache può causare perdite di dati",
+  "cos": "Box senza titolo nel testo (etichetta WARNING). Avverte che una cache gestita male può rivelare le informazioni di un utente a un altro.",
+  "punti": [
+   "Esempio e-commerce: l'utente X chiede «Qual è la politica di restituzione dei prodotti di elettronica?».",
+   "La politica dipende dall'iscrizione dell'utente: il sistema recupera i dati di X e genera una risposta con le sue informazioni.",
+   "Il sistema scambia la domanda per generica e salva la risposta in cache.",
+   "Quando Y fa la stessa domanda, riceve la risposta in cache con le informazioni di X."
+  ],
+  "dettagli": [
+   {
+    "t": "Avvertimento.",
+    "q": "La cache, se non gestita correttamente, può causare perdite di dati",
+    "p": 10
+   },
+   {
+    "t": "La domanda di esempio.",
+    "q": "Qual è la politica di restituzione dei prodotti di elettronica?",
+    "p": 10
+   },
+   {
+    "t": "Esito.",
+    "q": "rivelando le informazioni di X\na Y",
+    "p": 10
+   }
+  ],
+  "risposta": "Questo avvertimento dice che la cache, se gestita male, può far trapelare dati. L'esempio è un sito di e-commerce. L'utente X fa una domanda che sembra generica: qual è la politica di reso per l'elettronica? Ma la politica dipende dal tipo di iscrizione dell'utente, quindi il sistema recupera i dati di X e genera una risposta che li contiene. Pensando che la domanda sia generica, il sistema la salva in cache. Quando poi l'utente Y fa la stessa domanda, riceve la risposta salvata e vede le informazioni di X.",
+  "domande": [
+   {
+    "d": "Perché la domanda dell'esempio non era davvero generica?",
+    "r": "Perché la politica di restituzione dipende dall'iscrizione dell'utente, quindi la risposta conteneva informazioni personali di X."
+   },
+   {
+    "d": "Che collegamento c'è con le regole su cosa mettere in cache?",
+    "r": "Le query specifiche per l'utente non dovrebbero essere messe in cache."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-exact",
+    "dich": true,
+    "perche": "box dentro Exact caching"
+   },
+   {
+    "id": "c10-guardrail-input",
+    "dich": false,
+    "perche": "anche i guardrail proteggono dalla fuga di informazioni private"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-semantic",
+  "cap": 10,
+  "p": "10-11",
+  "liv": "H3",
+  "padre": "c10-cache",
+  "titolo": "Semantic caching",
+  "cos": "Cache in cui un elemento salvato viene riusato anche se la query in arrivo è solo semanticamente simile, non identica.",
+  "punti": [
+   "Esempio: «What's the capital of Vietnam?» → «Hanoi»; poi «What's the capital city of Vietnam?» riusa la risposta.",
+   "Aumenta il tasso di risposta della cache e può ridurre i costi, ma può ridurre le prestazioni del modello.",
+   "Serve un modo affidabile per dire se due query sono simili: similarità semantica (3 passi).",
+   "Richiede un database vettoriale per gli embedding delle query in cache.",
+   "Valore più dubbio: dipende da embedding di qualità, ricerca vettoriale funzionante, metrica affidabile, soglia giusta (molti tentativi).",
+   "Se scambia una query per un'altra, la risposta dalla cache è sbagliata.",
+   "La ricerca vettoriale costa tempo e calcolo; utile solo se il tasso di successo della cache è alto."
+  ],
+  "dettagli": [
+   {
+    "t": "Definizione.",
+    "q": "gli elementi in cache vengono utilizzati anche se sono solo semanticamente simili, non identici",
+    "p": 10
+   },
+   {
+    "t": "Esempio Hanoi.",
+    "q": "il modello\nrisponda “Hanoi”",
+    "p": 10
+   },
+   {
+    "t": "Può ridurre le prestazioni.",
+    "q": "la semantic caching può ridurre le prestazioni del tuo modello",
+    "p": 10
+   },
+   {
+    "t": "Database vettoriale.",
+    "q": "Questo approccio richiede un database vettoriale per memorizzare le incorporazioni delle query in cache",
+    "p": 10
+   },
+   {
+    "t": "Valore dubbio.",
+    "q": "il valore della semantic caching è più dubbio perché molti dei suoi componenti sono soggetti a\nfallimenti",
+    "p": 10
+   },
+   {
+    "t": "Utile se il tasso di successo è alto.",
+    "q": "La semantic caching può essere utile se il tasso di successo della cache è elevato",
+    "p": 11
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "Similarità semantica in 3 passi",
+    "p": 10,
+    "voci": [
+     "Per ogni query genera l'embedding con un modello di embedding.",
+     "Con la ricerca vettoriale trova l'embedding in cache più simile: punteggio X.",
+     "Se X supera la soglia, restituisci il risultato in cache; altrimenti elabora la query e mettila in cache con embedding e risultato."
+    ]
+   }
+  ],
+  "risposta": "Con il semantic caching il sistema riusa una risposta salvata anche se la nuova domanda è solo simile nel significato. Per esempio, se qualcuno ha chiesto «qual è la capitale del Vietnam?» e la risposta era Hanoi, posso riusarla per «qual è la città capitale del Vietnam?». Funziona in tre passi: calcolo l'embedding della query, cerco nella cache l'embedding più simile, e se la somiglianza supera una soglia restituisco il risultato salvato, altrimenti genero la risposta e la salvo. Serve quindi un database vettoriale. Il vantaggio è riusare più risposte e risparmiare, ma il valore è dubbio: dipende da embedding buoni, da una soglia ben scelta, e se il sistema scambia due domande diverse dà una risposta sbagliata.",
+  "domande": [
+   {
+    "d": "Quali sono i tre passi della similarità semantica?",
+    "r": "Embedding della query; ricerca vettoriale dell'embedding in cache più simile (punteggio X); se X supera la soglia si restituisce il risultato in cache, altrimenti si elabora e si salva."
+   },
+   {
+    "d": "Perché il valore del semantic caching è dubbio?",
+    "r": "Molti componenti possono fallire (embedding, ricerca vettoriale, metrica, soglia); un errore dà una risposta sbagliata; la ricerca vettoriale costa tempo e calcolo."
+   },
+   {
+    "d": "Quando conviene?",
+    "r": "Se il tasso di successo della cache è elevato; prima bisogna valutare rischi di efficienza, costi e prestazioni."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-exact",
+    "dich": true,
+    "perche": "l'altro meccanismo"
+   },
+   {
+    "id": "c1-nota-modelli-base",
+    "dich": false,
+    "perche": "gli embedding come vettori di significato (cap. 1)"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-agenti",
+  "cap": 10,
+  "p": "11-13",
+  "liv": "H2",
+  "padre": "c10-architettura",
+  "titolo": "Passo 5. Aggiungere modelli di agenti",
+  "cos": "Quinto passo: passare da un flusso sequenziale a flussi complessi con loop, esecuzione parallela e ramificazioni (modelli agentici), e permettere azioni di scrittura.",
+  "punti": [
+   "Finora ogni query segue un flusso sequenziale.",
+   "Con i modelli agentici il flusso può avere loop, esecuzione parallela, ramificazioni condizionali (capitolo 6).",
+   "Esempio di ciclo: dopo l'output il sistema capisce di non aver finito, fa un altro recupero e ripassa risposta e nuovo contesto al modello (Figura 10-9, freccia gialla).",
+   "Azioni di scrittura: comporre un'e-mail, inviare un ordine, avviare un bonifico; il sistema modifica direttamente l'ambiente.",
+   "Le azioni di scrittura rendono il sistema molto più capace ma anche molto più rischioso: massima attenzione (Figura 10-10).",
+   "Sistemi complessi = più modalità di guasto, più difficili da debuggare → serve osservabilità."
+  ],
+  "dettagli": [
+   {
+    "t": "Flussi complessi.",
+    "q": "il flusso di un’applicazione può essere più complesso con loop, esecuzione parallela e ramificazioni condizionali",
+    "p": 11
+   },
+   {
+    "t": "Freccia gialla.",
+    "q": "La freccia gialla permette di reinserire la risposta generata nel sistema",
+    "p": 12
+   },
+   {
+    "t": "Esempi di azioni di scrittura.",
+    "q": "come la composizione di un’e-mail, l’invio di\nun ordine o l’inizializzazione di un bonifico bancario",
+    "p": 12
+   },
+   {
+    "t": "Massima attenzione.",
+    "q": "L’accesso di un modello alle azioni di scrittura deve essere fatto con la massima\nattenzione",
+    "p": 12
+   },
+   {
+    "t": "Più modalità di guasto.",
+    "q": "introducono un maggior numero di modalità di guasto",
+    "p": 12
+   }
+  ],
+  "risposta": "Il quinto passo aggiunge i modelli di agenti. Finora ogni query seguiva un percorso lineare; con gli agenti il flusso può avere cicli, esecuzioni in parallelo e ramificazioni. Per esempio, dopo aver generato una risposta il sistema può accorgersi di non aver finito il compito, fare un altro recupero e ripassare tutto al modello: è il ciclo della freccia gialla nella Figura 10-9. Poi si aggiungono le azioni di scrittura, come scrivere un'e-mail, inviare un ordine o fare un bonifico, con cui il sistema modifica direttamente il mondo. Questo lo rende molto più capace ma anche molto più rischioso, quindi va fatto con la massima attenzione. A questo punto l'architettura è complessa e difficile da debuggare, e per questo serve l'osservabilità.",
+  "domande": [
+   {
+    "d": "Cosa sono le azioni di scrittura e perché sono rischiose?",
+    "r": "Azioni che modificano direttamente l'ambiente (e-mail, ordini, bonifici); rendono il sistema più capace ma lo espongono a rischi significativamente maggiori."
+   },
+   {
+    "d": "Cosa rappresenta la freccia gialla della Figura 10-9?",
+    "r": "La possibilità di reinserire la risposta generata nel sistema, creando un ciclo per applicazioni più complesse."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-monitoraggio",
+    "dich": true,
+    "perche": "la complessità richiede osservabilità (sezione successiva)"
+   },
+   {
+    "id": "c1-automazione",
+    "dich": false,
+    "perche": "nel cap. 1 gli agenti sono le IA che pianificano e usano strumenti"
+   },
+   {
+    "id": "c10-orchestrazione",
+    "dich": false,
+    "perche": "l'orchestratore deve gestire ramificazioni e logiche condizionali"
+   }
+  ],
+  "aggiunte": []
+ }
+]

@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1B2A3A">
+<title>Interrogazione · Cap. 1 e Cap. 10</title>
+<style>
+:root{
+  --paper:#E9EEF2; --sheet:#FFFFFF; --ink:#1B2A3A; --mute:#5B6B7B; --rule:#C8D2DC;
+  --hl:#F2D74E; --so:#2F7D5B; --meta:#C98A12; --no:#B8463A; --link:#1D5E8C; --prop:#7A6A2E;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  --sans:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--sans);-webkit-text-size-adjust:100%}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+.hl{background:linear-gradient(transparent 52%,var(--hl) 52% 94%,transparent 94%);padding:0 .15em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+
+/* barra superiore */
+header.top{position:sticky;top:0;z-index:5;background:var(--ink);color:#fff;padding:.5rem .75rem calc(.5rem);display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+header.top h1{font:600 1.05rem/1.2 var(--serif);margin:0 auto 0 0;letter-spacing:.01em}
+nav.modi{display:flex;gap:.25rem;background:#2A3C50;border-radius:.6rem;padding:.2rem}
+nav.modi button{border:0;background:transparent;color:#D6E0EA;padding:.4rem .75rem;border-radius:.45rem}
+nav.modi button[aria-pressed=true]{background:var(--hl);color:var(--ink);font-weight:650}
+.filtro{display:flex;gap:.4rem;align-items:center;font-size:.9rem}
+.filtro select{background:#2A3C50;color:#fff;border:1px solid #42566C;border-radius:.4rem;padding:.3rem .4rem}
+#avviso{display:none;background:var(--no);color:#fff;padding:.5rem .75rem;font-size:.9rem}
+
+main{max-width:1180px;margin:0 auto;padding:1rem .75rem 4rem}
+.vista{display:none}.vista.on{display:block}
+
+/* STUDIO */
+.studio{display:grid;grid-template-columns:minmax(260px,340px) 1fr;gap:1.25rem;align-items:start}
+.indice{position:sticky;top:4.2rem;max-height:calc(100vh - 5rem);overflow:auto;background:var(--sheet);border:1px solid var(--rule);border-radius:.5rem;padding:.5rem}
+.indice input{width:100%;padding:.45rem .6rem;border:1px solid var(--rule);border-radius:.4rem;margin-bottom:.4rem}
+.indice ol{list-style:none;margin:0;padding:0}
+.indice li button{display:flex;gap:.45rem;width:100%;text-align:left;border:0;background:transparent;padding:.28rem .35rem;border-radius:.3rem;line-height:1.3;font-size:.92rem}
+.indice li button:hover{background:#EEF3F7}
+.indice li button[aria-current=true]{background:#FFF6CC}
+.indice .n{color:var(--mute);font-variant-numeric:tabular-nums;min-width:3.2em;font-size:.82rem;padding-top:.1em}
+.indice .L-H1 .t,.indice .L-INTRO .t{font:650 1rem/1.3 var(--serif)}
+.indice .L-VOCE .t{font-style:italic;color:#34465A}
+.indice .L-BOX .t::before,.indice .L-NOTA .t::before{content:"▣ ";color:var(--mute)}
+.indice .capsep{font:600 .8rem/1 var(--sans);color:var(--mute);padding:.7rem .35rem .3rem;border-top:1px solid var(--rule);margin-top:.3rem}
+.indice .dot{width:.55rem;height:.55rem;border-radius:50%;flex:none;margin-top:.4em;background:var(--rule)}
+.dot.b1{background:var(--no)}.dot.b2{background:var(--meta)}.dot.b3{background:#9BB06A}.dot.b4,.dot.b5{background:var(--so)}
+
+.scheda{background:var(--sheet);border:1px solid var(--rule);border-radius:.5rem;padding:1.25rem 1.4rem 1.5rem;max-width:72ch}
+.scheda .percorso{font-size:.85rem;color:var(--mute);margin:0 0 .35rem}
+.scheda .percorso button{border:0;background:none;color:var(--link);padding:0;text-decoration:underline}
+.scheda h2{font:600 clamp(1.35rem,3.6vw,1.85rem)/1.2 var(--serif);margin:.1rem 0 .4rem}
+.scheda .meta{font-size:.88rem;color:var(--mute);margin-bottom:1rem}
+.scheda .meta span+span::before{content:" | "}
+.scheda h3{font:650 .95rem/1.3 var(--sans);margin:1.35rem 0 .4rem;color:#2A3C50}
+.scheda p{margin:.3rem 0}
+.voce-alta{font:1.08rem/1.65 var(--serif);border-left:4px solid var(--hl);padding:.2rem 0 .2rem .9rem;margin:.2rem 0}
+.scheda ul{margin:.2rem 0;padding-left:1.15rem}
+.scheda li{margin:.2rem 0}
+.dett li .q{display:block;font-size:.85rem;color:var(--mute);font-family:var(--serif);font-style:italic}
+.dett li .q::before{content:"“"}.dett li .q::after{content:"”"}
+.pag{font-size:.78rem;color:var(--mute);white-space:nowrap;font-style:normal;font-family:var(--sans)}
+.elenco{border:1px solid var(--rule);border-radius:.4rem;padding:.5rem .8rem;margin:.5rem 0;background:#F7FAFC}
+.elenco b{font-size:.92rem}
+details.dom{border-top:1px solid var(--rule);padding:.45rem 0}
+details.dom summary{cursor:pointer;font-weight:600}
+details.dom p{margin:.35rem 0 .1rem;padding-left:1rem}
+.links{display:flex;flex-wrap:wrap;gap:.4rem}
+.links button{border:1.5px solid var(--link);background:#fff;color:var(--link);border-radius:999px;padding:.2rem .65rem;font-size:.87rem;text-align:left}
+.links button.pr{border-style:dashed;border-color:var(--prop);color:var(--prop)}
+.links small{display:block;color:var(--mute);font-size:.74rem}
+.aggiunta{border:1.5px dotted var(--prop);background:#FBF7E8;border-radius:.4rem;padding:.45rem .7rem;margin:.4rem 0;font-size:.92rem}
+.aggiunta::before{content:"Spiegazione aggiunta (non dal testo) — ";font-weight:650;color:var(--prop)}
+.nota-testo{border-left:3px solid var(--mute);background:#F1F4F7;padding:.45rem .7rem;margin:.4rem 0;font-size:.92rem}
+.nota-testo::before{content:"Nota sul testo del PDF — ";font-weight:650;color:var(--mute)}
+.navschede{display:flex;justify-content:space-between;gap:.5rem;margin-top:1.4rem}
+.btn{border:1px solid var(--ink);background:#fff;border-radius:.45rem;padding:.5rem .9rem}
+.btn.primario{background:var(--ink);color:#fff}
+.indietro{display:none}
+
+/* FLASHCARD */
+.fc-bar,.sim-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:.8rem;font-size:.92rem}
+.carta{perspective:1600px;max-width:760px;margin:0 auto;cursor:pointer}
+.carta .dentro{position:relative;min-height:min(62vh,520px);transition:transform .45s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
+.carta.girata .dentro{transform:rotateY(180deg)}
+.faccia{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:var(--sheet);border:1px solid var(--rule);border-radius:.7rem;padding:1.4rem 1.5rem;overflow:auto;border-top:6px solid var(--hl)}
+.faccia.fronte{display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.faccia.retro{transform:rotateY(180deg)}
+.faccia .tipo{font-size:.85rem;color:var(--mute);margin-bottom:.6rem}
+.faccia .grande{font:600 clamp(1.5rem,5vw,2.4rem)/1.25 var(--serif)}
+.faccia .tocca{margin-top:auto;font-size:.85rem;color:var(--mute)}
+.retro h4{font:650 .9rem/1.3 var(--sans);margin:.8rem 0 .2rem;color:#2A3C50}
+.retro ul{padding-left:1.1rem;margin:.2rem 0}
+.fc-nav{display:flex;justify-content:center;gap:.6rem;margin-top:.9rem}
+@media (prefers-reduced-motion:reduce){.carta .dentro{transition:none}}
+
+/* SIMULAZIONE */
+.sim{max-width:760px;margin:0 auto}
+.domanda{background:var(--sheet);border:1px solid var(--rule);border-radius:.7rem;padding:1.6rem 1.5rem}
+.domanda .tipo{font-size:.88rem;color:var(--mute)}
+.domanda .prof{font:italic 1rem/1.4 var(--serif);color:var(--mute);margin:0 0 .5rem}
+.domanda h2{font:600 clamp(1.7rem,6vw,2.9rem)/1.2 var(--serif);margin:.2rem 0 1rem}
+.timer{display:flex;align-items:center;gap:.6rem;font-variant-numeric:tabular-nums}
+.timer .barra{flex:1;height:.4rem;background:#E3EAF0;border-radius:99px;overflow:hidden}
+.timer .barra i{display:block;height:100%;width:0;background:var(--ink)}
+.rivelato{display:none;margin-top:1rem}
+.rivelato.on{display:block}
+.check label{display:flex;gap:.55rem;padding:.35rem 0;border-bottom:1px solid #EEF2F5;align-items:flex-start}
+.check input{width:1.15rem;height:1.15rem;margin-top:.2rem;accent-color:var(--so);flex:none}
+.voti{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin-top:1rem}
+.voti button{border:0;border-radius:.5rem;padding:.85rem .4rem;font-weight:650;color:#fff}
+.voti .so{background:var(--so)}.voti .meta{background:var(--meta)}.voti .no{background:var(--no)}
+.stat{margin-top:1.6rem;background:var(--sheet);border:1px solid var(--rule);border-radius:.6rem;padding:1rem 1.2rem}
+.stat h3{margin:0 0 .5rem;font:650 1rem/1.3 var(--sans)}
+.scatole{display:flex;gap:.3rem;align-items:flex-end;height:70px;margin:.4rem 0 .2rem}
+.scatole div{flex:1;background:var(--rule);border-radius:.25rem .25rem 0 0;position:relative;min-height:2px}
+.scatole div span{position:absolute;top:-1.2rem;left:0;right:0;text-align:center;font-size:.78rem}
+.scatole-et{display:flex;gap:.3rem;font-size:.74rem;color:var(--mute)}.scatole-et span{flex:1;text-align:center}
+.deboli{columns:2;column-gap:1.2rem;padding-left:1.1rem;font-size:.9rem}
+.strumenti{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.8rem}
+
+@media (max-width:820px){
+  .studio{grid-template-columns:1fr}
+  .indice{position:static;max-height:none}
+  .studio.dettaglio .indice{display:none}
+  .studio:not(.dettaglio) .scheda{display:none}
+  .indietro{display:inline-block;margin-bottom:.6rem}
+  .scheda{padding:1rem 1rem 1.3rem}
+  header.top h1{font-size:.95rem;width:100%}
+  .deboli{columns:1}
+}
+@media print{header.top,nav,.indice,.navschede,.indietro{display:none!important}.vista{display:none!important}#studio{display:block!important}.studio{display:block}.scheda{border:0;max-width:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>Interrogazione · Cap. 1 e Cap. 10</h1>
+  <nav class="modi" aria-label="Modalità">
+    <button data-modo="studio" aria-pressed="true">Studio</button>
+    <button data-modo="flash" aria-pressed="false">Flashcard</button>
+    <button data-modo="sim" aria-pressed="false">Simulazione</button>
+  </nav>
+  <label class="filtro">Capitolo
+    <select id="cap"><option value="0">Entrambi</option><option value="1">Cap. 1</option><option value="10">Cap. 10</option></select>
+  </label>
+</header>
+<div id="avviso" role="alert">Questo browser non permette di salvare i progressi (forse sei in navigazione privata o nell'anteprima di un'app). Puoi usare tutto, ma i progressi si perdono alla chiusura: usa «Esporta progressi» per tenerli.</div>
+
+<main>
+<!-- STUDIO -->
+<section id="studio" class="vista on" aria-label="Studio">
+  <div class="studio">
+    <aside class="indice">
+      <input id="cerca" type="search" placeholder="Cerca un titolo o una parola…" aria-label="Cerca">
+      <ol id="albero"></ol>
+    </aside>
+    <article class="scheda" id="scheda" tabindex="-1"></article>
+  </div>
+</section>
+
+<!-- FLASHCARD -->
+<section id="flash" class="vista" aria-label="Flashcard">
+  <div class="fc-bar">
+    <label>Mazzo
+      <select id="fc-mazzo">
+        <option value="tutte">Titoli + elenchi</option>
+        <option value="titoli">Solo titoli</option>
+        <option value="elenchi">Solo elenchi e tabelle</option>
+      </select>
+    </label>
+    <label><input type="checkbox" id="fc-caso" checked> Ordine casuale</label>
+    <span id="fc-pos" style="margin-left:auto;color:var(--mute)"></span>
+  </div>
+  <div class="carta" id="carta" role="button" tabindex="0" aria-label="Gira la carta">
+    <div class="dentro">
+      <div class="faccia fronte" id="fc-fronte"></div>
+      <div class="faccia retro" id="fc-retro"></div>
+    </div>
+  </div>
+  <div class="fc-nav">
+    <button class="btn" id="fc-prec">Precedente</button>
+    <button class="btn primario" id="fc-gira">Gira</button>
+    <button class="btn" id="fc-succ">Successiva</button>
+  </div>
+</section>
+
+<!-- SIMULAZIONE -->
+<section id="sim" class="vista" aria-label="Simulazione d'interrogazione">
+  <div class="sim">
+    <div class="sim-bar">
+      <label><input type="checkbox" id="sim-voci" checked> Includi voci di elenco e box</label>
+      <label><input type="checkbox" id="sim-deboli"> Solo voci deboli</label>
+      <label><input type="checkbox" id="sim-timer" checked> Timer 60 s</label>
+    </div>
+    <div class="domanda" id="domanda"></div>
+    <div class="stat" id="stat"></div>
+  </div>
+</section>
+</main>
+
+<script id="dati" type="application/json">/*__DATI__*/[]</script>
+<script>
+"use strict";
+const D = JSON.parse(document.getElementById('dati').textContent);
+const BY = Object.fromEntries(D.map(s => [s.id, s]));
+const TIPO = {INTRO:"Introduzione del capitolo", H1:"Sezione", H2:"Sottosezione", H3:"Paragrafo", H4:"Sottoparagrafo", BOX:"Box con titolo", NOTA:"Box senza titolo", VOCE:"Voce di elenco"};
+const $ = s => document.querySelector(s);
+const esc = t => String(t).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let capSel = 0;
+const visibili = () => D.filter(s => !capSel || s.cap === capSel);
+
+/* ---------- salvataggio ---------- */
+const KEY = "interrogazione-cap1-cap10-v1";
+let memoria = {};
+let salvabile = true;
+try { const x = localStorage.getItem(KEY); if (x) memoria = JSON.parse(x); localStorage.setItem(KEY + "-t", "1"); localStorage.removeItem(KEY + "-t"); }
+catch (e) { salvabile = false; $('#avviso').style.display = 'block'; }
+memoria.p = memoria.p || {};   // progressi per id: {b: scatola 1-5, v: viste, u: ultima, s:[storico]}
+function salva() { if (!salvabile) return; try { localStorage.setItem(KEY, JSON.stringify(memoria)); } catch (e) { salvabile = false; $('#avviso').style.display = 'block'; } }
+const prog = id => memoria.p[id] || null;
+
+/* ---------- modalità ---------- */
+document.querySelectorAll('nav.modi button').forEach(b => b.addEventListener('click', () => vai(b.dataset.modo)));
+function vai(modo) {
+  document.querySelectorAll('nav.modi button').forEach(b => b.setAttribute('aria-pressed', b.dataset.modo === modo));
+  document.querySelectorAll('.vista').forEach(v => v.classList.toggle('on', v.id === modo));
+  if (modo === 'flash') fcInit();
+  if (modo === 'sim') { if (!corrente) prossima(); disegnaStat(); }
+  memoria.modo = modo; salva();
+  window.scrollTo(0, 0);
+}
+$('#cap').addEventListener('change', e => { capSel = +e.target.value; memoria.cap = capSel; salva(); albero(); fcInit(); corrente = null; coda = []; if ($('#sim').classList.contains('on')) prossima(); disegnaStat(); });
+
+/* ---------- STUDIO ---------- */
+function albero() {
+  const q = $('#cerca').value.trim().toLowerCase();
+  let html = '', capPrec = null;
+  for (const s of visibili()) {
+    if (q) {
+      const testo = (s.titolo + ' ' + s.cos + ' ' + s.punti.join(' ')).toLowerCase();
+      if (!testo.includes(q)) continue;
+    }
+    if (s.cap !== capPrec) { html += `<li class="capsep">Capitolo ${s.cap}</li>`; capPrec = s.cap; }
+    const p = prog(s.id);
+    html += `<li class="L-${s.liv}"><button data-id="${s.id}" style="padding-left:${.35 + (q ? 0 : s.prof) * .9}rem" ${s.id === aperta ? 'aria-current="true"' : ''}>
+      <span class="n">${esc(s.n)}</span><span class="t">${esc(s.titolo)}</span><span class="dot ${p ? 'b' + p.b : ''}" title="${p ? 'scatola ' + p.b : 'mai interrogata'}"></span></button></li>`;
+  }
+  $('#albero').innerHTML = html || '<li style="padding:.5rem;color:var(--mute)">Nessun titolo contiene questa parola. Prova con un termine più corto.</li>';
+}
+$('#cerca').addEventListener('input', albero);
+$('#albero').addEventListener('click', e => { const b = e.target.closest('button[data-id]'); if (b) apri(b.dataset.id); });
+
+let aperta = null;
+function elenchiHTML(s) {
+  return (s.elenchi || []).map(e => `<div class="elenco"><b>${esc(e.titolo)}</b> <span class="pag">p. ${e.p}</span><ul>${e.voci.map(v => `<li>${esc(v)}</li>`).join('')}</ul></div>`).join('');
+}
+function apri(id, scorri = true) {
+  const s = BY[id]; if (!s) return;
+  aperta = id; memoria.aperta = id; salva();
+  const percorso = []; let x = s;
+  while (x.padre) { x = BY[x.padre]; percorso.unshift(x); }
+  const lista = visibili(); const i = lista.findIndex(y => y.id === id);
+  const prec = lista[i - 1], succ = lista[i + 1];
+  $('#scheda').innerHTML = `
+    <button class="btn indietro" id="indietro">Torna all'indice</button>
+    <p class="percorso">Cap. ${s.cap}${percorso.map(p => ` › <button data-id="${p.id}">${esc(p.titolo)}</button>`).join('')}</p>
+    <h2>${esc(s.titolo)}</h2>
+    <div class="meta"><span>§ ${esc(s.n)}</span><span>${TIPO[s.liv]}</span><span>pagina ${esc(s.p)} del PDF</span></div>
+    <h3>Cos'è</h3><p>${esc(s.cos)}</p>
+    <h3>Da dire a voce (30–60 secondi)</h3><p class="voce-alta">${esc(s.risposta)}</p>
+    <h3>Punti chiave da ricordare</h3><ul>${s.punti.map(p => `<li>${esc(p)}</li>`).join('')}</ul>
+    ${elenchiHTML(s)}
+    <h3>Dettagli concreti (con la frase del testo)</h3>
+    <ul class="dett">${s.dettagli.map(d => `<li>${esc(d.t)} <span class="pag">p. ${d.p}</span><span class="q">${esc(d.q.replace(/\s*\n\s*/g, ' '))}</span></li>`).join('')}</ul>
+    ${(s.note_testo || []).map(a => `<div class="nota-testo">${esc(a)}</div>`).join('')}
+    ${(s.aggiunte || []).map(a => `<div class="aggiunta">${esc(a)}</div>`).join('')}
+    <h3>Possibili domande di approfondimento</h3>
+    ${s.domande.map(d => `<details class="dom"><summary>${esc(d.d)}</summary><p>${esc(d.r)}</p></details>`).join('')}
+    <h3>Collegamenti</h3>
+    <div class="links">${s.link.map(l => { const t = BY[l.id]; return `<button data-id="${l.id}" class="${l.dich ? '' : 'pr'}">§ ${esc(t.n)} ${esc(t.titolo)}<small>${l.dich ? 'nel testo' : 'collegamento proposto'}: ${esc(l.perche || '')}</small></button>`; }).join('')}</div>
+    <div class="navschede">
+      ${prec ? `<button class="btn" data-id="${prec.id}">‹ ${esc(prec.titolo)}</button>` : '<span></span>'}
+      ${succ ? `<button class="btn" data-id="${succ.id}">${esc(succ.titolo)} ›</button>` : ''}
+    </div>`;
+  $('.studio').classList.add('dettaglio');
+  albero();
+  if (scorri) { $('#scheda').focus({preventScroll: true}); window.scrollTo(0, 0); }
+}
+$('#scheda').addEventListener('click', e => {
+  if (e.target.closest('#indietro')) { $('.studio').classList.remove('dettaglio'); const b = document.querySelector(`#albero button[data-id="${aperta}"]`); b && b.scrollIntoView({block: 'center'}); return; }
+  const b = e.target.closest('button[data-id]'); if (b) apri(b.dataset.id);
+});
+
+/* ---------- FLASHCARD ---------- */
+let mazzo = [], fcI = 0;
+function fcInit() {
+  const tipo = $('#fc-mazzo').value;
+  mazzo = [];
+  for (const s of visibili()) {
+    if (tipo !== 'elenchi') mazzo.push({k: 't', s});
+    if (tipo !== 'titoli') for (const e of (s.elenchi || [])) mazzo.push({k: 'e', s, e});
+  }
+  if ($('#fc-caso').checked) for (let i = mazzo.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [mazzo[i], mazzo[j]] = [mazzo[j], mazzo[i]]; }
+  fcI = 0; fcMostra();
+}
+function fcMostra() {
+  const c = mazzo[fcI]; if (!c) return;
+  $('#carta').classList.remove('girata');
+  const s = c.s;
+  if (c.k === 't') {
+    $('#fc-fronte').innerHTML = `<div class="tipo">${TIPO[s.liv]} · cap. ${s.cap}, p. ${esc(s.p)}</div><div class="grande">${esc(s.titolo)}</div><div class="tocca">Prova a spiegarlo a voce, poi tocca la carta.</div>`;
+    $('#fc-retro').innerHTML = `<div class="tipo">${esc(s.titolo)}</div><h4>Cos'è</h4><p>${esc(s.cos)}</p><h4>Da dire a voce</h4><p class="voce-alta">${esc(s.risposta)}</p><h4>Punti chiave</h4><ul>${s.punti.map(p => `<li>${esc(p)}</li>`).join('')}</ul>${elenchiHTML(s)}`;
+  } else {
+    $('#fc-fronte').innerHTML = `<div class="tipo">Elenco · da «${esc(s.titolo)}» · cap. ${s.cap}, p. ${c.e.p}</div><div class="grande">${esc(c.e.titolo)}</div><div class="tocca">Elenca le voci a voce, poi tocca la carta.</div>`;
+    $('#fc-retro').innerHTML = `<div class="tipo">${esc(c.e.titolo)}</div><ol>${c.e.voci.map(v => `<li>${esc(v)}</li>`).join('')}</ol><p class="pag">Sezione: ${esc(s.titolo)}</p>`;
+  }
+  $('#fc-pos').textContent = `${fcI + 1} di ${mazzo.length}`;
+}
+const gira = () => $('#carta').classList.toggle('girata');
+$('#carta').addEventListener('click', gira);
+$('#carta').addEventListener('keydown', e => { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); gira(); } });
+$('#fc-gira').addEventListener('click', gira);
+$('#fc-succ').addEventListener('click', () => { fcI = (fcI + 1) % mazzo.length; fcMostra(); });
+$('#fc-prec').addEventListener('click', () => { fcI = (fcI - 1 + mazzo.length) % mazzo.length; fcMostra(); });
+$('#fc-mazzo').addEventListener('change', fcInit);
+$('#fc-caso').addEventListener('change', fcInit);
+document.addEventListener('keydown', e => {
+  if (!$('#flash').classList.contains('on') || e.target.matches('input,select')) return;
+  if (e.key === 'ArrowRight') $('#fc-succ').click();
+  if (e.key === 'ArrowLeft') $('#fc-prec').click();
+});
+
+/* ---------- SIMULAZIONE (Leitner a 5 scatole) ---------- */
+const PESO = {0: 6, 1: 16, 2: 8, 3: 4, 4: 2, 5: 1};   // 0 = mai interrogata
+let corrente = null, coda = [], contatore = memoria.contatore || 0, tStart = 0, tId = null;
+function candidati() {
+  return visibili().filter(s => ($('#sim-voci').checked || !['VOCE', 'NOTA', 'BOX'].includes(s.liv))
+    && (!$('#sim-deboli').checked || (prog(s.id) && prog(s.id).b <= 2)));
+}
+function prossima() {
+  contatore++; memoria.contatore = contatore;
+  const cand = candidati();
+  if (!cand.length) { corrente = null; $('#domanda').innerHTML = `<p>Nessuna voce debole al momento. Togli la spunta da «Solo voci deboli» per continuare con tutte le sezioni.</p>`; return; }
+  // prima le voci «non so» in attesa, quando è arrivato il loro turno
+  const pronta = coda.findIndex(q => q.quando <= contatore && cand.some(c => c.id === q.id) && q.id !== (corrente && corrente.id));
+  if (pronta >= 0) { corrente = BY[coda.splice(pronta, 1)[0].id]; }
+  else {
+    const pool = cand.filter(c => !corrente || c.id !== corrente.id);
+    const lista = pool.length ? pool : cand;
+    const pesi = lista.map(s => PESO[prog(s.id) ? prog(s.id).b : 0]);
+    let r = Math.random() * pesi.reduce((a, b) => a + b, 0), i = 0;
+    while ((r -= pesi[i]) > 0) i++;
+    corrente = lista[Math.min(i, lista.length - 1)];
+  }
+  disegnaDomanda();
+}
+function disegnaDomanda() {
+  const s = corrente;
+  const p = prog(s.id);
+  $('#domanda').innerHTML = `
+    <p class="prof">L'insegnante chiede:</p>
+    <h2><span class="hl">${esc(s.titolo)}</span></h2>
+    <div class="tipo">${TIPO[s.liv]} · cap. ${s.cap} · ${p ? 'scatola ' + p.b + ' di 5, vista ' + p.v + ' volte' : 'mai interrogata'}</div>
+    <div class="timer" id="timer" ${$('#sim-timer').checked ? '' : 'hidden'}><span id="t-s">60 s</span><div class="barra"><i id="t-b"></i></div></div>
+    <p style="margin:.8rem 0 0;color:var(--mute)">Rispondi a voce, come all'interrogazione. Poi controlla.</p>
+    <div class="strumenti"><button class="btn primario" id="rivela">Mostra la risposta</button><button class="btn" id="salta">Salta</button></div>
+    <div class="rivelato" id="rivelato">
+      <h3 style="font:650 .95rem var(--sans);margin:.6rem 0 .3rem">Risposta modello</h3>
+      <p class="voce-alta">${esc(s.risposta)}</p>
+      <h3 style="font:650 .95rem var(--sans);margin:1rem 0 .3rem">Checklist: spunta i punti che hai detto</h3>
+      <div class="check">${s.punti.map((x, i) => `<label><input type="checkbox" data-i="${i}"> <span>${esc(x)}</span></label>`).join('')}</div>
+      <p id="conto" style="color:var(--mute);font-size:.9rem"></p>
+      <div class="voti">
+        <button class="so" data-v="so">So</button><button class="meta" data-v="meta">A metà</button><button class="no" data-v="no">Non so</button>
+      </div>
+      <p style="font-size:.85rem;color:var(--mute);margin-top:.8rem">Per ripassare con calma: <button class="btn" id="apri-scheda" style="padding:.2rem .6rem">apri la scheda completa</button></p>
+    </div>`;
+  avviaTimer();
+}
+function avviaTimer() {
+  clearInterval(tId); tStart = Date.now();
+  if (!$('#sim-timer').checked) return;
+  tId = setInterval(() => {
+    const t = (Date.now() - tStart) / 1000, el = $('#t-s'), b = $('#t-b');
+    if (!el) return clearInterval(tId);
+    el.textContent = Math.max(0, Math.ceil(60 - t)) + ' s';
+    b.style.width = Math.min(100, t / 60 * 100) + '%';
+    if (t >= 60) { b.style.background = 'var(--no)'; clearInterval(tId); }
+  }, 250);
+}
+$('#domanda').addEventListener('click', e => {
+  if (e.target.id === 'rivela') { $('#rivelato').classList.add('on'); clearInterval(tId); e.target.remove(); $('#rivelato').scrollIntoView({behavior: 'smooth', block: 'start'}); }
+  if (e.target.id === 'salta') prossima();
+  if (e.target.id === 'apri-scheda') { vai('studio'); apri(corrente.id); }
+  const v = e.target.closest('.voti button'); if (v) valuta(v.dataset.v);
+});
+$('#domanda').addEventListener('change', e => {
+  if (!e.target.matches('.check input')) return;
+  const tot = corrente.punti.length, ok = document.querySelectorAll('.check input:checked').length;
+  $('#conto').textContent = `Hai detto ${ok} punti su ${tot}.` + (ok / tot >= .8 ? ' Probabilmente «So».' : ok / tot >= .4 ? ' Probabilmente «A metà».' : '');
+});
+function valuta(v) {
+  const id = corrente.id;
+  const p = memoria.p[id] || {b: 0, v: 0, s: []};
+  if (!p.b) p.b = {so: 3, meta: 2, no: 1}[v];          // prima valutazione
+  else if (v === 'so') p.b = Math.min(5, p.b + 1);
+  else if (v === 'meta') p.b = Math.max(1, p.b - 1);
+  if (v === 'no') { p.b = 1; coda.push({id, quando: contatore + 2 + Math.floor(Math.random() * 2)}); }
+  p.v++; p.u = Date.now(); p.s = (p.s || []).concat(v).slice(-10);
+  memoria.p[id] = p; salva();
+  disegnaStat(); albero();
+  prossima();
+}
+['#sim-voci', '#sim-deboli', '#sim-timer'].forEach(q => $(q).addEventListener('change', () => { coda = []; prossima(); }));
+
+function disegnaStat() {
+  const lista = visibili();
+  const n = [0, 0, 0, 0, 0, 0];
+  lista.forEach(s => n[prog(s.id) ? prog(s.id).b : 0]++);
+  const viste = lista.length - n[0];
+  const max = Math.max(...n, 1);
+  const deboli = lista.filter(s => prog(s.id) && prog(s.id).b <= 2).sort((a, b) => prog(a.id).b - prog(b.id).b);
+  const col = ['var(--rule)', 'var(--no)', 'var(--meta)', '#9BB06A', 'var(--so)', 'var(--so)'];
+  $('#stat').innerHTML = `
+    <h3>I tuoi progressi</h3>
+    <p style="margin:.2rem 0">Sezioni interrogate almeno una volta: <b>${viste} su ${lista.length}</b> (${Math.round(viste / lista.length * 100)}%). Sezioni sicure (scatola 4–5): <b>${n[4] + n[5]}</b>.</p>
+    <div class="scatole">${n.map((x, i) => `<div style="height:${x / max * 100}%;background:${col[i]}"><span>${x}</span></div>`).join('')}</div>
+    <div class="scatole-et"><span>mai</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></div>
+    <p style="font-size:.82rem;color:var(--mute);margin:.3rem 0 .6rem">Scatola 1 = «Non so» (torna dopo 2–3 domande e spesso); ogni «So» la fa salire, ogni «A metà» scendere. Più bassa è la scatola, più spesso esce.</p>
+    ${deboli.length ? `<b style="font-size:.92rem">Da ripassare (${deboli.length})</b><ol class="deboli">${deboli.slice(0, 30).map(s => `<li><a href="#" data-id="${s.id}">${esc(s.titolo)}</a></li>`).join('')}</ol>` : ''}
+    <div class="strumenti">
+      <button class="btn" id="esporta">Esporta progressi</button>
+      <label class="btn" style="display:inline-block">Importa progressi<input type="file" id="importa" accept="application/json" hidden></label>
+      <button class="btn" id="azzera">Azzera progressi</button>
+    </div>`;
+}
+$('#stat').addEventListener('click', e => {
+  const a = e.target.closest('a[data-id]');
+  if (a) { e.preventDefault(); vai('studio'); apri(a.dataset.id); }
+  if (e.target.id === 'esporta') {
+    const blob = new Blob([JSON.stringify(memoria, null, 1)], {type: 'application/json'});
+    const u = URL.createObjectURL(blob), l = document.createElement('a');
+    l.href = u; l.download = 'progressi-interrogazione.json'; document.body.appendChild(l); l.click(); l.remove();
+    setTimeout(() => URL.revokeObjectURL(u), 1000);
+  }
+  if (e.target.id === 'azzera' && confirm('Vuoi azzerare tutti i progressi della simulazione? Non si può annullare.')) { memoria.p = {}; coda = []; salva(); disegnaStat(); albero(); }
+});
+$('#stat').addEventListener('change', e => {
+  if (e.target.id !== 'importa' || !e.target.files[0]) return;
+  e.target.files[0].text().then(t => {
+    try { const m = JSON.parse(t); if (!m.p) throw 0; memoria.p = m.p; salva(); disegnaStat(); albero(); alert('Progressi importati.'); }
+    catch (_) { alert('Il file non contiene progressi validi. Scegli un file creato con «Esporta progressi».'); }
+  });
+});
+
+/* ---------- avvio ---------- */
+if (memoria.cap) { capSel = memoria.cap; $('#cap').value = capSel; }
+albero();
+apri(memoria.aperta && BY[memoria.aperta] ? memoria.aperta : D[0].id, false);
+if (window.matchMedia('(max-width:820px)').matches) $('.studio').classList.remove('dettaglio');
+if (memoria.modo && memoria.modo !== 'studio') vai(memoria.modo);
+</script>
+</body>
+</html>

@@ -1,0 +1,675 @@
+[
+ {
+  "id": "c1-casi-uso",
+  "cap": 1,
+  "p": "12-15",
+  "liv": "H1",
+  "padre": null,
+  "titolo": "Casi d'uso dei modelli di base",
+  "cos": "Sezione che presenta i principali casi d'uso, consumer e aziendali, delle applicazioni costruite su modelli di base, raggruppati in otto categorie.",
+  "punti": [
+   "Elencare o classificare tutti i casi d'uso è impossibile: ogni ricerca usa categorie diverse.",
+   "AWS: 3 categorie (esperienza del cliente, produttività dei dipendenti, ottimizzazione dei processi); O'Reilly 2024: 8 categorie.",
+   "Deloitte: classificazione per acquisizione di valore; Gartner aggiunge la «continuità aziendale» (7% di 2.500 dirigenti nel 2023).",
+   "Eloundou et al. (2023): un'attività è esposta se l'IA riduce il tempo di almeno il 50%; esposte al 100% o quasi: interpreti e traduttori, preparatori fiscali, web designer, scrittori (Tabella 1-2). Non esposti: cuochi, scalpellini, atleti.",
+   "Metodo dell'autore: 50 aziende intervistate, oltre 100 casi di studio, 205 app open source con almeno 500 stelle; 8 gruppi (Tabella 1-3).",
+   "Un'applicazione può stare in più categorie.",
+   "Le aziende preferiscono applicazioni a minor rischio: interne prima che esterne (a16z Growth 2024, Figura 1-8) e compiti chiusi come la classificazione, più facili da valutare."
+  ],
+  "dettagli": [
+   {
+    "t": "AWS: tre categorie.",
+    "q": "esperienza del\ncliente, produttività dei dipendenti e ottimizzazione dei processi",
+    "p": 12
+   },
+   {
+    "t": "O'Reilly 2024: otto categorie.",
+    "q": "Un’indagine di O’Reilly del 2024 ha classificato i casi d’uso in otto",
+    "p": 12
+   },
+   {
+    "t": "Gartner 2023: 7% cita la continuità aziendale.",
+    "q": "il 7% ha citato la continuità aziendale come motivazione",
+    "p": 12
+   },
+   {
+    "t": "Definizione di attività esposta (Eloundou et al.).",
+    "q": "possono ridurre il tempo necessario per completare tale attività di almeno il\n50%",
+    "p": 12
+   },
+   {
+    "t": "Professioni non esposte.",
+    "q": "le professioni non esposte all’IA includano cuochi, scalpellini\ne atleti",
+    "p": 12
+   },
+   {
+    "t": "Campione dell'autore: 205 app open source.",
+    "q": "ho esaminato 205 applicazioni di IA open source con almeno 500 stelle",
+    "p": 12
+   },
+   {
+    "t": "a16z Growth 2024: prima le applicazioni interne.",
+    "q": "le aziende sono più veloci nell’implementare applicazioni rivolte all’interno",
+    "p": 14
+   },
+   {
+    "t": "Classificazione più facile da valutare.",
+    "q": "di classificazione sono più facili da valutare, il che rende i rischi più semplici da stimare",
+    "p": 14
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "Le 8 categorie di casi d'uso (Tabella 1-3)",
+    "p": 13,
+    "voci": [
+     "Codifica",
+     "Produzione di immagini e video",
+     "Scrittura",
+     "Educazione",
+     "Bot conversazionali",
+     "Aggregazione di informazioni",
+     "Organizzazione dei dati",
+     "Automazione del flusso di lavoro"
+    ]
+   },
+   {
+    "titolo": "Tabella 1-2: professioni più esposte (esempi)",
+    "p": 12,
+    "voci": [
+     "Umano alfa: interpreti e traduttori 76,5%",
+     "Beta umani: ricercatori di sondaggi 84,4%",
+     "Umani zeta: matematici, preparatori fiscali, analisti quantitativi finanziari, scrittori e autori, progettisti web 100,0%",
+     "15 occupazioni etichettate come «completamente esposte»"
+    ]
+   }
+  ],
+  "risposta": "Questa sezione passa in rassegna i casi d'uso dei modelli di base. Il testo dice subito che elencarli tutti è impossibile e che anche classificarli è difficile: AWS usa tre categorie, O'Reilly otto, Deloitte e Gartner guardano al valore, e Gartner aggiunge la continuità aziendale. Uno studio di Eloundou e colleghi misura quanto le professioni sono esposte all'IA: traduttori, preparatori fiscali e scrittori lo sono quasi al cento per cento, cuochi e atleti no. L'autore, dopo aver intervistato 50 aziende e analizzato 205 app open source, propone otto categorie: codifica, immagini e video, scrittura, educazione, bot conversazionali, aggregazione di informazioni, organizzazione dei dati e automazione dei flussi di lavoro. Nota anche che le aziende preferiscono applicazioni interne e a basso rischio.",
+  "domande": [
+   {
+    "d": "Quando un'attività è «esposta» all'IA secondo Eloundou et al.?",
+    "r": "Quando l'IA e i software basati sull'IA possono ridurre il tempo per completarla di almeno il 50%."
+   },
+   {
+    "d": "Perché le aziende preferiscono applicazioni interne?",
+    "r": "Aiutano a sviluppare competenze di ingegneria IA riducendo i rischi di privacy dei dati, conformità e guasti catastrofici (a16z Growth 2024)."
+   },
+   {
+    "d": "La poca presenza di app di istruzione tra quelle open source vuol dire che non sono popolari?",
+    "r": "No: significa solo che quelle applicazioni non sono open source; potrebbero essere più adatte a casi d'uso aziendali."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-codifica",
+    "dich": true,
+    "perche": "categoria 1"
+   },
+   {
+    "id": "c1-automazione",
+    "dich": true,
+    "perche": "categoria 8"
+   },
+   {
+    "id": "c1-voce-fattore1",
+    "dich": false,
+    "perche": "i casi d'uso concretizzano le capacità generali"
+   },
+   {
+    "id": "c1-valutazione-caso",
+    "dich": true,
+    "perche": "il testo rimanda a «Pianificare le applicazioni dell'IA» per chi ha già un'idea"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-codifica",
+  "cap": 1,
+  "p": "15-16",
+  "liv": "H2",
+  "padre": "c1-casi-uso",
+  "titolo": "Codifica",
+  "cos": "Il caso d'uso più popolare dell'IA generativa: strumenti che aiutano a scrivere codice e a svolgere attività specifiche di ingegneria del software.",
+  "punti": [
+   "Popolare perché l'IA è brava a codificare e i primi ingegneri dell'IA sono programmatori.",
+   "GitHub Copilot: oltre 100 milioni di dollari di fatturato ricorrente annuo due anni dopo il lancio.",
+   "Startup: Magic 320 milioni, Anysphere 60 milioni (agosto 2024); gpt-engineer e screenshot-to-code a 50.000 stelle in un anno.",
+   "Elenco di attività specializzate con esempi di strumenti.",
+   "Dibattito: Jensen Huang (NVIDIA) prevede che l'IA sostituirà gli ingegneri; Matt Garman (AWS) dice che gli sviluppatori smetteranno di codificare ma il lavoro cambierà.",
+   "McKinsey: 2 volte più produttivi nella documentazione, 25-50% per generazione e refactoring, poco per compiti molto complessi (Figura 1-9).",
+   "L'IA è più brava nel frontend che nel backend; può sconvolgere l'outsourcing."
+  ],
+  "dettagli": [
+   {
+    "t": "Il caso d'uso più popolare.",
+    "q": "la codifica è senza dubbio il caso d’uso più popolare",
+    "p": 15
+   },
+   {
+    "t": "GitHub Copilot oltre 100 milioni di dollari.",
+    "q": "ricorrente annuale ha superato i 100 milioni di dollari solo due anni dopo il lancio",
+    "p": 15
+   },
+   {
+    "t": "Magic 320 milioni, Anysphere 60 milioni.",
+    "q": "con Magic che ha raccolto 320 milioni di dollari",
+    "p": 15
+   },
+   {
+    "t": "Jensen Huang.",
+    "q": "Jensen Huang, CEO di NVIDIA, prevede che l’IA sostituirà gli ingegneri",
+    "p": 15
+   },
+   {
+    "t": "McKinsey: documentazione e generazione di codice.",
+    "q": "due volte più produttivi per quanto riguarda la\ndocumentazione e il 25-50% in più per la generazione di codice e il refactoring",
+    "p": 16
+   },
+   {
+    "t": "Frontend meglio del backend.",
+    "q": "l’IA è molto più brava nello sviluppo del frontend rispetto a quello del\nbackend",
+    "p": 16
+   },
+   {
+    "t": "Outsourcing.",
+    "q": "può anche sconvolgere il settore\ndell’outsourcing",
+    "p": 16
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "Attività di codifica specializzate (7 esempi)",
+    "p": 15,
+    "voci": [
+     "Estrarre dati strutturati da web e PDF (AgentGPT)",
+     "Convertire l'inglese in codice (DB-GPT, SQL Chat, PandasAI)",
+     "Da disegno o screenshot a sito web (screenshot-to-code, draw-a-ui)",
+     "Tradurre tra linguaggi o framework (GPT-Migrate, IA Code Translator)",
+     "Scrivere documentazione (Autodoc)",
+     "Creare test (PentestGPT)",
+     "Generare messaggi di commit (IA Commits)"
+    ]
+   }
+  ],
+  "risposta": "La codifica è il caso d'uso più popolare dell'IA generativa, sia perché l'IA è brava a programmare sia perché i primi ingegneri dell'IA erano programmatori. Un esempio di successo è GitHub Copilot, che ha superato i 100 milioni di dollari di ricavi ricorrenti in due anni. Oltre agli strumenti generali ce ne sono di specializzati: per convertire l'inglese in SQL, trasformare uno screenshot in un sito, scrivere documentazione, test e messaggi di commit. Il grande dibattito è se l'IA sostituirà gli ingegneri: Jensen Huang di NVIDIA dice di sì, mentre Matt Garman di AWS dice che il lavoro cambierà. Secondo McKinsey l'IA raddoppia la produttività nella documentazione e la aumenta del 25-50% nella generazione di codice, ma poco nei compiti molto complessi.",
+  "domande": [
+   {
+    "d": "Cosa ha scoperto McKinsey sulla produttività?",
+    "r": "Sviluppatori due volte più produttivi nella documentazione, 25-50% in più per generazione di codice e refactoring, miglioramento minimo per compiti altamente complessi."
+   },
+   {
+    "d": "Quali sono le posizioni sul futuro degli ingegneri del software?",
+    "r": "Jensen Huang: l'IA li sostituirà; Matt Garman: smetteranno di codificare ma il lavoro cambierà; molti ingegneri pensano che non saranno mai sostituiti, per motivi tecnici ed emotivi."
+   },
+   {
+    "d": "Quale settore può essere sconvolto e perché?",
+    "r": "L'outsourcing, perché le attività esternalizzate tendono a essere più semplici e fuori dal core business."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-casi-uso",
+    "dich": true,
+    "perche": "categoria della sezione"
+   },
+   {
+    "id": "c1-fullstack",
+    "dich": false,
+    "perche": "l'IA è più brava nel frontend; gli ingegneri full-stack si avvicinano all'IA"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-immagini-video",
+  "cap": 1,
+  "p": "16-17",
+  "liv": "H2",
+  "padre": "c1-casi-uso",
+  "titolo": "Produzione di immagini e video",
+  "cos": "Caso d'uso creativo: grazie alla sua natura probabilistica l'IA è adatta a generare e modificare immagini e video, per consumatori (foto profilo) e aziende (pubblicità e marketing).",
+  "punti": [
+   "Natura probabilistica → perfetta per attività creative.",
+   "Startup di successo: Midjourney (immagini), Adobe Firefly (foto), Runway, Pika Labs, Sora (video).",
+   "Midjourney: 200 milioni di dollari di ricavi ricorrenti annui a fine 2023, dopo un anno e mezzo.",
+   "Dicembre 2023: metà delle prime 10 app gratuite di grafica sull'App Store ha «IA» nel nome.",
+   "Foto profilo generate dall'IA: Facebook le vietava nel 2019; nel 2023 molte app le offrono.",
+   "Aziende: pubblicità e marketing, annunci multipli da testare, varianti per stagioni e località (foglie in autunno, neve in inverno)."
+  ],
+  "dettagli": [
+   {
+    "t": "Perché è adatta alla creatività.",
+    "q": "Grazie alla sua natura probabilistica, l’IA è perfetta per le attività creative",
+    "p": 16
+   },
+   {
+    "t": "Midjourney 200 milioni.",
+    "q": "Midjourney aveva già generato 200 milioni di dollari",
+    "p": 16
+   },
+   {
+    "t": "App Store dicembre 2023.",
+    "q": "tra le prime 10 app gratuite di grafica e design sull’App Store di Apple, la metà ha\nl’intelligenza artificiale nel nome",
+    "p": 16
+   },
+   {
+    "t": "Facebook 2019.",
+    "q": "Nel 2019, Facebook ha vietato\ngli account che utilizzano foto profilo generate dall’intelligenza artificiale",
+    "p": 16
+   },
+   {
+    "t": "Varianti stagionali degli annunci.",
+    "q": "cambiare i colori delle foglie durante l’autunno o aggiungere la neve al terreno",
+    "p": 17
+   }
+  ],
+  "risposta": "La produzione di immagini e video è un caso d'uso creativo, e secondo il testo l'IA è perfetta per la creatività proprio perché è probabilistica. Alcune delle startup di maggior successo sono qui: Midjourney per le immagini, Adobe Firefly per l'editing fotografico, Runway, Pika Labs e Sora per i video. Midjourney, dopo un anno e mezzo, faceva già 200 milioni di dollari di ricavi ricorrenti. Tra i consumatori è diffuso l'uso per le foto profilo, che Facebook vietava nel 2019 e che nel 2023 molte app offrono. Per le aziende l'uso principale è pubblicità e marketing: generare annunci, provarne diverse versioni e adattarli a stagioni e luoghi, per esempio aggiungendo la neve d'inverno.",
+  "domande": [
+   {
+    "d": "Perché l'IA è adatta alle attività creative?",
+    "r": "Per la sua natura probabilistica (il testo rimanda al capitolo 2)."
+   },
+   {
+    "d": "Come è cambiata la percezione delle foto profilo generate dall'IA?",
+    "r": "Nel 2019 Facebook vietava gli account che le usavano per sicurezza; nel 2023 molte app social forniscono strumenti per generarle."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-casi-uso",
+    "dich": true,
+    "perche": "categoria della sezione"
+   },
+   {
+    "id": "c1-scrittura",
+    "dich": false,
+    "perche": "anche la scrittura serve il marketing"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-scrittura",
+  "cap": 1,
+  "p": "17",
+  "liv": "H2",
+  "padre": "c1-casi-uso",
+  "titolo": "Scrittura",
+  "cos": "Caso d'uso in cui l'IA aiuta a scrivere: è ideale perché scriviamo spesso, è noioso e tolleriamo gli errori. Gli LLM sono bravi perché addestrati al completamento di testi.",
+  "punti": [
+   "Esempi quotidiani: correzione e completamento automatico sugli smartphone.",
+   "Studio MIT (Noy e Zhang, 2023) su 453 professionisti: tempo -40%, qualità +18%; aiuta di più chi scrive peggio.",
+   "Consumatori: rendere piacevole un'e-mail arrabbiata, trasformare punti elenco in paragrafi; studenti e saggi; libri interattivi per bambini.",
+   "Google Docs, Notion, Gmail, Grammarly migliorano la scrittura.",
+   "Abusi: guide di viaggio scadenti su Amazon (New York Times, 2023).",
+   "Aziende: vendite, marketing, rapporti sulle prestazioni; CRM come HubSpot e Salesforce.",
+   "SEO e «fattorie di contenuti»: NewsGuard (giugno 2023) quasi 400 annunci di 141 marchi su siti spazzatura; un sito produceva 1.200 articoli al giorno."
+  ],
+  "dettagli": [
+   {
+    "t": "Perché scrivere è ideale per l'IA.",
+    "q": "lo facciamo spesso, può essere piuttosto noioso e abbiamo un’alta tolleranza agli errori",
+    "p": 17
+   },
+   {
+    "t": "Studio MIT: 453 professionisti.",
+    "q": "a 453 professionisti con un’istruzione universitaria",
+    "p": 17
+   },
+   {
+    "t": "Tempo -40%, qualità +18%.",
+    "q": "il tempo medio impiegato è diminuito del 40% e la qualità dell’output è\naumentata del 18%",
+    "p": 17
+   },
+   {
+    "t": "Uso successivo: 2 volte dopo due settimane, 1,6 volte dopo due mesi.",
+    "q": "2 volte maggiore di utilizzarlo nel loro lavoro reale due settimane dopo l’esperimento e 1,6 volte maggiore due mesi dopo",
+    "p": 17
+   },
+   {
+    "t": "NewsGuard: 141 marchi.",
+    "q": "quasi 400 annunci di 141 marchi famosi",
+    "p": 17
+   },
+   {
+    "t": "1.200 articoli al giorno.",
+    "q": "Uno di questi siti spazzatura produceva 1.200 articoli al giorno",
+    "p": 17
+   }
+  ],
+  "risposta": "La scrittura è un'applicazione ideale per l'IA perché scriviamo spesso, è noioso e tolleriamo gli errori: se un suggerimento non piace, lo ignori. Gli LLM sono bravi a scrivere perché sono addestrati a completare testi. Uno studio del MIT su 453 professionisti ha visto che con ChatGPT il tempo scende del 40% e la qualità sale del 18%, e che aiuta soprattutto chi scrive peggio. I consumatori la usano per migliorare e-mail, gli studenti per i saggi, e nascono libri per bambini interattivi. Le aziende la usano in vendite e marketing. Ci sono anche abusi: guide di viaggio scadenti su Amazon e fattorie di contenuti per la SEO, come un sito che produceva 1.200 articoli al giorno.",
+  "domande": [
+   {
+    "d": "Cosa ha mostrato lo studio del MIT di Noy e Zhang?",
+    "r": "Su 453 professionisti, chi usava ChatGPT ha ridotto il tempo del 40% e aumentato la qualità del 18%; colma il divario tra lavoratori."
+   },
+   {
+    "d": "Cosa sono le fattorie di contenuti?",
+    "r": "Aziende che creano siti spazzatura pieni di contenuti generati dall'IA per posizionarsi su Google e vendere pubblicità."
+   },
+   {
+    "d": "Perché l'IA è brava nella SEO?",
+    "r": "Forse perché molti modelli sono addestrati su dati internet, pieni di testi ottimizzati per la SEO."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-casi-uso",
+    "dich": true,
+    "perche": "categoria della sezione"
+   },
+   {
+    "id": "c1-voce-fattore1",
+    "dich": false,
+    "perche": "l'IA scrive bene come gli umani"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-educazione",
+  "cap": 1,
+  "p": "18",
+  "liv": "H2",
+  "padre": "c1-casi-uso",
+  "titolo": "Educazione",
+  "cos": "Caso d'uso in cui l'IA personalizza l'apprendimento: riassume, crea piani di studio, adatta il materiale, genera quiz e fa da tutor. È anche una minaccia per alcune aziende del settore.",
+  "punti": [
+   "New York City Public Schools e Los Angeles Unified School District hanno vietato ChatGPT e poi ribaltato la decisione pochi mesi dopo.",
+   "Personalizzazione: lettura ad alta voce, esempi con animali, equazioni tradotte in codice.",
+   "Lingue: Duolingo (Pajak e Bicknell, 2022): delle 4 fasi di creazione di un corso, la personalizzazione beneficia di più (Figura 1-10).",
+   "Quiz, valutazione delle risposte, partner per dibattiti; Khan Academy; saggi generati dall'IA da correggere.",
+   "Chegg: azioni da 28 dollari (novembre 2022) a 2 dollari (settembre 2024).",
+   "Opportunità: l'IA come tutor per imparare qualsiasi competenza."
+  ],
+  "dettagli": [
+   {
+    "t": "Divieti ribaltati.",
+    "q": "hanno ribaltato le loro decisioni solo pochi mesi dopo",
+    "p": 18
+   },
+   {
+    "t": "Duolingo: la personalizzazione è la fase che beneficia di più.",
+    "q": "la personalizzazione delle lezioni è quella che può beneficiare maggiormente dell’IA",
+    "p": 18
+   },
+   {
+    "t": "Khan Academy.",
+    "q": "Khan Academy offre agli studenti assistenti didattici alimentati dall’intelligenza artificiale",
+    "p": 18
+   },
+   {
+    "t": "Chegg da 28 a 2 dollari.",
+    "q": "da 28 dollari al momento del lancio di ChatGPT nel novembre 2022 a 2 dollari nel settembre 2024",
+    "p": 18
+   }
+  ],
+  "risposta": "Nell'educazione l'IA può personalizzare l'apprendimento. All'inizio alcune scuole, come quelle pubbliche di New York e Los Angeles, hanno vietato ChatGPT per paura degli imbrogli, ma dopo pochi mesi hanno cambiato idea. L'IA può riassumere i libri, creare piani di studio personali e adattare il materiale: leggerlo ad alta voce o trasformare le equazioni in codice. È molto utile per le lingue: Duolingo ha trovato che, delle quattro fasi di creazione di un corso, la personalizzazione è quella che ne beneficia di più. Può generare quiz, valutare risposte e fare da partner nei dibattiti, come gli assistenti di Khan Academy. C'è anche un rischio per le aziende: le azioni di Chegg sono passate da 28 a 2 dollari.",
+  "domande": [
+   {
+    "d": "Cosa è successo a Chegg?",
+    "r": "Il prezzo delle azioni è crollato da 28 dollari (novembre 2022, lancio di ChatGPT) a 2 dollari (settembre 2024), perché gli studenti si sono rivolti all'IA."
+   },
+   {
+    "d": "Quale fase della creazione dei corsi Duolingo beneficia di più dell'IA?",
+    "r": "La personalizzazione delle lezioni (Pajak e Bicknell, 2022)."
+   },
+   {
+    "d": "Che metodo didattico innovativo cita l'autore?",
+    "r": "Gli insegnanti assegnano saggi generati dall'IA e gli studenti devono trovare e correggere gli errori."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-casi-uso",
+    "dich": true,
+    "perche": "categoria della sezione"
+   },
+   {
+    "id": "c1-bot",
+    "dich": false,
+    "perche": "tutor e partner di dibattito sono forme di bot conversazionali"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-bot",
+  "cap": 1,
+  "p": "18-19",
+  "liv": "H2",
+  "padre": "c1-casi-uso",
+  "titolo": "Bot conversazionali",
+  "cos": "Caso d'uso dei chatbot e degli agenti conversazionali: versatili, possono informare, spiegare, fare brainstorming, fare compagnia; per le aziende soprattutto assistenza clienti e copiloti di prodotto.",
+  "punti": [
+   "Possono essere compagni, terapeuti, copie digitali di persone; fidanzati e fidanzate digitali.",
+   "Ricerca: gruppi di bot per simulare una società (Park et al., 2023).",
+   "Aziende: assistenza clienti (rispondono prima degli agenti umani) e copiloti di prodotto (rimborsi assicurativi, tasse, politiche aziendali).",
+   "Non solo testo: assistenti vocali (Google Assistant, Siri, Alexa) e bot 3D nei giochi.",
+   "PNG intelligenti (personaggi non giocanti): demo di Inworld e Convai di NVIDIA; giochi come The Sims e Skyrim."
+  ],
+  "dettagli": [
+   {
+    "t": "Simulazione di una società.",
+    "q": "utilizzare un gruppo di bot conversazionali per simulare una società",
+    "p": 18
+   },
+   {
+    "t": "I bot più popolari per le aziende.",
+    "q": "Per le aziende, i bot più popolari sono quelli di assistenza ai clienti",
+    "p": 19
+   },
+   {
+    "t": "Assistenti vocali.",
+    "q": "Gli assistenti vocali come Google Assistant, Siri e Alexa esistono da anni",
+    "p": 19
+   },
+   {
+    "t": "PNG intelligenti.",
+    "q": "quello dei PNG intelligenti, i personaggi non giocanti",
+    "p": 19
+   }
+  ],
+  "risposta": "I bot conversazionali sono versatili: aiutano a trovare informazioni, spiegano concetti, fanno brainstorming, possono essere compagni o perfino terapeuti, o imitare la personalità di qualcuno. Nella ricerca si usano gruppi di bot per simulare una società e studiarne le dinamiche. Per le aziende i bot più popolari sono quelli di assistenza clienti, che rispondono prima degli operatori umani e fanno risparmiare, e i copiloti di prodotto, che guidano in operazioni complicate come le tasse o i rimborsi assicurativi. Il testo ricorda che non esiste solo il testo: ci sono gli assistenti vocali come Siri e Alexa e i personaggi 3D nei giochi, come i PNG intelligenti di Inworld e Convai.",
+  "domande": [
+   {
+    "d": "Cos'è un copilota di prodotto?",
+    "r": "Un'IA che guida i clienti in operazioni dolorose e confuse come richieste di risarcimento assicurativo, compilazione delle tasse o consultazione di politiche aziendali."
+   },
+   {
+    "d": "Cosa sono i PNG e cosa cambia con l'IA?",
+    "r": "Personaggi non giocanti: senza IA hanno azioni semplici e dialoghi limitati, con l'IA diventano molto più intelligenti."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-casi-uso",
+    "dich": true,
+    "perche": "categoria della sezione"
+   },
+   {
+    "id": "c1-ruolo-ia-umani",
+    "dich": false,
+    "perche": "il chatbot di assistenza clienti è l'esempio usato per il ruolo dell'IA e degli umani"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-aggregazione",
+  "cap": 1,
+  "p": "19",
+  "liv": "H2",
+  "padre": "c1-casi-uso",
+  "titolo": "Aggregazione di informazioni",
+  "cos": "Caso d'uso in cui l'IA raccoglie, riassume e distilla informazioni (e-mail, Slack, notizie, documenti), per consumatori e aziende.",
+  "punti": [
+   "Salesforce, Generative IA Snapshot 2023: il 74% degli utenti di IA generativa la usa per sintetizzare idee complesse e riassumere.",
+   "Consumatori: «talk-to-your-docs» (parla con i tuoi documenti), riassunti di siti web, ricerche e relazioni.",
+   "Aziende: aggregazione e distillazione rendono l'organizzazione più snella, riducendo l'onere del middle management.",
+   "Instacart: prompt molto popolare «Fast Breakdown» (fatti, domande aperte, punti di azione).",
+   "Va di pari passo con l'organizzazione dei dati."
+  ],
+  "dettagli": [
+   {
+    "t": "Salesforce: 74%.",
+    "q": "il 74% degli utenti di IA generativa la utilizza per sintetizzare idee complesse e riassumere",
+    "p": 19
+   },
+   {
+    "t": "Talk-to-your-docs.",
+    "q": "Questo caso d’uso è chiamato anche talk-to-your-docs",
+    "p": 19
+   },
+   {
+    "t": "Fast Breakdown di Instacart.",
+    "q": "uno dei modelli di prompt più popolari è\n“Fast Breakdown”",
+    "p": 19
+   },
+   {
+    "t": "Meno onere per il middle management.",
+    "q": "riduce l’onere del middle\nmanagement",
+    "p": 19
+   }
+  ],
+  "risposta": "L'aggregazione di informazioni significa usare l'IA per raccogliere e riassumere informazioni, perché stare dietro a e-mail, messaggi di Slack e notizie può essere opprimente. Secondo Salesforce, il 74% di chi usa l'IA generativa la usa per sintetizzare idee complesse e riassumere. Per i consumatori c'è il caso d'uso «parla con i tuoi documenti»: carichi contratti o documenti e fai domande in modo colloquiale. Per le aziende aggregare e distillare le informazioni rende l'organizzazione più snella e alleggerisce il middle management. L'esempio è Instacart, dove il prompt più popolare, «Fast Breakdown», riassume riunioni, e-mail e Slack in fatti, domande aperte e punti di azione.",
+  "domande": [
+   {
+    "d": "Cos'è «Fast Breakdown»?",
+    "r": "Un modello di prompt di Instacart che riassume note di riunioni, e-mail e conversazioni Slack in fatti, domande aperte e punti di azione, che possono essere assegnati ai proprietari giusti."
+   },
+   {
+    "d": "Perché l'aggregazione rende un'azienda più snella?",
+    "r": "Perché riduce l'onere del middle management."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-casi-uso",
+    "dich": true,
+    "perche": "categoria della sezione"
+   },
+   {
+    "id": "c1-organizzazione-dati",
+    "dich": true,
+    "perche": "il testo dice che va di pari passo con l'organizzazione dei dati"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-organizzazione-dati",
+  "cap": 1,
+  "p": "19",
+  "liv": "H2",
+  "padre": "c1-casi-uso",
+  "titolo": "Organizzazione dei dati",
+  "cos": "Caso d'uso in cui l'IA organizza dati non strutturati o semistrutturati (foto, video, registri, PDF) per renderli ricercabili, e ne estrae informazioni strutturate.",
+  "punti": [
+   "Produrremo sempre più dati: foto, video, contratti (miliardi ogni anno).",
+   "L'IA genera descrizioni testuali di immagini e video e abbina query testuali alle immagini (Google Foto; Google Image Search può generarne di nuove).",
+   "Brava nell'analisi dei dati: visualizzazioni, valori anomali, previsioni sui ricavi.",
+   "Estrazione di informazioni strutturate: carte di credito, patenti, ricevute, biglietti; casi più complessi: contratti, report, grafici.",
+   "Settore IDP (intelligent data processing): 12,81 miliardi di dollari entro il 2030, +32,9% all'anno."
+  ],
+  "dettagli": [
+   {
+    "t": "Dati non strutturati o semistrutturati.",
+    "q": "Foto, video, registri e PDF sono tutti dati non strutturati o semistrutturati",
+    "p": 19
+   },
+   {
+    "t": "Google Image Search.",
+    "q": "se non ci sono immagini esistenti che corrispondono alle esigenze degli utenti, può generarne di nuove",
+    "p": 19
+   },
+   {
+    "t": "IDP 12,81 miliardi entro il 2030.",
+    "q": "raggiungerà i 12,81 miliardi di dollari entro il 2030, con una crescita del 32,9% ogni anno",
+    "p": 19
+   }
+  ],
+  "risposta": "L'organizzazione dei dati parte da un fatto: produrremo sempre più dati, come foto, video, registri e contratti, che sono non strutturati o semistrutturati e vanno organizzati per poterli cercare. L'IA aiuta descrivendo automaticamente immagini e video e abbinando le ricerche testuali alle immagini giuste, come fa Google Foto; Google Image Search può perfino generare un'immagine se non ne trova. L'IA è brava anche nell'analisi dei dati: crea visualizzazioni, trova valori anomali e fa previsioni. Le aziende la usano per estrarre informazioni strutturate da carte di credito, ricevute o contratti. Il settore dell'IDP, l'elaborazione intelligente dei dati, dovrebbe arrivare a 12,81 miliardi di dollari entro il 2030.",
+  "domande": [
+   {
+    "d": "Cos'è l'IDP e quanto varrà?",
+    "r": "Intelligent data processing; si stima 12,81 miliardi di dollari entro il 2030, con crescita del 32,9% all'anno."
+   },
+   {
+    "d": "Fai esempi semplici e complessi di estrazione.",
+    "r": "Semplici: carte di credito, patenti, ricevute, biglietti, contatti nei piè di pagina delle e-mail. Complessi: contratti, report, grafici."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-aggregazione",
+    "dich": true,
+    "perche": "va di pari passo con l'aggregazione"
+   },
+   {
+    "id": "c1-casi-uso",
+    "dich": true,
+    "perche": "categoria della sezione"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-automazione",
+  "cap": 1,
+  "p": "20",
+  "liv": "H2",
+  "padre": "c1-casi-uso",
+  "titolo": "Automazione del flusso di lavoro",
+  "cos": "Caso d'uso in cui l'IA automatizza attività ripetitive per utenti e aziende; spesso richiede strumenti esterni, e le IA che pianificano e usano strumenti si chiamano agenti.",
+  "punti": [
+   "«In definitiva, l'IA dovrebbe automatizzare il più possibile.»",
+   "Utenti: prenotare ristoranti, chiedere rimborsi, pianificare viaggi, compilare moduli.",
+   "Aziende: gestione contatti, fatturazione, rimborsi, richieste dei clienti, inserimento dati.",
+   "Usare l'IA per sintetizzare dati ed etichette, con umani che migliorano le etichette (capitolo 8).",
+   "Servono strumenti esterni (motore di ricerca, telefono, calendario); IA che pianificano e usano strumenti = agenti (capitolo 6)."
+  ],
+  "dettagli": [
+   {
+    "t": "Definizione di agenti.",
+    "q": "Le IA in grado di pianificare e utilizzare gli strumenti sono chiamate agenti",
+    "p": 20
+   },
+   {
+    "t": "Interesse per gli agenti.",
+    "q": "Il livello di\ninteresse per gli agenti rasenta l’ossessione",
+    "p": 20
+   },
+   {
+    "t": "Sintesi dei dati.",
+    "q": "utilizzo di modelli\ndi IA per sintetizzare i dati, che possono poi essere utilizzati per migliorare i modelli stessi",
+    "p": 20
+   }
+  ],
+  "risposta": "L'automazione del flusso di lavoro è il caso d'uso in cui l'IA svolge al posto nostro attività ripetitive. Il testo dice che, in definitiva, l'IA dovrebbe automatizzare il più possibile. Per gli utenti significa prenotare ristoranti, chiedere rimborsi, pianificare viaggi o compilare moduli; per le aziende gestire contatti, fatture, rimborsi e inserimento dati. Un caso interessante è usare l'IA per sintetizzare dati ed etichette che poi migliorano i modelli stessi. Molte di queste attività richiedono strumenti esterni: per prenotare un ristorante servono ricerca, telefono e calendario. Le IA che sanno pianificare e usare strumenti si chiamano agenti, un argomento che suscita un interesse quasi ossessivo.",
+  "domande": [
+   {
+    "d": "Cosa sono gli agenti?",
+    "r": "IA in grado di pianificare e utilizzare strumenti esterni; sono un argomento centrale del capitolo 6."
+   },
+   {
+    "d": "Perché per prenotare un ristorante servono strumenti?",
+    "r": "L'applicazione deve poter cercare il numero con un motore di ricerca, telefonare e aggiungere l'appuntamento al calendario."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-casi-uso",
+    "dich": true,
+    "perche": "categoria della sezione"
+   },
+   {
+    "id": "c1-pianificare",
+    "dich": true,
+    "perche": "il testo introduce la sezione successiva: non tutte le applicazioni vanno costruite"
+   }
+  ],
+  "aggiunte": []
+ }
+]

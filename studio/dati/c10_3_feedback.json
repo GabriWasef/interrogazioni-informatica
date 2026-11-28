@@ -1,0 +1,1763 @@
+[
+ {
+  "id": "c10-feedback",
+  "cap": 10,
+  "p": "19",
+  "liv": "H1",
+  "padre": null,
+  "titolo": "Feedback dell'utente",
+  "cos": "Seconda parte del capitolo: il feedback degli utenti, che nelle applicazioni di IA serve non solo a valutare e guidare lo sviluppo ma è anche un dato proprietario e un vantaggio competitivo.",
+  "punti": [
+   "Nel software il feedback ha sempre avuto due ruoli: valutare le prestazioni e informare lo sviluppo.",
+   "Nell'IA conta ancora di più: il feedback è dato proprietario, e i dati sono un vantaggio competitivo.",
+   "Serve per creare il «volano di dati» (capitolo 8).",
+   "Serve a personalizzare i modelli per i singoli utenti e ad addestrare i modelli futuri.",
+   "Chi lancia presto e attira utenti raccoglie dati e rende difficile la rincorsa dei concorrenti.",
+   "Il feedback è un dato degli utenti: privacy da rispettare, gli utenti hanno diritto di sapere come è usato.",
+   "Tre parti: estrazione del feedback conversazionale, design del feedback, limiti del feedback."
+  ],
+  "dettagli": [
+   {
+    "t": "Due ruoli tradizionali.",
+    "q": "valutando le prestazioni\ndell’applicazione e informandone lo sviluppo",
+    "p": 19
+   },
+   {
+    "t": "Dati proprietari.",
+    "q": "I feedback degli utenti sono dati proprietari e i dati sono un vantaggio competitivo",
+    "p": 19
+   },
+   {
+    "t": "Volano di dati.",
+    "q": "Un sistema di\nfeedback degli utenti ben progettato è necessario per creare il volano di dati",
+    "p": 19
+   },
+   {
+    "t": "Privacy.",
+    "q": "La privacy degli utenti deve essere rispettata",
+    "p": 19
+   }
+  ],
+  "risposta": "Il feedback degli utenti ha sempre avuto due ruoli nel software: valutare come va l'applicazione e guidarne lo sviluppo. Nelle applicazioni di IA conta ancora di più, perché il feedback è un dato proprietario, e i dati sono un vantaggio competitivo: servono a personalizzare il modello per ogni utente e ad addestrare i modelli futuri. Un sistema di feedback ben progettato crea il cosiddetto volano di dati: chi lancia presto e attira utenti raccoglie dati, migliora il modello e rende difficile la rincorsa ai concorrenti. Però il feedback resta un dato degli utenti, quindi bisogna rispettarne la privacy e dire come viene usato. La sezione si divide in tre parti: come estrarre il feedback dalle conversazioni, come progettarne la raccolta e quali sono i suoi limiti.",
+  "domande": [
+   {
+    "d": "Perché nell'IA il feedback è un vantaggio competitivo?",
+    "r": "Perché è un dato proprietario: serve a personalizzare e addestrare i modelli; chi lo raccoglie per primo migliora continuamente e i concorrenti faticano a recuperare."
+   },
+   {
+    "d": "Quali cautele richiede?",
+    "r": "Le stesse di qualsiasi dato: rispettare la privacy; gli utenti hanno diritto di sapere come vengono usati i loro dati."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-feedback-conversazionale",
+    "dich": true,
+    "perche": "parte 1"
+   },
+   {
+    "id": "c10-design",
+    "dich": true,
+    "perche": "parte 2"
+   },
+   {
+    "id": "c10-limiti",
+    "dich": true,
+    "perche": "parte 3"
+   },
+   {
+    "id": "c1-difendibilita",
+    "dich": false,
+    "perche": "i dati come fossato (cap. 1)"
+   },
+   {
+    "id": "c1-aspettative",
+    "dich": true,
+    "perche": "il cap. 1 rimanda a «Feedback dell'utente»"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-feedback-conversazionale",
+  "cap": 10,
+  "p": "20-23",
+  "liv": "H2",
+  "padre": "c10-feedback",
+  "titolo": "Estrazione del feedback conversazionale",
+  "cos": "Come ricavare feedback dalle conversazioni: oltre al classico feedback esplicito e implicito, l'interfaccia conversazionale offre segnali nel linguaggio e nelle azioni degli utenti.",
+  "punti": [
+   "Feedback esplicito: risposte a richieste esplicite (pollice su/giù, voti, stelle, «Abbiamo risolto il tuo problema?»); standard e ben compreso.",
+   "Feedback implicito: dedotto dalle azioni (es. acquisto di un prodotto consigliato); dipende fortemente dall'applicazione.",
+   "In conversazione gli utenti correggono e incoraggiano come nei dialoghi quotidiani; il linguaggio rivela prestazioni e preferenze.",
+   "Esempio: tre hotel a Sydney (~$400, ~$200, ~$300 a notte): «prenotami quello vicino alle gallerie» = interesse per l'arte; «niente sotto i 200 dollari?» = preferenza di prezzo.",
+   "Tre usi del feedback: valutazione, sviluppo, personalizzazione.",
+   "Difficile da estrarre: servono analisi rigorose dei dati e studi sugli utenti.",
+   "Area di ricerca attiva già prima di ChatGPT (RL da linguaggio naturale da fine anni 2010; Alexa, Spotify, Yahoo! Voice).",
+   "Esplicito: facile da interpretare ma scarso e con pregiudizi; implicito: abbondante ma rumoroso (condividere può essere positivo o negativo)."
+  ],
+  "dettagli": [
+   {
+    "t": "Feedback esplicito.",
+    "q": "Il feedback esplicito è costituito dalle informazioni che gli utenti\nforniscono in risposta a richieste esplicite di feedback",
+    "p": 20
+   },
+   {
+    "t": "Feedback implicito.",
+    "q": "Il feedback implicito è un’informazione desunta dalle azioni dell’utente",
+    "p": 20
+   },
+   {
+    "t": "Esempio hotel.",
+    "q": "Chiedi all’intelligenza\nartificiale di trovare un hotel per tre notti a Sydney",
+    "p": 20
+   },
+   {
+    "t": "Preferenza di prezzo.",
+    "q": "Non c'è niente sotto i 200 dollari?",
+    "p": 20
+   },
+   {
+    "t": "Difficile da estrarre.",
+    "q": "Poiché il feedback si mescola alle conversazioni quotidiane, è anche difficile da estrarre",
+    "p": 20
+   },
+   {
+    "t": "Esplicito scarso.",
+    "q": "il feedback esplicito può essere scarso, soprattutto nelle applicazioni con una base di\nutenti ridotta",
+    "p": 23
+   },
+   {
+    "t": "Implicito rumoroso.",
+    "q": "Il feedback implicito è più abbondante",
+    "p": 23
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "3 usi del feedback estratto dalle conversazioni",
+    "p": 20,
+    "voci": [
+     "Valutazione: ricavare metriche per monitorare l'applicazione.",
+     "Sviluppo: addestrare i modelli futuri o guidarne lo sviluppo.",
+     "Personalizzazione: personalizzare l'applicazione per ogni utente."
+    ]
+   }
+  ],
+  "risposta": "Tradizionalmente il feedback è esplicito o implicito. L'esplicito è quando l'utente risponde a una richiesta, con un pollice in su, delle stelle o un sì o no; l'implicito si deduce dalle azioni, come comprare un prodotto consigliato. Con le interfacce conversazionali c'è di più: l'utente corregge e incoraggia l'IA come farebbe con una persona. Per esempio, se chiedo tre hotel a Sydney e rispondo «prenotami quello vicino alle gallerie», rivelo interesse per l'arte; se dico «non c'è niente sotto i 200 dollari?», rivelo una preferenza di prezzo e che l'assistente non mi ha capito. Questo feedback serve per valutazione, sviluppo e personalizzazione, ma è difficile da estrarre. L'esplicito è chiaro ma scarso e distorto; l'implicito è abbondante ma rumoroso.",
+  "domande": [
+   {
+    "d": "Qual è la differenza tra feedback esplicito e implicito?",
+    "r": "Esplicito: risposte a richieste esplicite (pollice, stelle, sì/no). Implicito: dedotto dalle azioni dell'utente, dipende dall'applicazione."
+   },
+   {
+    "d": "Quali sono i tre usi del feedback conversazionale?",
+    "r": "Valutazione, sviluppo, personalizzazione."
+   },
+   {
+    "d": "Pro e contro di esplicito e implicito?",
+    "r": "Esplicito: più facile da interpretare, ma richiede sforzo, può essere scarso e soffre di pregiudizi nella risposta. Implicito: più abbondante, ma più rumoroso e difficile da interpretare."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-feedback-linguaggio",
+    "dich": true,
+    "perche": "sottosezione"
+   },
+   {
+    "id": "c10-altri-feedback",
+    "dich": true,
+    "perche": "sottosezione"
+   },
+   {
+    "id": "c1-interfaccia",
+    "dich": true,
+    "perche": "il cap. 1 anticipa: feedback facile da dare, difficile da estrarre"
+   },
+   {
+    "id": "c10-voce-indulgenza",
+    "dich": false,
+    "perche": "i pregiudizi del feedback esplicito"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-feedback-linguaggio",
+  "cap": 10,
+  "p": "20-22",
+  "liv": "H3",
+  "padre": "c10-feedback-conversazionale",
+  "titolo": "Feedback in linguaggio naturale",
+  "cos": "Il feedback estratto dal contenuto dei messaggi; alcuni segnali indicano come sta andando una conversazione e conviene tracciarli in produzione.",
+  "punti": [
+   "Quattro segnali: terminazione anticipata, correzione degli errori, reclami, sentiment.",
+   "Utile tracciarli in produzione per monitorare le prestazioni.",
+   "Si può dedurre anche dalle risposte del modello: il tasso di rifiuto («Mi dispiace, non lo conosco», «Come modello linguistico, non posso fare...»)."
+  ],
+  "dettagli": [
+   {
+    "t": "Definizione.",
+    "q": "Il feedback estratto dal contenuto dei messaggi è chiamato feedback in linguaggio naturale",
+    "p": 20
+   },
+   {
+    "t": "Tasso di rifiuto.",
+    "q": "Un segnale importante è il tasso di rifiuto del\nmodello",
+    "p": 22
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "Segnali di feedback in linguaggio naturale",
+    "p": 21,
+    "voci": [
+     "Terminazione anticipata",
+     "Correzione degli errori",
+     "Reclami",
+     "Sentiment"
+    ]
+   }
+  ],
+  "risposta": "Il feedback in linguaggio naturale è quello che si estrae dal contenuto dei messaggi degli utenti. Il testo indica alcuni segnali che dicono come sta andando una conversazione e che conviene tracciare in produzione. La terminazione anticipata, quando l'utente interrompe o abbandona. La correzione degli errori, quando inizia con «No, ...» o riformula. I reclami, quando si lamenta che la risposta è sbagliata o troppo lunga. E il sentiment, cioè frustrazione o soddisfazione. Un segnale si può leggere anche nelle risposte del modello: se rifiuta spesso, con frasi come «come modello linguistico non posso», probabilmente l'utente non è soddisfatto.",
+  "domande": [
+   {
+    "d": "Quali sono i segnali di feedback in linguaggio naturale?",
+    "r": "Terminazione anticipata, correzione degli errori, reclami, sentiment (più il tasso di rifiuto del modello)."
+   },
+   {
+    "d": "Come si ricava feedback dalle risposte del modello?",
+    "r": "Dal tasso di rifiuto: frasi come «Mi dispiace, non lo conosco» indicano probabilmente un utente insoddisfatto."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-terminazione",
+    "dich": true,
+    "perche": "segnale"
+   },
+   {
+    "id": "c10-correzione",
+    "dich": true,
+    "perche": "segnale"
+   },
+   {
+    "id": "c10-reclami",
+    "dich": true,
+    "perche": "segnale"
+   },
+   {
+    "id": "c10-sentiment",
+    "dich": true,
+    "perche": "segnale"
+   },
+   {
+    "id": "c10-metriche",
+    "dich": false,
+    "perche": "il monitoraggio usa questi segnali di conversazione"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-terminazione",
+  "cap": 10,
+  "p": "21",
+  "liv": "H4",
+  "padre": "c10-feedback-linguaggio",
+  "titolo": "Terminazione anticipata",
+  "cos": "Segnale di feedback: se l'utente termina una risposta in anticipo, probabilmente la conversazione non sta andando bene.",
+  "punti": [
+   "Interrompere la generazione a metà.",
+   "Uscire dall'applicazione (app web e mobili).",
+   "Dire al modello di fermarsi (assistenti vocali).",
+   "Lasciare l'agente in sospeso (non rispondere su come procedere)."
+  ],
+  "dettagli": [
+   {
+    "t": "Esempi.",
+    "q": "interrompendo la generazione di una risposta a metà strada, uscendo\ndall’applicazione",
+    "p": 21
+   },
+   {
+    "t": "Conclusione.",
+    "q": "è probabile che la\nconversazione non stia andando bene",
+    "p": 21
+   }
+  ],
+  "risposta": "La terminazione anticipata è un segnale di feedback implicito nelle conversazioni. Se l'utente interrompe la risposta prima della fine, è probabile che la conversazione non stia andando bene. Può succedere in diversi modi: fermando la generazione a metà, chiudendo l'app nel caso di applicazioni web o mobili, dicendo al modello di fermarsi nel caso degli assistenti vocali, o semplicemente lasciando l'agente in sospeso, per esempio non rispondendo quando chiede come procedere.",
+  "domande": [
+   {
+    "d": "Fai quattro esempi di terminazione anticipata.",
+    "r": "Interrompere la generazione a metà; uscire dall'app; dire al modello di fermarsi (assistenti vocali); lasciare l'agente in sospeso."
+   },
+   {
+    "d": "Che legame c'è con le metriche di monitoraggio?",
+    "r": "Tra le metriche suggerite c'è la frequenza con cui gli utenti interrompono una generazione a metà (p. 14)."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-correzione",
+    "dich": true,
+    "perche": "segnale successivo; nella Figura 10-12 terminazione e riformulazione insieme"
+   },
+   {
+    "id": "c10-metriche",
+    "dich": true,
+    "perche": "metrica: frequenza delle interruzioni"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-correzione",
+  "cap": 10,
+  "p": "21-22",
+  "liv": "H4",
+  "padre": "c10-feedback-linguaggio",
+  "titolo": "Correzione degli errori",
+  "cos": "Segnale di feedback: se l'utente inizia con «No, ...» o «Volevo dire, ...», riformula o corregge, probabilmente la risposta del modello era sbagliata.",
+  "punti": [
+   "Riformulazione della richiesta (Figura 10-12): rilevabile con euristiche o modelli ML.",
+   "Indicazioni specifiche: «Bill è il sospettato, non la vittima».",
+   "Comune nei casi d'uso agentici: «Dovresti controllare anche la pagina GitHub di XYZ».",
+   "Richieste di conferma («Sei sicuro?», «Mostrami le fonti»): non per forza risposta sbagliata, ma mancano dettagli o c'è sfiducia.",
+   "Modifiche dirette alle risposte (es. codice corretto): segnale molto forte.",
+   "Ogni modifica è un esempio di preferenza: (query, risposta vincente = modificata, risposta perdente = originale)."
+  ],
+  "dettagli": [
+   {
+    "t": "Segnale verbale.",
+    "q": "Se un utente inizia il suo follow-up con “No, ...” o “Volevo dire, ...”, è probabile che la risposta del modello sia sbagliata",
+    "p": 21
+   },
+   {
+    "t": "Esempio del riassunto.",
+    "q": "“Bill è il\nsospettato, non la vittima”",
+    "p": 21
+   },
+   {
+    "t": "Conferma esplicita.",
+    "q": "“Sei sicuro?”,\n“Controlla di nuovo” o “Mostrami le fonti”",
+    "p": 21
+   },
+   {
+    "t": "Dati sulle preferenze.",
+    "q": "(query, risposta vincente, risposta perdente)",
+    "p": 22
+   }
+  ],
+  "risposta": "La correzione degli errori è un segnale forte. Se l'utente risponde iniziando con «No, ...» o «Volevo dire, ...», probabilmente la risposta era sbagliata. Gli utenti spesso riformulano la domanda, e questo si può rilevare con euristiche o modelli ML. A volte indicano cosa correggere, come «Bill è il sospettato, non la vittima», soprattutto con gli agenti: «controlla anche la pagina GitHub di XYZ». Le richieste di conferma, come «Sei sicuro?» o «Mostrami le fonti», non vogliono dire per forza errore, ma mancanza di dettagli o sfiducia. Infine, se l'utente modifica direttamente la risposta, per esempio corregge il codice, ottieni un dato di preferenza: la versione modificata vince, l'originale perde.",
+  "domande": [
+   {
+    "d": "Come diventa una modifica dell'utente un dato di preferenza?",
+    "r": "Formato (query, risposta vincente, risposta perdente): la risposta modificata è la vincente, l'originale generata la perdente; serve ad allineare il modello alle preferenze umane."
+   },
+   {
+    "d": "«Sei sicuro?» significa che il modello ha sbagliato?",
+    "r": "Non necessariamente: può indicare che mancano dettagli o una sfiducia generale nel modello."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-terminazione",
+    "dich": true,
+    "perche": "segnale precedente"
+   },
+   {
+    "id": "c10-reclami",
+    "dich": true,
+    "perche": "segnale successivo: lamentarsi senza correggere"
+   },
+   {
+    "id": "c10-rigenerazione",
+    "dich": false,
+    "perche": "anche la rigenerazione produce dati di preferenza"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-reclami",
+  "cap": 10,
+  "p": "22",
+  "liv": "H4",
+  "padre": "c10-feedback-linguaggio",
+  "titolo": "Reclami",
+  "cos": "Segnale di feedback: spesso gli utenti si lamentano dei risultati senza cercare di correggerli (sbagliati, irrilevanti, tossici, lunghi, privi di dettagli).",
+  "punti": [
+   "Tabella 10-1: otto gruppi di feedback dal clustering automatico del dataset FITS (Feedback for Interactive Talk & Search, Xu et al., 2022; risultati di Yuan et al., 2023).",
+   "Gruppo più frequente: chiarire di nuovo la richiesta (3702, 26,54%).",
+   "Meno frequente: lamentarsi della ripetizione/scorrettezza (137, 0,99%).",
+   "Capire come il bot fallisce serve a migliorarlo: risposte prolisse → prompt più conciso; mancano dettagli → prompt più specifico."
+  ],
+  "dettagli": [
+   {
+    "t": "Lamentarsi senza correggere.",
+    "q": "Spesso gli utenti si lamentano dei risultati dell’applicazione senza cercare di correggerli",
+    "p": 22
+   },
+   {
+    "t": "Dataset FITS.",
+    "q": "FITS (Feedback for Interactive Talk & Search) (Xu et al., 2022)",
+    "p": 22
+   },
+   {
+    "t": "Primo gruppo: 26,54%.",
+    "q": "26,54%",
+    "p": 22
+   },
+   {
+    "t": "Ultimo gruppo: 0,99%.",
+    "q": "0,99%",
+    "p": 22
+   },
+   {
+    "t": "Uso pratico.",
+    "q": "se sai che all’utente non piacciono le\nrisposte prolisse, puoi cambiare il prompt del bot per renderlo più conciso",
+    "p": 22
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "Tabella 10-1: 8 gruppi di feedback (FITS)",
+    "p": 22,
+    "voci": [
+     "1 Chiarire di nuovo la richiesta — 3702 (26,54%)",
+     "2 Il bot non risponde, dà info irrilevanti o chiede all'utente di cercare da solo — 2260 (16,20%)",
+     "3 Indicare risultati di ricerca specifici che rispondono — 2255 (16,17%)",
+     "4 Suggerire al bot di usare i risultati della ricerca — 2130 (15,27%)",
+     "5 La risposta non è corretta o non si basa sulla ricerca — 1572 (11,27%)",
+     "6 Risposta non specifica/accurata/completa/dettagliata — 1309 (9,39%)",
+     "7 Il bot non è sicuro e inizia con «Non sono sicuro» — 582 (4,17%)",
+     "8 Ripetizione/scorrettezza delle risposte — 137 (0,99%)"
+    ]
+   }
+  ],
+  "risposta": "I reclami sono un altro segnale: spesso gli utenti non correggono, ma si lamentano, dicendo che la risposta è sbagliata, irrilevante, tossica, troppo lunga o senza dettagli. Il testo riporta la Tabella 10-1, che raggruppa in otto tipi il feedback del dataset FITS. Il tipo più frequente, oltre un quarto dei casi, è chiarire di nuovo la richiesta; poi vengono lamentele perché il bot non risponde o dà informazioni irrilevanti, e indicazioni sui risultati di ricerca da usare. Il meno frequente, meno dell'1%, riguarda le ripetizioni. Capire come il bot delude l'utente serve a migliorarlo: se le risposte sono troppo prolisse, si cambia il prompt per renderlo più conciso; se mancano dettagli, lo si rende più specifico.",
+  "domande": [
+   {
+    "d": "Qual è il tipo di feedback più frequente nella Tabella 10-1?",
+    "r": "Chiarire di nuovo la richiesta: 3702 casi, 26,54%."
+   },
+   {
+    "d": "Come si usano i reclami per migliorare il bot?",
+    "r": "Capendo come fallisce: ad esempio, se non piacciono risposte prolisse si modifica il prompt per renderlo più conciso; se mancano dettagli, più specifico."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-sentiment",
+    "dich": true,
+    "perche": "i reclami possono essere anche espressioni generiche di sentimento"
+   },
+   {
+    "id": "c10-correzione",
+    "dich": true,
+    "perche": "segnale precedente"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-sentiment",
+  "cap": 10,
+  "p": "22",
+  "liv": "H4",
+  "padre": "c10-feedback-linguaggio",
+  "titolo": "Sentiment",
+  "cos": "Segnale di feedback: i reclami possono essere anche espressioni generiche di sentimento negativo (frustrazione, delusione, scherno) senza motivazione, come «Uggh».",
+  "punti": [
+   "L'analisi del sentiment dell'utente durante la conversazione indica come si comporta il bot.",
+   "Call center: se la voce dell'utente diventa sempre più rumorosa, c'è qualcosa che non va.",
+   "Se una conversazione inizia arrabbiata e finisce felice, probabilmente il problema è stato risolto.",
+   "Segnale anche dalle risposte del modello: tasso di rifiuto."
+  ],
+  "dettagli": [
+   {
+    "t": "Esempio «Uggh».",
+    "q": "senza spiegarne il\nmotivo, come ad esempio “Uggh”",
+    "p": 22
+   },
+   {
+    "t": "Call center.",
+    "q": "Alcuni call center tengono traccia della voce degli utenti durante\nle chiamate",
+    "p": 22
+   },
+   {
+    "t": "Da arrabbiato a felice.",
+    "q": "se qualcuno inizia una conversazione\narrabbiato ma la termina felicemente, la conversazione potrebbe aver risolto il suo problema",
+    "p": 22
+   }
+  ],
+  "risposta": "Il sentiment è il segnale più generico: a volte l'utente esprime solo un'emozione negativa, come frustrazione o delusione, senza spiegare il perché, per esempio scrivendo «Uggh». Può sembrare distopico, ma analizzare il sentiment dell'utente durante la conversazione dice molto su come si comporta il bot. Alcuni call center seguono la voce degli utenti: se diventa sempre più forte, qualcosa non va. Al contrario, se una conversazione inizia con rabbia e finisce in modo sereno, probabilmente il problema è stato risolto. Subito dopo il testo aggiunge che anche il tasso di rifiuto del modello è un segnale.",
+  "domande": [
+   {
+    "d": "Che segnale dà una conversazione che inizia arrabbiata e finisce felice?",
+    "r": "Che la conversazione potrebbe aver risolto il problema dell'utente."
+   },
+   {
+    "d": "Dove si usa il sentiment per gestire le conversazioni nel capitolo?",
+    "r": "Nei guardrail: un team trasferisce la conversazione a un umano quando il modello di sentiment rileva rabbia (p. 5)."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-reclami",
+    "dich": true,
+    "perche": "il sentiment è una forma di reclamo"
+   },
+   {
+    "id": "c10-guardrail-output",
+    "dich": false,
+    "perche": "passaggio all'umano quando si rileva rabbia"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-altri-feedback",
+  "cap": 10,
+  "p": "22-23",
+  "liv": "H3",
+  "padre": "c10-feedback-conversazionale",
+  "titolo": "Altri feedback conversazionali",
+  "cos": "Feedback ricavato dalle azioni dell'utente invece che dai messaggi: rigenerazione, organizzazione delle conversazioni, lunghezza della conversazione, diversità di dialogo.",
+  "punti": [
+   "Quattro segnali basati sulle azioni.",
+   "Chiusura: esplicito vs implicito (esplicito chiaro ma scarso e distorto; implicito abbondante ma rumoroso).",
+   "Interpretare i segnali impliciti è difficile: condividere una conversazione può essere positivo o negativo; aggiungere altri segnali aiuta a chiarire l'intento.",
+   "Estrarre e sfruttare il feedback implicito è un'area di ricerca piccola ma in crescita."
+  ],
+  "dettagli": [
+   {
+    "t": "Dalle azioni.",
+    "q": "Altri tipi di feedback conversazionali possono essere ricavati dalle azioni dell’utente invece che dai messaggi",
+    "p": 22
+   },
+   {
+    "t": "Condividere: ambiguo.",
+    "q": "condividere una conversazione può essere un segnale\nnegativo o positivo",
+    "p": 23
+   },
+   {
+    "t": "Area di ricerca.",
+    "q": "è un’area di ricerca piccola ma in crescita",
+    "p": 23
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "Feedback dalle azioni dell'utente",
+    "p": 22,
+    "voci": [
+     "Rigenerazione",
+     "Organizzazione delle conversazioni",
+     "Lunghezza della conversazione",
+     "Diversità di dialogo"
+    ]
+   }
+  ],
+  "risposta": "Oltre ai messaggi, il feedback si può ricavare dalle azioni dell'utente. Il testo indica quattro segnali: la rigenerazione, cioè chiedere un'altra risposta; l'organizzazione delle conversazioni, come cancellarle, rinominarle o condividerle; la lunghezza della conversazione, cioè il numero di turni; e la diversità di dialogo, cioè quanti argomenti o token diversi compaiono. Il problema è che questi segnali impliciti sono ambigui: condividere una conversazione può voler dire che era utile o che il modello ha fatto un errore clamoroso. Per questo bisogna studiare gli utenti e combinare più segnali. Il testo chiude ricordando che il feedback esplicito è chiaro ma scarso, quello implicito abbondante ma rumoroso.",
+  "domande": [
+   {
+    "d": "Quali sono i quattro segnali basati sulle azioni?",
+    "r": "Rigenerazione, organizzazione delle conversazioni, lunghezza della conversazione, diversità di dialogo."
+   },
+   {
+    "d": "Perché interpretare i segnali impliciti è difficile? Fai un esempio.",
+    "r": "Perché sono rumorosi: condividere una conversazione può essere negativo (errori clamorosi) o positivo (conversazioni utili per i colleghi)."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-rigenerazione",
+    "dich": true,
+    "perche": "segnale"
+   },
+   {
+    "id": "c10-organizzazione",
+    "dich": true,
+    "perche": "segnale"
+   },
+   {
+    "id": "c10-lunghezza",
+    "dich": true,
+    "perche": "segnale"
+   },
+   {
+    "id": "c10-diversita",
+    "dich": true,
+    "perche": "segnale"
+   }
+  ],
+  "aggiunte": [],
+  "note_testo": [
+   "La parte su esplicito vs implicito (p. 23) è stampata dopo «Diversità di dialogo», ma conclude l'intera sezione sull'estrazione del feedback."
+  ]
+ },
+ {
+  "id": "c10-rigenerazione",
+  "cap": 10,
+  "p": "22-23",
+  "liv": "H4",
+  "padre": "c10-altri-feedback",
+  "titolo": "Rigenerazione",
+  "cos": "Segnale di feedback: l'utente chiede di generare un'altra risposta, a volte con un modello diverso.",
+  "punti": [
+   "Può indicare insoddisfazione per la prima risposta.",
+   "Ma anche voglia di avere opzioni da confrontare, comune nelle richieste creative (immagini, storie).",
+   "Segnale più forte con fatturazione a consumo che con abbonamento (si rigenera meno per curiosità).",
+   "L'autore rigenera per controllare la coerenza: se due risposte si contraddicono, non si fida di nessuna.",
+   "Dopo la rigenerazione alcune app chiedono di confrontare le due risposte (Figura 10-13, ChatGPT): dati utili per l'ottimizzazione basata sulle preferenze."
+  ],
+  "dettagli": [
+   {
+    "t": "Non sempre insoddisfazione.",
+    "q": "potrebbe anche essere che la prima risposta sia\nadeguata, ma l’utente vuole avere delle opzioni da confrontare",
+    "p": 22
+   },
+   {
+    "t": "Fatturazione a consumo.",
+    "q": "I segnali di rigenerazione potrebbero anche essere più forti per le applicazioni con fatturazione basata sull’uso",
+    "p": 22
+   },
+   {
+    "t": "Coerenza.",
+    "q": "Se\ndue risposte contraddicono, non posso fidarmi di nessuna delle due",
+    "p": 23
+   },
+   {
+    "t": "ChatGPT chiede un confronto.",
+    "q": "ChatGPT chiede un feedback comparativo quando un utente rigenera un’altra risposta",
+    "p": 23
+   }
+  ],
+  "risposta": "Molte applicazioni permettono di rigenerare una risposta, a volte con un altro modello. Se l'utente lo fa, potrebbe essere insoddisfatto della prima risposta, ma non è detto: magari la prima andava bene e voleva solo più opzioni, cosa comune nelle richieste creative come immagini o storie. Il segnale è più forte nelle app a consumo che in quelle in abbonamento, perché se paghi ogni richiesta rigeneri meno per curiosità. L'autore racconta di rigenerare le richieste complesse per verificarne la coerenza: se due risposte si contraddicono, non ci si può fidare di nessuna. Alcune app, come ChatGPT, dopo la rigenerazione chiedono quale risposta è migliore, e questi confronti servono per l'ottimizzazione basata sulle preferenze.",
+  "domande": [
+   {
+    "d": "La rigenerazione indica sempre insoddisfazione?",
+    "r": "No: l'utente può voler confrontare più opzioni, soprattutto per richieste creative."
+   },
+   {
+    "d": "Perché il segnale è più forte con la fatturazione a consumo?",
+    "r": "Perché gli utenti sono meno propensi a rigenerare e spendere soldi extra per curiosità."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-altri-feedback",
+    "dich": true,
+    "perche": "segnale della sezione"
+   },
+   {
+    "id": "c10-come",
+    "dich": false,
+    "perche": "anche Midjourney usa la rigenerazione come segnale"
+   },
+   {
+    "id": "c10-correzione",
+    "dich": false,
+    "perche": "anche le modifiche producono dati di preferenza"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-organizzazione",
+  "cap": 10,
+  "p": "23",
+  "liv": "H4",
+  "padre": "c10-altri-feedback",
+  "titolo": "Organizzazione delle conversazioni",
+  "cos": "Segnale di feedback: le azioni con cui l'utente organizza le conversazioni (cancellare, rinominare, condividere, inserire nei segnalibri).",
+  "punti": [
+   "Cancellare: segnale piuttosto forte che la conversazione non va bene (salvo conversazioni imbarazzanti da eliminare).",
+   "Rinominare: la conversazione è buona, ma il titolo autogenerato è cattivo.",
+   "Condividere e segnalibri sono anch'essi segnali (la condivisione è ambigua)."
+  ],
+  "dettagli": [
+   {
+    "t": "Azioni.",
+    "q": "come cancellare, rinominare, condividere e inserire\nnei segnalibri",
+    "p": 23
+   },
+   {
+    "t": "Rinominare.",
+    "q": "Rinominare una\nconversazione suggerisce che la conversazione è buona, ma il titolo autogenerato è cattivo",
+    "p": 23
+   }
+  ],
+  "risposta": "Anche il modo in cui l'utente organizza le conversazioni è un segnale: cancellarle, rinominarle, condividerle o metterle nei segnalibri. Cancellare una conversazione è un segnale abbastanza forte che non è andata bene, a meno che non fosse imbarazzante e l'utente voglia solo eliminarne la traccia. Rinominarla invece suggerisce che la conversazione era buona, ma il titolo generato automaticamente era cattivo. La condivisione, come il testo nota poco dopo, è ambigua: può essere positiva o negativa.",
+  "domande": [
+   {
+    "d": "Cosa suggerisce rinominare una conversazione?",
+    "r": "Che la conversazione è buona ma il titolo autogenerato è cattivo."
+   },
+   {
+    "d": "Cancellare è sempre un segnale negativo?",
+    "r": "Quasi: è piuttosto forte, a meno che la conversazione non sia imbarazzante e l'utente voglia rimuoverne la traccia."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-altri-feedback",
+    "dich": true,
+    "perche": "segnale della sezione"
+   },
+   {
+    "id": "c10-lunghezza",
+    "dich": true,
+    "perche": "segnale successivo"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-lunghezza",
+  "cap": 10,
+  "p": "23",
+  "liv": "H4",
+  "padre": "c10-altri-feedback",
+  "titolo": "Lunghezza della conversazione",
+  "cos": "Segnale di feedback: il numero di turni per conversazione; se sia positivo o negativo dipende dall'applicazione.",
+  "punti": [
+   "Compagni IA: conversazione lunga = l'utente si diverte (positivo).",
+   "Chatbot di produttività (assistenza clienti): conversazione lunga = bot inefficiente (negativo)."
+  ],
+  "dettagli": [
+   {
+    "t": "Dipende dall'applicazione.",
+    "q": "Se si tratta di un segnale positivo o negativo dipende\ndall’applicazione",
+    "p": 23
+   },
+   {
+    "t": "Assistenza clienti.",
+    "q": "una conversazione lunga potrebbe indicare che il bot è\ninefficiente",
+    "p": 23
+   }
+  ],
+  "risposta": "Un segnale molto usato è la lunghezza della conversazione, cioè il numero di turni. Ma il suo significato dipende dall'applicazione. Per un compagno IA, una conversazione lunga può voler dire che l'utente si sta divertendo, quindi è positiva. Per un chatbot di produttività, come l'assistenza clienti, una conversazione lunga può indicare che il bot non riesce a risolvere il problema in fretta, quindi è negativa. Per questo il testo suggerisce di leggerla insieme alla diversità di dialogo.",
+  "domande": [
+   {
+    "d": "Una conversazione lunga è positiva o negativa?",
+    "r": "Dipende: positiva per i compagni IA (l'utente si diverte), negativa per i chatbot di produttività come l'assistenza clienti (bot inefficiente)."
+   },
+   {
+    "d": "Con quale altro segnale va interpretata?",
+    "r": "Con la diversità di dialogo."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-diversita",
+    "dich": true,
+    "perche": "va letta insieme alla diversità"
+   },
+   {
+    "id": "c10-metriche",
+    "dich": true,
+    "perche": "metrica: numero medio di turni per conversazione"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-diversita",
+  "cap": 10,
+  "p": "23",
+  "liv": "H4",
+  "padre": "c10-altri-feedback",
+  "titolo": "Diversità di dialogo",
+  "cos": "Segnale di feedback: la diversità del dialogo, misurabile dal numero di token o argomenti distinti, da interpretare insieme alla lunghezza.",
+  "punti": [
+   "Si misura con il numero di token o argomenti distinti.",
+   "Conversazione lunga ma il bot ripete le stesse righe → l'utente potrebbe essere bloccato in un loop."
+  ],
+  "dettagli": [
+   {
+    "t": "Misura.",
+    "q": "che può essere misurata dal numero\ndi token o argomenti distinti",
+    "p": 23
+   },
+   {
+    "t": "Loop.",
+    "q": "l’utente potrebbe\nessere bloccato in un loop",
+    "p": 23
+   }
+  ],
+  "risposta": "La diversità di dialogo si misura contando quanti token o argomenti distinti compaiono in una conversazione. Va letta insieme alla lunghezza: se una conversazione è lunga ma il bot continua a ripetere le stesse frasi, cioè la diversità è bassa, probabilmente l'utente è bloccato in un loop. Il testo usa questo segnale proprio per completare quello della lunghezza. Quindi una conversazione lunga non è automaticamente un buon segno: bisogna guardare anche quanto è varia.",
+  "domande": [
+   {
+    "d": "Come si misura la diversità di dialogo?",
+    "r": "Con il numero di token o di argomenti distinti."
+   },
+   {
+    "d": "Cosa indica una conversazione lunga ma ripetitiva?",
+    "r": "Che l'utente potrebbe essere bloccato in un loop."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-lunghezza",
+    "dich": true,
+    "perche": "da interpretare insieme"
+   },
+   {
+    "id": "c10-guardrail-output",
+    "dich": false,
+    "perche": "trasferire dopo un certo numero di giri per evitare i loop"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-design",
+  "cap": 10,
+  "p": "23-31",
+  "liv": "H2",
+  "padre": "c10-feedback",
+  "titolo": "Design del feedback",
+  "cos": "Sezione su quando e come raccogliere il feedback, dopo aver visto quale feedback raccogliere.",
+  "punti": [
+   "La sezione precedente dice quale feedback raccogliere; questa dice quando e come.",
+   "Due parti: Quando raccogliere il feedback; Come raccogliere i feedback."
+  ],
+  "dettagli": [
+   {
+    "t": "Scopo.",
+    "q": "In questa sezione si parla di quando e come raccogliere questo prezioso feedback",
+    "p": 23
+   }
+  ],
+  "risposta": "Il design del feedback riguarda quando e come raccogliere il feedback, dopo che la sezione precedente ha spiegato quale feedback cercare. La regola di fondo è che il feedback va raccolto lungo tutto il percorso dell'utente, ma senza essere invadente. Sul quando, il testo indica tre momenti preziosi: all'inizio, quando succede qualcosa di brutto e quando il modello ha poca fiducia, con una discussione anche sul feedback positivo. Sul come, il feedback deve integrarsi nel flusso di lavoro, essere facile da dare e da ignorare, e gli utenti vanno incentivati, con esempi come Midjourney e GitHub Copilot.",
+  "domande": [
+   {
+    "d": "Quali sono le due parti del design del feedback?",
+    "r": "Quando raccogliere il feedback e come raccoglierlo."
+   },
+   {
+    "d": "Qual è il principio generale sul «quando»?",
+    "r": "Raccoglierlo durante tutto il percorso dell'utente, in modo non intrusivo, senza interferire con il flusso di lavoro."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-quando",
+    "dich": true,
+    "perche": "sottosezione"
+   },
+   {
+    "id": "c10-come",
+    "dich": true,
+    "perche": "sottosezione"
+   },
+   {
+    "id": "c10-feedback-conversazionale",
+    "dich": true,
+    "perche": "la sezione precedente dice quale feedback raccogliere"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-quando",
+  "cap": 10,
+  "p": "24-27",
+  "liv": "H3",
+  "padre": "c10-design",
+  "titolo": "Quando raccogliere il feedback",
+  "cos": "Il feedback può e deve essere raccolto durante tutto il percorso dell'utente, in modo non intrusivo; ci sono momenti in cui è particolarmente prezioso.",
+  "punti": [
+   "Gli utenti devono poter dare feedback, soprattutto per segnalare errori, quando serve.",
+   "La raccolta deve essere non intrusiva e non interferire con il flusso di lavoro.",
+   "Tre momenti: all'inizio; quando succede qualcosa di brutto; quando il modello ha poca fiducia.",
+   "E quando succede qualcosa di bello? Le linee guida Apple sconsigliano di chiedere feedback positivo (i buoni risultati devono essere la norma).",
+   "Ma molti ritengono utile il feedback positivo: rivela le funzionalità più amate, su cui concentrarsi.",
+   "Per non disturbare: limitare la frequenza, es. chiedere solo all'1% degli utenti; più bassa la percentuale, più alto il rischio di pregiudizi."
+  ],
+  "dettagli": [
+   {
+    "t": "Durante tutto il percorso.",
+    "q": "Il feedback può e deve essere raccolto durante tutto il percorso dell’utente",
+    "p": 24
+   },
+   {
+    "t": "Non intrusivo.",
+    "q": "L’opzione di raccolta dei feedback, tuttavia, deve\nessere non intrusiva",
+    "p": 24
+   },
+   {
+    "t": "Linee guida Apple.",
+    "q": "le linee guida di Apple per l’interfaccia umana mettono\nin guardia dal chiedere un feedback sia positivo che negativo",
+    "p": 27
+   },
+   {
+    "t": "Feedback positivo utile.",
+    "q": "il loro\nteam ha bisogno di feedback positivi perché rivelano le funzionalità che gli utenti amano",
+    "p": 27
+   },
+   {
+    "t": "Solo all'1% degli utenti.",
+    "q": "mostrare la\nrichiesta solo all’1% degli utenti alla volta",
+    "p": 27
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "3 momenti in cui il feedback è prezioso",
+    "p": 24,
+    "voci": [
+     "All'inizio",
+     "Quando succede qualcosa di brutto",
+     "Quando il modello ha poca fiducia"
+    ]
+   }
+  ],
+  "risposta": "Il feedback va raccolto lungo tutto il percorso dell'utente, che deve poter segnalare gli errori quando vuole, ma la raccolta non deve essere invadente né interrompere il lavoro. Ci sono tre momenti in cui è particolarmente prezioso: all'inizio, per calibrare l'applicazione sull'utente; quando qualcosa va storto, per esempio un'allucinazione o una risposta troppo lenta; e quando il modello è incerto, per esempio mostrando due versioni e chiedendo quale preferisci. E il feedback positivo? Le linee guida di Apple sconsigliano di chiederlo, perché i buoni risultati devono essere la norma. Ma molti lo ritengono utile, perché rivela le funzioni più amate. Per non disturbare si può chiederlo solo all'1% degli utenti, accettando un rischio di distorsione maggiore.",
+  "domande": [
+   {
+    "d": "Quali sono i tre momenti in cui il feedback è prezioso?",
+    "r": "All'inizio, quando succede qualcosa di brutto, quando il modello ha poca fiducia."
+   },
+   {
+    "d": "Si deve chiedere feedback positivo?",
+    "r": "Le linee guida Apple lo sconsigliano (i buoni risultati sembrerebbero eccezioni); molti però lo ritengono utile perché rivela le funzionalità più amate. Si può limitare la frequenza (es. 1% degli utenti)."
+   },
+   {
+    "d": "Che rischio comporta chiedere feedback a pochi utenti?",
+    "r": "Più bassa è la percentuale di utenti interpellati, più alto è il rischio di pregiudizi sul feedback."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-inizio",
+    "dich": true,
+    "perche": "momento 1"
+   },
+   {
+    "id": "c10-brutto",
+    "dich": true,
+    "perche": "momento 2"
+   },
+   {
+    "id": "c10-fiducia",
+    "dich": true,
+    "perche": "momento 3"
+   },
+   {
+    "id": "c10-pregiudizi",
+    "dich": false,
+    "perche": "il rischio di pregiudizi del campione ridotto"
+   }
+  ],
+  "aggiunte": [],
+  "note_testo": [
+   "La discussione sul feedback positivo (p. 27) è stampata dopo «Quando il modello ha poca fiducia», ma riguarda l'intera sezione «Quando raccogliere il feedback»."
+  ]
+ },
+ {
+  "id": "c10-inizio",
+  "cap": 10,
+  "p": "24",
+  "liv": "H4",
+  "padre": "c10-quando",
+  "titolo": "All'inizio",
+  "cos": "Momento di raccolta: quando un utente si è appena iscritto, il feedback aiuta a calibrare l'applicazione per lui.",
+  "punti": [
+   "Esempi: identificazione facciale che scansiona il volto; assistente vocale che ti fa leggere una frase per le wake words («Hey Google»); app di lingue che valuta il livello.",
+   "Per alcune app (Face ID) la calibrazione è necessaria.",
+   "Per altre dovrebbe essere facoltativa: crea attrito per chi vuole solo provare.",
+   "Se l'utente non indica preferenze: opzione neutra e calibrazione nel tempo."
+  ],
+  "dettagli": [
+   {
+    "t": "Calibrazione.",
+    "q": "il feedback dell’utente può aiutare a calibrare l’applicazione per l’utente",
+    "p": 24
+   },
+   {
+    "t": "Wake words.",
+    "q": "per le wake words (parole che attivano l’assistente vocale",
+    "p": 24
+   },
+   {
+    "t": "Facoltativo.",
+    "q": "il feedback iniziale\ndovrebbe essere facoltativo, in quanto crea un attrito",
+    "p": 24
+   },
+   {
+    "t": "Opzione neutra.",
+    "q": "puoi scegliere un’opzione neutra e calibrare nel tempo",
+    "p": 24
+   }
+  ],
+  "risposta": "Il primo momento è all'inizio, quando un utente si è appena iscritto: il feedback serve a calibrare l'applicazione su di lui. Un'app di riconoscimento facciale deve scansionare il volto; un assistente vocale può farti leggere una frase per riconoscere la tua voce quando dici la parola di attivazione, come «Hey Google»; un'app per le lingue può farti qualche domanda per capire il tuo livello. Per alcune app, come Face ID, questa calibrazione è indispensabile. Per altre dovrebbe essere facoltativa, perché crea attrito per chi vuole solo provare il prodotto: se l'utente non indica preferenze, si parte da un'opzione neutra e si calibra col tempo.",
+  "domande": [
+   {
+    "d": "Quando il feedback iniziale dovrebbe essere facoltativo?",
+    "r": "Quando non è indispensabile (a differenza di Face ID), perché crea attrito per chi vuole provare il prodotto."
+   },
+   {
+    "d": "Cosa fare se l'utente non specifica preferenze?",
+    "r": "Scegliere un'opzione neutra e calibrare nel tempo."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-brutto",
+    "dich": true,
+    "perche": "momento successivo"
+   },
+   {
+    "id": "c1-voce-dinamico",
+    "dich": false,
+    "perche": "Face ID come esempio di funzione dinamica (cap. 1)"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-brutto",
+  "cap": 10,
+  "p": "24-25",
+  "liv": "H4",
+  "padre": "c10-quando",
+  "titolo": "Quando succede qualcosa di brutto",
+  "cos": "Momento di raccolta: quando il modello sbaglia (allucinazione, blocco di una richiesta legittima, immagine compromettente, troppo tempo), l'utente deve poterlo segnalare.",
+  "punti": [
+   "Opzioni: rifiutare la risposta, rigenerare con lo stesso modello, passare a un altro modello.",
+   "Feedback colloquiale: «Ti sbagli», «Troppo banale», «Voglio qualcosa di più corto».",
+   "Anche in caso di errore l'utente deve poter completare il compito (es. correggere la categoria di un prodotto).",
+   "Collaborazione: con l'IA, e se non funziona con gli umani (trasferimento ad agenti umani).",
+   "Esempio: inpainting di DALL-E (Figura 10-14): l'utente seleziona una regione e descrive con un prompt come migliorarla; risultati migliori e feedback di alta qualità."
+  ],
+  "dettagli": [
+   {
+    "t": "Quando succede.",
+    "q": "Quando il modello ha un’allucinazione, blocca una richiesta legittima, genera un’immagine compromettente o impiega troppo tempo",
+    "p": 24
+   },
+   {
+    "t": "Opzioni.",
+    "q": "Puoi dare agli utenti l’opzione di rifiutare la\nrisposta, rigenerare con lo stesso modello o passare a un altro modello",
+    "p": 24
+   },
+   {
+    "t": "Collaborazione.",
+    "q": "Lascia che gli utenti collaborino\ncon l’IA. Se non funziona, lascia che collaborino con gli esseri umani",
+    "p": 24
+   },
+   {
+    "t": "Inpainting.",
+    "q": "Un esempio di collaborazione tra uomo e IA è la funzionalità di inpainting per la generazione di immagini",
+    "p": 24
+   }
+  ],
+  "risposta": "Il secondo momento è quando qualcosa va storto: il modello ha un'allucinazione, blocca una richiesta legittima, genera un'immagine compromettente o ci mette troppo. L'utente deve poterlo segnalare, per esempio rifiutando la risposta, rigenerandola o cambiando modello, oppure semplicemente dicendo «ti sbagli» o «voglio qualcosa di più corto». L'ideale è che, anche quando il prodotto sbaglia, l'utente riesca comunque a finire il compito: se il modello classifica male un prodotto, l'utente può correggere la categoria. Si lascia collaborare l'utente con l'IA, e se non basta con un umano. Un esempio è l'inpainting di DALL-E: selezioni una zona dell'immagine e descrivi come migliorarla, ottenendo un risultato migliore e dando agli sviluppatori un feedback di qualità.",
+  "domande": [
+   {
+    "d": "Cos'è l'inpainting e perché è un buon esempio?",
+    "r": "L'utente seleziona una regione dell'immagine generata e descrive con un prompt come migliorarla (DALL-E): ottiene risultati migliori e fornisce agli sviluppatori feedback di alta qualità."
+   },
+   {
+    "d": "Cosa dovrebbe poter fare l'utente quando il prodotto sbaglia?",
+    "r": "Portare comunque a termine il compito, collaborando con l'IA (es. correggere la categoria) o, se non funziona, con gli umani."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-fiducia",
+    "dich": true,
+    "perche": "momento successivo"
+   },
+   {
+    "id": "c10-rigenerazione",
+    "dich": false,
+    "perche": "rigenerare come opzione"
+   },
+   {
+    "id": "c10-guardrail-output",
+    "dich": false,
+    "perche": "il passaggio agli umani"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-fiducia",
+  "cap": 10,
+  "p": "26-27",
+  "liv": "H4",
+  "padre": "c10-quando",
+  "titolo": "Quando il modello ha poca fiducia",
+  "cos": "Momento di raccolta: quando il modello è incerto su un'azione, può chiedere all'utente un feedback per aumentare la sua fiducia.",
+  "punti": [
+   "Esempio: riassunto breve o dettagliato? Il modello produce entrambi affiancati (se non aumenta la latenza) e l'utente sceglie.",
+   "Segnali comparativi utili per l'ottimizzazione basata sulle preferenze (Figura 10-15, ChatGPT).",
+   "Mostrare due risposte complete = feedback esplicito; l'utente può non avere tempo → votazioni rumorose.",
+   "Google Gemini mostra solo l'inizio di ogni risposta (Figura 10-16); non è chiaro se complete o parziali diano feedback più affidabile.",
+   "Google Foto chiede se due persone sono la stessa (Figura 10-17)."
+  ],
+  "dettagli": [
+   {
+    "t": "Definizione.",
+    "q": "Quando un modello è incerto su un’azione, puoi chiedere all’utente un feedback per aumentare la sua fiducia",
+    "p": 26
+   },
+   {
+    "t": "Due riassunti affiancati.",
+    "q": "può produrre\nentrambi i riassunti affiancati",
+    "p": 26
+   },
+   {
+    "t": "Votazioni rumorose.",
+    "q": "Questo può portare a\nvotazioni rumorose",
+    "p": 26
+   },
+   {
+    "t": "Gemini mostra l'inizio.",
+    "q": "Alcune applicazioni, come Google Gemini, mostrano solo l’inizio di ogni risposta",
+    "p": 26
+   },
+   {
+    "t": "Google Foto.",
+    "q": "come fa Google Photos in Figure 10-17",
+    "p": 26
+   }
+  ],
+  "risposta": "Il terzo momento è quando il modello è incerto: può chiedere un feedback all'utente per decidere. Per esempio, se non sa se l'utente vuole un riassunto breve o uno dettagliato, può produrli entrambi affiancati, purché non aumenti la latenza, e far scegliere l'utente. Questi confronti servono poi per l'ottimizzazione basata sulle preferenze, come fa ChatGPT. Il problema è che leggere due risposte complete richiede tempo, e l'utente può votare a caso. Per questo Google Gemini mostra solo l'inizio delle risposte e fa cliccare su quella da espandere; non è chiaro però quale approccio dia un feedback più affidabile. Un altro esempio è Google Foto, che chiede se due persone in foto sono la stessa.",
+  "domande": [
+   {
+    "d": "Che problema c'è nel mostrare due risposte complete?",
+    "r": "Gli utenti potrebbero non avere tempo di leggerle o non preoccuparsi abbastanza, con votazioni rumorose."
+   },
+   {
+    "d": "Come risolve Google Gemini?",
+    "r": "Mostra solo l'inizio di ogni risposta; l'utente clicca per espandere quella che vuole leggere. Non è chiaro se sia più affidabile."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-voce-casualita",
+    "dich": false,
+    "perche": "le risposte lunghe affiancate portano a click casuali"
+   },
+   {
+    "id": "c10-quando",
+    "dich": true,
+    "perche": "momento della sezione; dopo segue la discussione sul feedback positivo"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-come",
+  "cap": 10,
+  "p": "28-31",
+  "liv": "H3",
+  "padre": "c10-design",
+  "titolo": "Come raccogliere i feedback",
+  "cos": "Il feedback deve integrarsi perfettamente nel flusso di lavoro: facile da dare, senza lavoro extra, facile da ignorare; gli utenti vanno incentivati a dare un buon feedback.",
+  "punti": [
+   "Midjourney: per ogni prompt 4 immagini e tre opzioni (ingrandire, variazioni, rigenerare) che danno segnali diversi (Figura 10-18).",
+   "GitHub Copilot: bozze in colore più chiaro; Tab per accettare, continuare a digitare per ignorare (Figura 10-19).",
+   "App standalone (ChatGPT, Claude) non integrate nel flusso: difficile sapere se l'e-mail generata viene inviata; Gmail invece può tracciare la bozza.",
+   "Contesto: per analisi approfondite servono i 5-10 turni precedenti, ma può richiedere consenso esplicito (dati personali); flussi di donazione dei dati.",
+   "Spiegare come si usa il feedback motiva gli utenti; rassicurare sulla privacy solo se vero.",
+   "Non chiedere l'impossibile: scegliere tra due risposte statistiche incomprensibili (Figura 10-20); utile un'opzione «Non lo so».",
+   "Icone e tooltip; evitare design confusi: Luma con l'emoji arrabbiata al posto delle 5 stelle (Figura 10-21).",
+   "Feedback privato o pubblico: Midjourney all'inizio pubblico; X nel 2024 rende privati i «mi piace» (più «mi piace» secondo Elon Musk), ma meno scopribilità e spiegabilità."
+  ],
+  "dettagli": [
+   {
+    "t": "Integrazione nel flusso.",
+    "q": "Il feedback deve integrarsi perfettamente nel flusso di lavoro dell’utente",
+    "p": 28
+   },
+   {
+    "t": "Opzione 1 Midjourney: segnale positivo più forte.",
+    "q": "L’opzione 1 fornisce il segnale positivo più forte sulla foto scelta",
+    "p": 28
+   },
+   {
+    "t": "Copilot: Tab.",
+    "q": "Gli utenti possono utilizzare il tasto Tab per accettare un suggerimento",
+    "p": 28
+   },
+   {
+    "t": "ChatGPT non sa se l'e-mail viene inviata.",
+    "q": "ChatGPT non sa se l’email generata viene effettivamente inviata",
+    "p": 29
+   },
+   {
+    "t": "5-10 cicli di dialogo.",
+    "q": "come ad esempio i 5-10 cicli di dialogo precedenti",
+    "p": 29
+   },
+   {
+    "t": "Donazione dei dati.",
+    "q": "legato a un flusso di donazione dei dati dell’utente",
+    "p": 29
+   },
+   {
+    "t": "Non chiedere l'impossibile.",
+    "q": "Non chiedere agli utenti di fare l’impossibile",
+    "p": 29
+   },
+   {
+    "t": "Luma.",
+    "q": "l’emoji arrabbiata, che corrispondeva a una valutazione a una stella,\nera stata messa al posto della valutazione a cinque stelle",
+    "p": 30
+   },
+   {
+    "t": "X nel 2024.",
+    "q": "Nel 2024, X (ex Twitter) ha reso privati i “mi piace”",
+    "p": 31
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "Le 3 opzioni di Midjourney e il loro segnale",
+    "p": 28,
+    "voci": [
+     "1 Versione non ridimensionata (upscale) di un'immagine: segnale positivo più forte.",
+     "2 Variazioni di un'immagine: segnale positivo più debole.",
+     "3 Rigenerare: nessuna immagine abbastanza buona (o voglia di vedere altro)."
+    ]
+   }
+  ],
+  "risposta": "Il feedback deve integrarsi nel flusso di lavoro: facile da dare, senza lavoro extra, facile da ignorare. L'esempio classico è Midjourney: genera quattro immagini e offre tre opzioni, cioè ingrandirne una, fare variazioni o rigenerare, e ognuna dà un segnale diverso, dal più positivo al negativo. GitHub Copilot mostra il suggerimento con un colore più chiaro: premi Tab per accettare o continui a scrivere per ignorarlo. Le app standalone come ChatGPT non vedono cosa succede dopo, per esempio se l'e-mail viene inviata. Per capire il feedback serve contesto, come gli ultimi turni di dialogo, ma servono consenso e privacy. Bisogna spiegare come si usa il feedback, non chiedere l'impossibile e evitare design confusi, come il modulo di Luma con l'emoji arrabbiata al posto delle cinque stelle.",
+  "domande": [
+   {
+    "d": "Perché Midjourney è un buon esempio?",
+    "r": "Ogni opzione (ingrandire, variazioni, rigenerare) è un'azione utile per l'utente e dà a Midjourney un segnale diverso: opzione 1 positivo più forte, 2 positivo più debole, 3 nessuna buona."
+   },
+   {
+    "d": "Cosa è successo con Luma?",
+    "r": "Usava emoji per i numeri e aveva messo l'emoji arrabbiata (una stella) al posto delle cinque stelle: utenti soddisfatti davano 1/5 per errore."
+   },
+   {
+    "d": "Pro e contro del feedback privato?",
+    "r": "In privato gli utenti sono più schietti (segnali migliori, es. più «mi piace» su X dopo il 2024), ma si riducono scopribilità e spiegabilità."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-rigenerazione",
+    "dich": false,
+    "perche": "rigenerare come segnale"
+   },
+   {
+    "id": "c10-voce-casualita",
+    "dich": true,
+    "perche": "il testo cita Midjourney anche come esempio di casualità"
+   },
+   {
+    "id": "c10-feedback",
+    "dich": false,
+    "perche": "privacy e diritto di sapere come sono usati i dati"
+   }
+  ],
+  "aggiunte": [
+   "«Upscale» è il termine inglese che uso per «versione non ridimensionata» del testo."
+  ]
+ },
+ {
+  "id": "c10-limiti",
+  "cap": 10,
+  "p": "31",
+  "liv": "H2",
+  "padre": "c10-feedback",
+  "titolo": "Limiti del feedback",
+  "cos": "Il feedback ha un grande valore, ma «non è un pranzo gratis»: ha limiti, cioè pregiudizi e il rischio di cicli di feedback degenerati.",
+  "punti": [
+   "Nessun dubbio sul valore del feedback per lo sviluppatore.",
+   "Ma ha limitazioni: due sottosezioni, pregiudizi e ciclo di feedback degenerato."
+  ],
+  "dettagli": [
+   {
+    "t": "Pranzo gratis.",
+    "q": "il feedback non è un pranzo gratis",
+    "p": 31
+   }
+  ],
+  "risposta": "Questa sezione ridimensiona l'entusiasmo: il feedback degli utenti è prezioso, ma, come dice il testo, non è un pranzo gratis e ha i suoi limiti. I limiti sono due. Il primo sono i pregiudizi: come ogni dato, il feedback è distorto, per esempio dall'indulgenza, dalla casualità, dalla posizione delle opzioni o da preferenze come quella per le risposte lunghe. Il secondo è il ciclo di feedback degenerato: se usi il feedback per modificare il modello, le previsioni stesse influenzano il feedback successivo e amplificano i pregiudizi iniziali, fino a rendere il modello adulatore.",
+  "domande": [
+   {
+    "d": "Quali sono i due limiti del feedback?",
+    "r": "I pregiudizi (bias) e il ciclo di feedback degenerato."
+   },
+   {
+    "d": "Cosa significa «non è un pranzo gratis»?",
+    "r": "Che il feedback ha costi e limitazioni nascoste e non va usato senza capirle."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-pregiudizi",
+    "dich": true,
+    "perche": "sottosezione"
+   },
+   {
+    "id": "c10-ciclo",
+    "dich": true,
+    "perche": "sottosezione"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-pregiudizi",
+  "cap": 10,
+  "p": "31-32",
+  "liv": "H3",
+  "padre": "c10-limiti",
+  "titolo": "Pregiudizi",
+  "cos": "Come ogni dato, il feedback degli utenti ha dei pregiudizi (distorsioni): bisogna capirli e progettare il sistema di feedback di conseguenza.",
+  "punti": [
+   "Ogni applicazione ha i suoi pregiudizi.",
+   "Quattro esempi: indulgenza, casualità, posizione, preferenze.",
+   "Ispezionare i feedback per scoprire i pregiudizi aiuta a interpretarli ed evitare decisioni fuorvianti."
+  ],
+  "dettagli": [
+   {
+    "t": "Il feedback ha pregiudizi.",
+    "q": "Come qualsiasi altro dato, anche il feedback degli utenti ha dei pregiudizi",
+    "p": 31
+   },
+   {
+    "t": "Ispezionare.",
+    "q": "È importante ispezionare i feedback degli utenti per scoprirne i pregiudizi",
+    "p": 32
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "4 pregiudizi del feedback",
+    "p": 31,
+    "voci": [
+     "Pregiudizio di indulgenza",
+     "Casualità",
+     "Pregiudizio di posizione",
+     "Pregiudizio delle preferenze (lunghezza, recency bias)"
+    ]
+   }
+  ],
+  "risposta": "Come qualsiasi dato, anche il feedback degli utenti è distorto da pregiudizi, e ogni applicazione ha i suoi. Il testo fa quattro esempi. Il pregiudizio di indulgenza: le persone valutano in modo più positivo del dovuto, per evitare conflitti o fare prima. La casualità: utenti poco motivati cliccano a caso. Il pregiudizio di posizione: si clicca di più sulla prima opzione. E il pregiudizio delle preferenze, come preferire la risposta più lunga o quella vista per ultima. Bisogna ispezionare il feedback per scoprire questi pregiudizi, così lo si interpreta correttamente e si evitano decisioni di prodotto sbagliate.",
+  "domande": [
+   {
+    "d": "Elenca i quattro pregiudizi.",
+    "r": "Indulgenza, casualità, posizione, preferenze."
+   },
+   {
+    "d": "Perché bisogna conoscerli?",
+    "r": "Per interpretare correttamente il feedback ed evitare decisioni fuorvianti sul prodotto, progettando il sistema di feedback di conseguenza."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-voce-indulgenza",
+    "dich": true,
+    "perche": "voce"
+   },
+   {
+    "id": "c10-voce-casualita",
+    "dich": true,
+    "perche": "voce"
+   },
+   {
+    "id": "c10-voce-posizione",
+    "dich": true,
+    "perche": "voce"
+   },
+   {
+    "id": "c10-voce-preferenze",
+    "dich": true,
+    "perche": "voce"
+   },
+   {
+    "id": "c10-ciclo",
+    "dich": true,
+    "perche": "il ciclo degenerato amplifica i pregiudizi iniziali"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-voce-indulgenza",
+  "cap": 10,
+  "p": "31-32",
+  "liv": "VOCE",
+  "padre": "c10-pregiudizi",
+  "titolo": "Pregiudizio di indulgenza",
+  "cos": "La tendenza delle persone a valutare in modo più positivo di quanto sia giustificato, per evitare il conflitto o perché è l'opzione più semplice.",
+  "punti": [
+   "Esempio: hai fretta, un voto negativo richiederebbe motivazioni, quindi dai un voto positivo.",
+   "Non costringere le persone a lavoro extra per dare feedback.",
+   "Scala a 5 stelle: 4 e 5 indicano buona esperienza, ma ci si sente spinti a dare 5 e si riserva il 4 a quando qualcosa va storto.",
+   "Uber 2015: valutazione media degli autisti 4,8; sotto 4,6 rischio di disattivazione.",
+   "Non per forza un problema: Uber riesce comunque a distinguere gli autisti.",
+   "Rimedio: togliere la connotazione negativa dei voti bassi con opzioni testuali (es. «Ottima corsa. Ottimo autista» … «Non abbinatemi più a questo autista»)."
+  ],
+  "dettagli": [
+   {
+    "t": "Definizione.",
+    "q": "Il pregiudizio di indulgenza è la tendenza delle persone a valutare gli articoli in modo più positivo di quanto sia giustificato",
+    "p": 31
+   },
+   {
+    "t": "Uber 4,8 e 4,6.",
+    "q": "Secondo Uber, nel 2015 la valutazione media degli autisti è stata di 4,8, con punteggi inferiori a 4,6",
+    "p": 32
+   },
+   {
+    "t": "Opzioni testuali.",
+    "q": "“Non abbinatemi più a questo autista”",
+    "p": 32
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "Le 5 opzioni testuali al posto delle stelle (esempio Uber, non convalidate)",
+    "p": 32,
+    "voci": [
+     "«Ottima corsa. Ottimo autista».",
+     "«Abbastanza buono».",
+     "«Niente di cui lamentarsi, ma nemmeno niente di eccezionale».",
+     "«Avrebbe potuto essere migliore».",
+     "«Non abbinatemi più a questo autista»."
+    ]
+   }
+  ],
+  "risposta": "Il pregiudizio di indulgenza è la tendenza a dare valutazioni più positive di quanto meritato, per evitare conflitti o perché è più semplice. Esempio: hai fretta, l'app ti chiede di valutare una transazione, e sai che un voto negativo ti costringerebbe a spiegare il motivo, quindi dai un voto positivo per chiudere. Nelle scale a cinque stelle ci si sente spinti a dare cinque, nel 2015 la media degli autisti Uber era 4,8, e sotto 4,6 rischiavano la disattivazione. Per avere un feedback più fine si possono sostituire i numeri con frasi, da «Ottima corsa» a «Non abbinatemi più a questo autista».",
+  "domande": [
+   {
+    "d": "Cosa dicono i dati di Uber?",
+    "r": "Nel 2015 la valutazione media degli autisti era 4,8; sotto 4,6 si rischiava la disattivazione."
+   },
+   {
+    "d": "Come si attenua il pregiudizio di indulgenza?",
+    "r": "Eliminando la connotazione negativa dei voti bassi, ad esempio con opzioni testuali invece dei numeri; e non costringendo a lavoro extra."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-voce-casualita",
+    "dich": true,
+    "perche": "pregiudizio successivo"
+   },
+   {
+    "id": "c10-come",
+    "dich": false,
+    "perche": "design del feedback senza lavoro extra"
+   }
+  ],
+  "aggiunte": [],
+  "note_testo": [
+   "Il testo (nota 12, p. 34) precisa che le opzioni testuali sono solo un esempio e non sono state convalidate."
+  ]
+ },
+ {
+  "id": "c10-voce-casualita",
+  "cap": 10,
+  "p": "32",
+  "liv": "VOCE",
+  "padre": "c10-pregiudizi",
+  "titolo": "Casualità",
+  "cos": "Gli utenti spesso danno feedback casuali, non per cattiveria, ma perché non sono motivati a un contributo più ponderato.",
+  "punti": [
+   "Due lunghe risposte affiancate: l'utente non le legge e clicca a caso.",
+   "Midjourney: si può scegliere a caso un'immagine per generare variazioni."
+  ],
+  "dettagli": [
+   {
+    "t": "Definizione.",
+    "q": "Gli utenti spesso forniscono feedback casuali, non per cattiveria",
+    "p": 32
+   },
+   {
+    "t": "Esempio Midjourney.",
+    "q": "Nel caso di Midjourney, gli utenti potrebbero anche scegliere a caso\nun’immagine per generare variazioni",
+    "p": 32
+   }
+  ],
+  "risposta": "La casualità è il secondo pregiudizio. Gli utenti spesso danno feedback casuali, non per cattiveria, ma perché non hanno voglia di pensarci. Per esempio, se mostri due risposte lunghe affiancate per un confronto, l'utente può non leggerle e cliccarne una a caso. Oppure, su Midjourney, può scegliere a caso un'immagine da cui generare variazioni. In questi casi il click non dice davvero quale risposta o immagine è migliore.",
+  "domande": [
+   {
+    "d": "Perché gli utenti danno feedback casuali?",
+    "r": "Non per cattiveria, ma perché non sono motivati a dare un contributo più ponderato."
+   },
+   {
+    "d": "Fai un esempio.",
+    "r": "Due risposte lunghe affiancate: l'utente non le legge e clicca a caso; su Midjourney sceglie a caso un'immagine per le variazioni."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-fiducia",
+    "dich": false,
+    "perche": "il problema delle risposte complete affiancate"
+   },
+   {
+    "id": "c10-voce-posizione",
+    "dich": true,
+    "perche": "pregiudizio successivo"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-voce-posizione",
+  "cap": 10,
+  "p": "32",
+  "liv": "VOCE",
+  "padre": "c10-pregiudizi",
+  "titolo": "Pregiudizio di posizione",
+  "cos": "La posizione in cui un'opzione viene presentata influenza come viene percepita: in genere si clicca di più sul primo suggerimento.",
+  "punti": [
+   "Cliccare sul primo suggerimento non significa che sia buono.",
+   "Rimedi: variare in modo casuale la posizione dei suggerimenti; costruire un modello che calcoli il reale successo in base alla posizione."
+  ],
+  "dettagli": [
+   {
+    "t": "Primo suggerimento.",
+    "q": "In genere gli utenti\nsono più propensi a cliccare sul primo suggerimento rispetto al secondo",
+    "p": 32
+   },
+   {
+    "t": "Rimedio.",
+    "q": "variando in modo casuale la posizione dei\nsuggerimenti",
+    "p": 32
+   }
+  ],
+  "risposta": "Il pregiudizio di posizione dice che la posizione di un'opzione influenza come viene percepita: in genere gli utenti cliccano di più sul primo suggerimento che sul secondo. Quindi un click sul primo non vuol dire per forza che sia il migliore. Per attenuare il problema, quando si progetta il sistema di feedback, si può variare a caso la posizione dei suggerimenti, oppure costruire un modello che calcoli la vera percentuale di successo di un suggerimento tenendo conto della sua posizione.",
+  "domande": [
+   {
+    "d": "Quali sono i due rimedi?",
+    "r": "Variare in modo casuale la posizione dei suggerimenti; costruire un modello che stimi il reale successo in base alla posizione."
+   },
+   {
+    "d": "Un click sul primo suggerimento è un buon segnale?",
+    "r": "Non necessariamente: gli utenti tendono a cliccare il primo comunque."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-voce-preferenze",
+    "dich": true,
+    "perche": "pregiudizio successivo"
+   },
+   {
+    "id": "c10-ciclo",
+    "dich": false,
+    "perche": "i video più in alto ricevono più clic"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-voce-preferenze",
+  "cap": 10,
+  "p": "32",
+  "liv": "VOCE",
+  "padre": "c10-pregiudizi",
+  "titolo": "Pregiudizio delle preferenze",
+  "cos": "Molti altri pregiudizi possono influenzare il feedback; esempi: preferire la risposta più lunga e la recency bias.",
+  "punti": [
+   "Preferenza per la risposta più lunga anche se meno accurata: la lunghezza si nota più delle imprecisioni.",
+   "Recency bias: si preferisce la risposta vista per ultima quando se ne confrontano due."
+  ],
+  "dettagli": [
+   {
+    "t": "Risposta più lunga.",
+    "q": "le persone potrebbero preferire la risposta più lunga in un confronto a distanza, anche se la risposta più lunga è meno\naccurata",
+    "p": 32
+   },
+   {
+    "t": "Recency bias.",
+    "q": "recency bias",
+    "p": 32
+   }
+  ],
+  "risposta": "Il pregiudizio delle preferenze raccoglie altri bias che possono influenzare il feedback. Il testo fa due esempi. Il primo: in un confronto, le persone possono preferire la risposta più lunga anche se è meno accurata, perché la lunghezza si nota subito mentre le imprecisioni no. Il secondo è la recency bias: quando si confrontano due risposte, si tende a preferire quella vista per ultima. Conclusione: bisogna ispezionare il feedback per scoprire questi pregiudizi e non prendere decisioni di prodotto fuorvianti.",
+  "domande": [
+   {
+    "d": "Perché si preferisce la risposta più lunga?",
+    "r": "Perché la lunghezza è più facile da notare rispetto alle imprecisioni."
+   },
+   {
+    "d": "Cos'è la recency bias?",
+    "r": "La tendenza a preferire la risposta vista per ultima quando si confrontano due risposte."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-voce-indulgenza",
+    "dich": true,
+    "perche": "primo pregiudizio dello stesso elenco"
+   },
+   {
+    "id": "c10-rigenerazione",
+    "dich": false,
+    "perche": "i confronti tra risposte dopo la rigenerazione"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-ciclo",
+  "cap": 10,
+  "p": "32-33",
+  "liv": "H3",
+  "padre": "c10-limiti",
+  "titolo": "Ciclo di feedback degenerato",
+  "cos": "Quando il feedback modifica il modello, le previsioni influenzano il feedback che a sua volta influenza la versione successiva del modello, amplificando i pregiudizi iniziali.",
+  "punti": [
+   "Il feedback è incompleto: si ottiene solo su ciò che si mostra.",
+   "Esempio video A e B: A leggermente più in alto → più clic → sempre più promosso; noto come «bias di esposizione», «bias di popolarità», «filter bubbles».",
+   "Può cambiare focus e utenti del prodotto: esempio dei gatti (l'app diventa un paradiso per i gatti); lo stesso meccanismo può amplificare razzismo, sessismo, contenuti espliciti.",
+   "Può rendere il modello un «bugiardo»: dà ciò che pensa l'utente voglia (Stray, 2023).",
+   "Sharma et al. (2023): modelli addestrati sul feedback umano tendono all'adulazione.",
+   "Prima di incorporare il feedback, capirne limiti e impatto."
+  ],
+  "dettagli": [
+   {
+    "t": "Feedback incompleto.",
+    "q": "Si ottiene un feedback solo su ciò che si mostra agli utenti",
+    "p": 32
+   },
+   {
+    "t": "Definizione.",
+    "q": "Un ciclo di feedback degenerato può verificarsi quando le previsioni stesse influenzano il feedback",
+    "p": 32
+   },
+   {
+    "t": "Nomi del problema.",
+    "q": "“bias di esposizione”,\n“bias di popolarità” o “filter bubbles”",
+    "p": 33
+   },
+   {
+    "t": "Paradiso per i gatti.",
+    "q": "la\ntua applicazione diventa un paradiso per i gatti",
+    "p": 33
+   },
+   {
+    "t": "Adulazione.",
+    "q": "Sharma et al. (2023) dimostrano\nche i modelli di intelligenza artificiale addestrati sulla base del feedback umano tendono all’adulazione",
+    "p": 33
+   }
+  ],
+  "risposta": "Il ciclo di feedback degenerato nasce da due fatti: il feedback è incompleto, perché ottieni feedback solo su ciò che mostri, e se lo usi per cambiare il modello, le previsioni del modello influenzano il feedback successivo, amplificando i pregiudizi iniziali. Esempio: due video A e B quasi uguali; A è un po' più in alto, riceve più clic, il sistema lo promuove ancora e B resta indietro. È il cosiddetto bias di popolarità o filter bubble. Può anche cambiare il prodotto: pochi utenti amano le foto di gatti, il sistema ne genera di più, attira amanti dei gatti e diventa un paradiso per gatti; ma lo stesso meccanismo può amplificare razzismo o sessismo. Infine, addestrare sul feedback può rendere il modello adulatore, come mostrano Sharma e colleghi.",
+  "domande": [
+   {
+    "d": "Spiega l'esempio dei video A e B.",
+    "r": "A è classificato leggermente più in alto, ottiene più clic, il sistema lo promuove ancora: la differenza iniziale minima si amplifica e B resta indietro (bias di esposizione/popolarità, filter bubbles)."
+   },
+   {
+    "d": "Come può il feedback rendere un modello «bugiardo»?",
+    "r": "Addestrato sul feedback degli utenti, impara a dare ciò che pensa l'utente voglia, non ciò che è accurato; Sharma et al. (2023): tendenza all'adulazione."
+   },
+   {
+    "d": "Perché il feedback è incompleto?",
+    "r": "Perché si ottiene feedback solo su ciò che si mostra agli utenti."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-pregiudizi",
+    "dich": true,
+    "perche": "amplifica i pregiudizi iniziali"
+   },
+   {
+    "id": "c10-voce-posizione",
+    "dich": false,
+    "perche": "chi sta più in alto riceve più clic"
+   },
+   {
+    "id": "c10-feedback",
+    "dich": false,
+    "perche": "il volano di dati ha anche questo lato negativo"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c10-riepilogo",
+  "cap": 10,
+  "p": "33",
+  "liv": "H1",
+  "padre": null,
+  "titolo": "Riepilogo",
+  "titolo_pdf": "Riepilogo",
+  "cos": "Il riepilogo del capitolo 10: le due parti (architettura e feedback), la fluidità dei componenti, l'osservabilità e il ruolo crescente degli ingegneri IA nel prodotto.",
+  "punti": [
+   "Il capitolo guarda la costruzione di applicazioni nel suo complesso, non un aspetto specifico.",
+   "Parte 1: un'architettura comune di alto livello, costruita per gradi, come quadro di riferimento.",
+   "La separazione dei componenti è fluida: i guardrail possono stare nel servizio di inferenza, nel gateway o come componente indipendente.",
+   "Ogni componente aggiunto migliora qualcosa ma aumenta complessità e modalità di guasto → servono monitoraggio e osservabilità.",
+   "Parte 2: le forme di feedback conversazionale e come progettarne la raccolta.",
+   "Il design del feedback era visto come compito del prodotto; ora gli ingegneri IA sono coinvolti, perché il feedback è una fonte di dati.",
+   "Rafforza l'idea del capitolo 1: l'ingegneria IA si avvicina al prodotto (volano dei dati ed esperienza di prodotto come vantaggi competitivi).",
+   "Molte sfide dell'IA sono problemi di sistema."
+  ],
+  "dettagli": [
+   {
+    "t": "Due parti.",
+    "q": "Il capitolo si compone di due parti",
+    "p": 33
+   },
+   {
+    "t": "Guardrail in più posti.",
+    "q": "i guardrail possono essere implementati nel\nservizio di inferenza, nel gateway del modello o come componente indipendente",
+    "p": 33
+   },
+   {
+    "t": "Rimando al capitolo 1.",
+    "q": "Questo rafforza l’idea di Chapter 1 secondo cui, rispetto all’ingegneria ML tradizionale,\nl’ingegneria IA si sta avvicinando al prodotto",
+    "p": 33
+   },
+   {
+    "t": "Problemi di sistema.",
+    "q": "Molte sfide dell’intelligenza artificiale sono, nella loro essenza, problemi di sistema",
+    "p": 33
+   }
+  ],
+  "risposta": "Il capitolo 10 ha guardato la costruzione di applicazioni nel suo insieme, in due parti. Nella prima ha costruito per gradi un'architettura comune, utile come quadro di riferimento, mostrando le sfide di ogni passo. Ha sottolineato che la separazione tra componenti è fluida: i guardrail, per esempio, possono stare nel servizio di inferenza, nel gateway o in un componente a parte. Ogni componente aggiunto migliora il sistema ma lo rende più complesso, quindi servono monitoraggio e osservabilità. Nella seconda parte ha parlato del feedback conversazionale e di come raccoglierlo. Il design del feedback, prima visto come compito del prodotto, ora coinvolge gli ingegneri IA, e questo conferma l'idea del capitolo 1: l'ingegneria dell'IA si avvicina al prodotto. Molte sfide dell'IA sono problemi di sistema.",
+  "domande": [
+   {
+    "d": "Cosa significa che la separazione dei componenti è fluida?",
+    "r": "Che le funzionalità possono sovrapporsi: ad esempio i guardrail possono stare nel servizio di inferenza, nel gateway o come componente indipendente."
+   },
+   {
+    "d": "Quale idea del capitolo 1 viene rafforzata?",
+    "r": "Che l'ingegneria IA, rispetto all'ingegneria ML tradizionale, si sta avvicinando al prodotto, per l'importanza del volano dei dati e dell'esperienza di prodotto."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-architettura",
+    "dich": true,
+    "perche": "parte 1"
+   },
+   {
+    "id": "c10-feedback",
+    "dich": true,
+    "perche": "parte 2"
+   },
+   {
+    "id": "c1-fullstack",
+    "dich": true,
+    "perche": "il riepilogo richiama esplicitamente il capitolo 1"
+   },
+   {
+    "id": "c10-monitoraggio",
+    "dich": true,
+    "perche": "osservabilità come parte integrante"
+   }
+  ],
+  "aggiunte": []
+ }
+]

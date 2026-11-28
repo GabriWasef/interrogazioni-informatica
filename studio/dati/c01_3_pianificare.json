@@ -1,0 +1,721 @@
+[
+ {
+  "id": "c1-pianificare",
+  "cap": 1,
+  "p": "20-24",
+  "liv": "H1",
+  "padre": null,
+  "titolo": "Pianificare le applicazioni dell'IA",
+  "cos": "Sezione su cosa considerare prima di costruire un'applicazione di IA: perché costruirla, che ruolo ha l'IA, come misurare il successo, come pianificare e mantenere il prodotto.",
+  "punti": [
+   "Se vuoi solo imparare, costruisci: è uno dei modi migliori per imparare.",
+   "Se lo fai per mestiere, fai un passo indietro: perché e come costruire.",
+   "«È facile costruire una demo interessante con modelli di base. È difficile creare un prodotto redditizio.»",
+   "Quattro sottosezioni: valutazione del caso d'uso, definire le aspettative, pianificazione delle pietre miliari, manutenzione."
+  ],
+  "dettagli": [
+   {
+    "t": "Demo facile, prodotto difficile.",
+    "q": "è facile costruire una demo interessante con modelli di base. è difficile creare un prodotto redditizio",
+    "p": 20
+   },
+   {
+    "t": "Costruire per imparare.",
+    "q": "Costruire è uno dei modi migliori per\nimparare",
+    "p": 20
+   }
+  ],
+  "risposta": "Questa sezione spiega cosa pensare prima di costruire un'applicazione di IA. Se lo fai per imparare, il consiglio è buttarsi, perché costruire è uno dei modi migliori per imparare. Ma se lo fai per lavoro conviene fermarsi a riflettere su perché e come costruire, perché con i modelli di base è facile fare una demo interessante, ma è difficile fare un prodotto redditizio. La sezione segue quattro passi: valutare il caso d'uso, cioè perché costruirlo e con che ruolo per l'IA e per gli umani; definire le aspettative, cioè come misurare il successo; pianificare le pietre miliari; e infine pensare alla manutenzione in un settore che cambia velocissimo.",
+  "domande": [
+   {
+    "d": "Qual è il messaggio chiave della sezione?",
+    "r": "È facile costruire una demo interessante con i modelli di base, ma è difficile creare un prodotto redditizio."
+   },
+   {
+    "d": "Quali sono le quattro sottosezioni?",
+    "r": "Valutazione del caso d'uso, Definire le aspettative, Pianificazione delle pietre miliari, Manutenzione."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-valutazione-caso",
+    "dich": true,
+    "perche": "sottosezione"
+   },
+   {
+    "id": "c1-aspettative",
+    "dich": true,
+    "perche": "sottosezione"
+   },
+   {
+    "id": "c1-pietre-miliari",
+    "dich": true,
+    "perche": "sottosezione"
+   },
+   {
+    "id": "c1-manutenzione",
+    "dich": true,
+    "perche": "sottosezione"
+   },
+   {
+    "id": "c1-casi-uso",
+    "dich": true,
+    "perche": "la sezione precedente rimanda qui"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-valutazione-caso",
+  "cap": 1,
+  "p": "20-22",
+  "liv": "H2",
+  "padre": "c1-pianificare",
+  "titolo": "Valutazione del caso d'uso",
+  "cos": "Prima domanda: perché vuoi realizzare questa applicazione? Di solito è una risposta a rischi e opportunità; il testo dà tre livelli di rischio, dal più alto al più basso.",
+  "punti": [
+   "Rischio alto: se non lo fai, i concorrenti IA possono renderti obsoleto (minaccia esistenziale; Gartner: 7% per continuità aziendale).",
+   "Rischio medio: se non lo fai, perdi l'opportunità di aumentare profitti e produttività (la maggior parte delle aziende).",
+   "Rischio basso: non sai ancora che ruolo avrà l'IA, ma non vuoi restare indietro (Kodak, Blockbuster, BlackBerry hanno aspettato troppo).",
+   "Poi: costruire da soli o comprare? Minaccia esistenziale → meglio internamente; profitti e produttività → spesso conviene comprare.",
+   "Contiene due parti: il ruolo dell'IA e degli umani; la difendibilità del prodotto."
+  ],
+  "dettagli": [
+   {
+    "t": "Livelli di rischio ordinati da alto a basso.",
+    "q": "Ecco alcuni esempi di diversi livelli di rischio,\nordinati da alto a basso",
+    "p": 20
+   },
+   {
+    "t": "Più comune in elaborazione documenti e aggregazione di informazioni, e nei lavori creativi.",
+    "q": "Questo è più comune per le attività che prevedono l’elaborazione di documenti",
+    "p": 20
+   },
+   {
+    "t": "Aziende fallite per aver aspettato.",
+    "q": "Kodak, Blockbuster e BlackBerry",
+    "p": 20
+   },
+   {
+    "t": "Costruire internamente in caso di minaccia esistenziale.",
+    "q": "potresti voler realizzare l’IA internamente invece di affidarla a un\nconcorrente",
+    "p": 21
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "3 livelli di rischio (perché costruire), da alto a basso",
+    "p": 20,
+    "voci": [
+     "Se non lo fai, i concorrenti IA possono renderti obsoleto.",
+     "Se non lo fai, perderai l'opportunità di aumentare profitti e produttività.",
+     "Non sai ancora quale sarà il ruolo dell'IA, ma non vuoi rimanere indietro."
+    ]
+   }
+  ],
+  "risposta": "La valutazione del caso d'uso parte dalla domanda: perché voglio costruire questa applicazione? Come molte decisioni aziendali, è una risposta a rischi e opportunità, e il testo dà tre livelli di rischio. Il più alto: se non lo fai, i concorrenti con l'IA ti rendono obsoleto, quindi è una minaccia esistenziale e diventa la massima priorità. Il livello intermedio: se non lo fai, perdi l'occasione di aumentare profitti e produttività, che è il motivo più comune. Il più basso: non sai ancora che ruolo avrà l'IA, ma non vuoi restare indietro, come è successo a Kodak o Blockbuster. Poi bisogna decidere se costruire o comprare: con una minaccia esistenziale conviene farlo internamente, altrimenti spesso conviene comprare.",
+  "domande": [
+   {
+    "d": "Quando conviene costruire internamente invece di comprare?",
+    "r": "Se l'IA rappresenta una minaccia esistenziale per l'azienda; se serve per profitti e produttività ci sono spesso opzioni di acquisto più convenienti."
+   },
+   {
+    "d": "Quali settori sono più esposti alla minaccia esistenziale?",
+    "r": "Attività di elaborazione di documenti e aggregazione di informazioni (analisi finanziaria, assicurazioni, elaborazione dati) e lavori creativi (pubblicità, web design, produzione di immagini)."
+   },
+   {
+    "d": "Quali aziende cita come esempio di chi ha aspettato troppo?",
+    "r": "Kodak, Blockbuster e BlackBerry."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-ruolo-ia-umani",
+    "dich": true,
+    "perche": "sottoparte"
+   },
+   {
+    "id": "c1-difendibilita",
+    "dich": true,
+    "perche": "sottoparte"
+   },
+   {
+    "id": "c1-casi-uso",
+    "dich": true,
+    "perche": "riprende il 7% di Gartner sulla continuità aziendale"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-ruolo-ia-umani",
+  "cap": 1,
+  "p": "21-22",
+  "liv": "H3",
+  "padre": "c1-valutazione-caso",
+  "titolo": "Il ruolo dell'IA e degli umani nell'applicazione",
+  "cos": "Il ruolo dell'IA nel prodotto ne determina lo sviluppo e i requisiti (tre dimensioni da un documento di Apple); bisogna anche chiarire il ruolo degli umani (human-in-the-loop, Crawl-Walk-Run).",
+  "punti": [
+   "Tre punti chiave (documento di Apple): critico o complementare, reattivo o proattivo, dinamico o statico.",
+   "Ruolo degli umani nel chatbot di assistenza: l'IA suggerisce risposte agli agenti; risponde solo alle richieste semplici; risponde a tutto senza umani.",
+   "Human-in-the-loop = coinvolgimento umano nelle decisioni dell'IA.",
+   "Crawl-Walk-Run (Microsoft, 2023): automazione crescente per gradi.",
+   "Il ruolo umano cambia nel tempo: se il 95% delle risposte suggerite è usato alla lettera, puoi lasciare i clienti interagire direttamente per le richieste semplici."
+  ],
+  "dettagli": [
+   {
+    "t": "Documento di Apple.",
+    "q": "Apple ha un ottimo\ndocumento che spiega i diversi modi in cui l’IA può essere utilizzata in un prodotto",
+    "p": 21
+   },
+   {
+    "t": "Human-in-the-loop.",
+    "q": "Il coinvolgimento degli esseri umani nei processi decisionali dell’IA è chiamato human-in-the-loop",
+    "p": 21
+   },
+   {
+    "t": "Microsoft 2023: Crawl-Walk-Run.",
+    "q": "Microsoft (2023) ha proposto una struttura per aumentare gradualmente l’automazione",
+    "p": 21
+   },
+   {
+    "t": "Crawl: coinvolgimento umano obbligatorio.",
+    "q": "Crawl: il coinvolgimento umano è obbligatorio",
+    "p": 21
+   },
+   {
+    "t": "Walk: interazione diretta con i dipendenti interni.",
+    "q": "Walk: l’IA può interagire direttamente con i dipendenti interni",
+    "p": 22
+   },
+   {
+    "t": "Run: interazioni dirette con utenti esterni.",
+    "q": "Run: il livello di automazione aumenta, includendo potenzialmente interazioni dirette dell’IA con utenti esterni",
+    "p": 22
+   },
+   {
+    "t": "Soglia di esempio: 95% di risposte usate alla lettera.",
+    "q": "il 95% delle risposte suggerite dall’IA a richieste semplici viene utilizzato alla lettera",
+    "p": 22
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "3 modi di usare l'IA in un chatbot di assistenza clienti",
+    "p": 21,
+    "voci": [
+     "Mostra diverse risposte a cui gli agenti umani possono fare riferimento.",
+     "Risponde solo alle richieste semplici e inoltra quelle complesse agli umani.",
+     "Risponde a tutte le richieste direttamente, senza umani."
+    ]
+   },
+   {
+    "titolo": "Crawl-Walk-Run (Microsoft, 2023)",
+    "p": 21,
+    "voci": [
+     "Crawl: il coinvolgimento umano è obbligatorio.",
+     "Walk: l'IA può interagire direttamente con i dipendenti interni.",
+     "Run: più automazione, anche interazioni dirette con utenti esterni."
+    ]
+   }
+  ],
+  "risposta": "Il ruolo che l'IA ha nel prodotto influenza come lo sviluppi. Il testo, partendo da un documento di Apple, indica tre dimensioni: l'IA può essere critica o complementare, reattiva o proattiva, dinamica o statica. Poi bisogna chiarire il ruolo degli umani. Nel chatbot di assistenza clienti, per esempio, l'IA può solo suggerire risposte agli operatori, rispondere alle richieste semplici e passare le altre agli umani, oppure rispondere a tutto da sola. Il coinvolgimento umano si chiama human-in-the-loop. Microsoft propone di aumentare l'automazione per gradi con il modello Crawl-Walk-Run: prima umano obbligatorio, poi l'IA parla con i dipendenti interni, infine con gli utenti esterni. Se gli operatori accettano, per esempio, il 95% dei suggerimenti, si può passare al livello successivo.",
+  "domande": [
+   {
+    "d": "Cosa significa Crawl-Walk-Run?",
+    "r": "Una struttura di Microsoft (2023) per aumentare gradualmente l'automazione: Crawl = umano obbligatorio; Walk = l'IA interagisce con i dipendenti interni; Run = interazioni dirette anche con utenti esterni."
+   },
+   {
+    "d": "Cos'è lo human-in-the-loop?",
+    "r": "Il coinvolgimento degli esseri umani nei processi decisionali dell'IA."
+   },
+   {
+    "d": "Quando si può dare più autonomia all'IA?",
+    "r": "Quando la qualità migliora: ad esempio, se gli agenti umani usano alla lettera il 95% delle risposte suggerite alle richieste semplici, i clienti possono interagire direttamente con l'IA per quelle richieste."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-voce-critico",
+    "dich": true,
+    "perche": "voce dell'elenco"
+   },
+   {
+    "id": "c1-voce-reattivo",
+    "dich": true,
+    "perche": "voce dell'elenco"
+   },
+   {
+    "id": "c1-voce-dinamico",
+    "dich": true,
+    "perche": "voce dell'elenco"
+   },
+   {
+    "id": "c1-bot",
+    "dich": false,
+    "perche": "esempio del chatbot di assistenza"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-voce-critico",
+  "cap": 1,
+  "p": "21",
+  "liv": "VOCE",
+  "padre": "c1-ruolo-ia-umani",
+  "titolo": "Critico o complementare",
+  "cos": "Prima dimensione del ruolo dell'IA: se l'applicazione funziona anche senza IA, l'IA è complementare; se non funziona senza, è critica.",
+  "punti": [
+   "Face ID non funzionerebbe senza riconoscimento facciale basato sull'IA (critica).",
+   "Gmail funzionerebbe anche senza Smart Compose (complementare).",
+   "Più l'IA è centrale, più deve essere accurata e affidabile.",
+   "Le persone accettano di più gli errori quando l'IA non è l'elemento principale."
+  ],
+  "dettagli": [
+   {
+    "t": "Esempi Face ID e Gmail.",
+    "q": "Face ID non\nfunzionerebbe senza il riconoscimento facciale basato sull’intelligenza artificiale, mentre Gmail funzionerebbe anche senza Smart\nCompose",
+    "p": 21
+   },
+   {
+    "t": "Centralità e affidabilità.",
+    "q": "Più l’intelligenza artificiale è centrale per l’applicazione, più la sua componente deve essere accurata e affidabile",
+    "p": 21
+   }
+  ],
+  "risposta": "È la prima delle tre dimensioni del ruolo dell'IA. L'IA è complementare se l'applicazione funziona anche senza di essa, critica se senza IA l'applicazione non funziona. Esempio: Face ID non funzionerebbe senza il riconoscimento facciale, quindi lì l'IA è critica; Gmail funzionerebbe anche senza Smart Compose, quindi lì è complementare. La conseguenza è che più l'IA è centrale, più deve essere accurata e affidabile, mentre gli utenti tollerano di più gli errori quando l'IA è solo un aiuto.",
+  "domande": [
+   {
+    "d": "Dai un esempio di IA complementare.",
+    "r": "Smart Compose in Gmail: Gmail funzionerebbe anche senza."
+   },
+   {
+    "d": "Che conseguenza ha un'IA critica sui requisiti?",
+    "r": "La componente IA deve essere più accurata e affidabile; gli utenti accettano meno gli errori."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-voce-reattivo",
+    "dich": true,
+    "perche": "dimensione successiva"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-voce-reattivo",
+  "cap": 1,
+  "p": "21",
+  "liv": "VOCE",
+  "padre": "c1-ruolo-ia-umani",
+  "titolo": "Reattivo o proattivo",
+  "cos": "Seconda dimensione: una funzione reattiva risponde a richieste o azioni dell'utente; una proattiva mostra risposte quando se ne presenta l'opportunità.",
+  "punti": [
+   "Chatbot = reattivo; avvisi sul traffico di Google Maps = proattivi.",
+   "Le funzioni reattive di solito (non sempre) devono essere veloci.",
+   "Le proattive possono essere precalcolate: la latenza conta meno.",
+   "Gli utenti non le chiedono, quindi le proattive di bassa qualità sembrano invadenti: hanno una barra di qualità più alta."
+  ],
+  "dettagli": [
+   {
+    "t": "Esempi.",
+    "q": "un chatbot è reattivo, mentre gli avvisi sul traffico\ndi Google Maps sono proattivi",
+    "p": 21
+   },
+   {
+    "t": "Barra di qualità più alta per le proattive.",
+    "q": "le previsioni e le generazioni proattive hanno in genere una barra di qualità più alta",
+    "p": 21
+   }
+  ],
+  "risposta": "È la seconda dimensione. Una funzione reattiva risponde quando l'utente fa una richiesta, come un chatbot; una proattiva si fa avanti da sola quando c'è l'occasione, come gli avvisi sul traffico di Google Maps. Le reattive di solito devono essere veloci, perché l'utente aspetta. Le proattive si possono calcolare in anticipo, quindi la latenza conta meno, ma devono essere di qualità più alta: l'utente non le ha chieste, e se sono scadenti le trova invadenti o fastidiose.",
+  "domande": [
+   {
+    "d": "Perché le funzioni proattive hanno una barra di qualità più alta?",
+    "r": "Perché gli utenti non le chiedono e possono considerarle invadenti o fastidiose se la qualità è bassa."
+   },
+   {
+    "d": "Per quale tipo la latenza è meno importante?",
+    "r": "Per le proattive, che possono essere precalcolate e mostrate opportunisticamente."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-voce-dinamico",
+    "dich": true,
+    "perche": "dimensione successiva"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-voce-dinamico",
+  "cap": 1,
+  "p": "21",
+  "liv": "VOCE",
+  "padre": "c1-ruolo-ia-umani",
+  "titolo": "Dinamico o statico",
+  "cos": "Terza dimensione: le funzioni dinamiche si aggiornano continuamente con il feedback degli utenti; quelle statiche periodicamente.",
+  "punti": [
+   "Face ID deve aggiornarsi quando i volti cambiano nel tempo (dinamico).",
+   "Il rilevamento oggetti di Google Foto probabilmente si aggiorna solo con l'aggiornamento dell'app (statico).",
+   "Nell'IA, dinamico può voler dire un modello per utente, perfezionato sui suoi dati, o meccanismi come la memoria di ChatGPT.",
+   "Statico: un unico modello per un gruppo di utenti, aggiornato quando si aggiorna il modello condiviso."
+  ],
+  "dettagli": [
+   {
+    "t": "Definizione.",
+    "q": "Le funzionalità dinamiche vengono aggiornate continuamente con il feedback degli utenti, mentre quelle statiche vengono\naggiornate periodicamente",
+    "p": 21
+   },
+   {
+    "t": "Memoria di ChatGPT.",
+    "q": "la funzione di memoria di ChatGPT",
+    "p": 21
+   }
+  ],
+  "risposta": "È la terza dimensione. Una funzione dinamica si aggiorna continuamente grazie al feedback degli utenti, una statica solo ogni tanto. Face ID è dinamico, perché deve adattarsi ai volti che cambiano; il rilevamento degli oggetti in Google Foto probabilmente si aggiorna solo quando si aggiorna l'app. Nell'IA, dinamico può voler dire che ogni utente ha un proprio modello, perfezionato sui suoi dati, oppure meccanismi di personalizzazione come la memoria di ChatGPT. Statico vuol dire un unico modello condiviso da un gruppo di utenti.",
+  "domande": [
+   {
+    "d": "Che esempio di personalizzazione dinamica cita il testo?",
+    "r": "La funzione di memoria di ChatGPT, che ricorda le preferenze di ogni utente."
+   },
+   {
+    "d": "Quando si aggiorna una funzione statica?",
+    "r": "Quando viene aggiornato il modello condiviso."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-voce-critico",
+    "dich": true,
+    "perche": "prima dimensione dello stesso elenco"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-difendibilita",
+  "cap": 1,
+  "p": "22",
+  "liv": "H3",
+  "padre": "c1-valutazione-caso",
+  "titolo": "Difendibilità del prodotto IA",
+  "cos": "Se vendi applicazioni di IA come prodotti autonomi devi chiederti quali barriere ti difendono dai concorrenti, visto che la bassa barriera d'ingresso vale per tutti.",
+  "punti": [
+   "Bassa barriera d'ingresso: benedizione e maledizione.",
+   "Costruire su modelli di base = fornire un livello sopra il modello; se il modello migliora, il tuo livello può essere assorbito (es. app che analizza PDF sopra ChatGPT).",
+   "Potrebbe avere ancora senso su modelli open source, per chi vuole eseguire i modelli internamente.",
+   "Rischio: prodotti che potrebbero essere una funzione di Google Docs o Microsoft Office.",
+   "Tre vantaggi competitivi: tecnologia, dati, distribuzione. Con i modelli di base la tecnologia si equivale; la distribuzione favorisce le grandi aziende.",
+   "I dati possono essere il fossato di una startup che arriva prima e raccoglie dati d'uso.",
+   "Esempi di successo nati come «funzioni»: Calendly, Mailchimp, Photoroom."
+  ],
+  "dettagli": [
+   {
+    "t": "Benedizione e maledizione.",
+    "q": "La bassa barriera di ingresso è sia\nuna benedizione che una maledizione",
+    "p": 22
+   },
+   {
+    "t": "Tre ingegneri in due settimane.",
+    "q": "assegnare tre ingegneri per replicare questi prodotti in due settimane",
+    "p": 22
+   },
+   {
+    "t": "Tre tipi di vantaggio competitivo.",
+    "q": "i vantaggi competitivi sono generalmente di tre tipi: tecnologia, dati e distribuzione",
+    "p": 22
+   },
+   {
+    "t": "I dati come fossato.",
+    "q": "i dati saranno il suo fossato",
+    "p": 22
+   },
+   {
+    "t": "Calendly, Mailchimp, Photoroom.",
+    "q": "Calendly\navrebbe potuto essere una funzione di Google Calendar",
+    "p": 22
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "3 tipi di vantaggio competitivo nell'IA",
+    "p": 22,
+    "voci": [
+     "Tecnologia (con i modelli di base sarà simile per quasi tutti)",
+     "Dati (vantaggio più sfumato; può essere il fossato di una startup)",
+     "Distribuzione (probabilmente delle grandi aziende)"
+    ]
+   }
+  ],
+  "risposta": "La difendibilità riguarda chi vende applicazioni di IA come prodotti: cosa ti protegge dalla concorrenza? Se per te è facile costruire, lo è anche per gli altri, quindi la bassa barriera d'ingresso è insieme una benedizione e una maledizione. Inoltre stai costruendo uno strato sopra un modello, e se il modello migliora il tuo strato può essere assorbito: un'app che analizza PDF sopra ChatGPT perde senso se ChatGPT impara a farlo. Nell'IA i vantaggi competitivi sono tre: tecnologia, dati e distribuzione. La tecnologia ormai è simile per tutti, la distribuzione favorisce le grandi aziende, mentre i dati possono diventare il fossato di una startup che arriva prima. Del resto Calendly e Mailchimp avrebbero potuto essere semplici funzioni di Google Calendar e Gmail, eppure hanno avuto successo.",
+  "domande": [
+   {
+    "d": "Quali sono i tre tipi di vantaggio competitivo?",
+    "r": "Tecnologia, dati e distribuzione (cioè la capacità di portare il prodotto davanti agli utenti)."
+   },
+   {
+    "d": "Perché un'app costruita sopra un modello rischia di diventare obsoleta?",
+    "r": "Perché se il modello sottostante espande le sue capacità, il livello che fornisci può essere assorbito dal modello."
+   },
+   {
+    "d": "Perché i dati possono essere un vantaggio anche se non si possono usare per addestrare?",
+    "r": "Le informazioni sull'utilizzo danno indicazioni su comportamenti degli utenti e carenze del prodotto, utili per guidare raccolta dati e addestramento."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-voce-fattore3",
+    "dich": false,
+    "perche": "la bassa barriera d'ingresso"
+   },
+   {
+    "id": "c10-feedback",
+    "dich": false,
+    "perche": "nel cap. 10 i dati del feedback sono un vantaggio competitivo (volano di dati)"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-aspettative",
+  "cap": 1,
+  "p": "22-23",
+  "liv": "H2",
+  "padre": "c1-pianificare",
+  "titolo": "Definire le aspettative",
+  "cos": "Dopo aver deciso di costruire, bisogna definire come si misura il successo: prima l'impatto sul business, poi la soglia di utilità (quanto deve essere buono il prodotto per essere utile).",
+  "punti": [
+   "Il parametro più importante è l'impatto sull'attività.",
+   "Metriche di business per un chatbot di assistenza: % di messaggi automatizzati, quanti messaggi in più, quanto più veloce, quanto lavoro umano risparmiato.",
+   "Più messaggi non significa utenti felici: monitorare soddisfazione e feedback (rimando a «Feedback dell'utente»).",
+   "Soglia di utilità: gruppi di metriche di qualità, latenza (TTFT, TPOT, latenza totale), costo, altre (interpretabilità, equità).",
+   "La latenza accettabile dipende dal caso d'uso: se oggi gli umani rispondono in un'ora di mediana, più veloce può bastare."
+  ],
+  "dettagli": [
+   {
+    "t": "Impatto sull'attività.",
+    "q": "Il parametro più importante è l’impatto che avrà sulla tua attività",
+    "p": 22
+   },
+   {
+    "t": "Soglia di utilità.",
+    "q": "devi avere delle aspettative chiare sulla sua soglia di\nutilità: quanto deve essere buono perché sia utile",
+    "p": 23
+   },
+   {
+    "t": "TTFT e TPOT.",
+    "q": "TTFT (tempo al primo token), TPOT (tempo per token di uscita) e latenza totale",
+    "p": 23
+   },
+   {
+    "t": "Esempio di latenza mediana di un'ora.",
+    "q": "con un tempo di risposta mediano di un’ora",
+    "p": 23
+   }
+  ],
+  "elenchi": [
+   {
+    "titolo": "Metriche di business di un chatbot di assistenza (4 domande)",
+    "p": 22,
+    "voci": [
+     "Quale % di messaggi vuoi automatizzare?",
+     "Quanti messaggi in più permette di elaborare?",
+     "Quanto più velocemente puoi rispondere?",
+     "Quanto lavoro umano fa risparmiare?"
+    ]
+   },
+   {
+    "titolo": "Gruppi di metriche per la soglia di utilità",
+    "p": 23,
+    "voci": [
+     "Qualità delle risposte",
+     "Latenza: TTFT, TPOT, latenza totale",
+     "Costo per richiesta di inferenza",
+     "Altre: interpretabilità, equità"
+    ]
+   }
+  ],
+  "risposta": "Definire le aspettative significa decidere come misurare il successo. La metrica più importante è l'impatto sul business: per un chatbot di assistenza clienti, per esempio, quanta parte dei messaggi automatizza, quanti messaggi in più gestisce, quanto più velocemente risponde e quanto lavoro umano fa risparmiare. Ma rispondere a più messaggi non vuol dire avere clienti contenti, quindi bisogna monitorare la soddisfazione e il feedback. Poi bisogna fissare la soglia di utilità, cioè quanto deve essere buono il prodotto per essere utile, con metriche di qualità, di latenza come TTFT e TPOT, di costo per richiesta e altre come interpretabilità ed equità. La latenza accettabile dipende dal caso: se oggi gli umani rispondono in un'ora, anche un po' più veloce può bastare.",
+  "domande": [
+   {
+    "d": "Cosa sono TTFT e TPOT?",
+    "r": "TTFT = tempo al primo token; TPOT = tempo per token di uscita. Con la latenza totale sono le metriche di latenza."
+   },
+   {
+    "d": "Cos'è la soglia di utilità?",
+    "r": "Quanto deve essere buono un prodotto perché sia utile; serve a non presentarlo ai clienti prima che sia pronto."
+   }
+  ],
+  "link": [
+   {
+    "id": "c10-metriche",
+    "dich": false,
+    "perche": "nel cap. 10 TTFT, TPOT e latenza totale tornano nel monitoraggio"
+   },
+   {
+    "id": "c10-feedback",
+    "dich": true,
+    "perche": "il testo rimanda a «Feedback dell'utente» per progettare il feedback"
+   },
+   {
+    "id": "c1-pietre-miliari",
+    "dich": true,
+    "perche": "dopo gli obiettivi serve un piano per raggiungerli"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-pietre-miliari",
+  "cap": 1,
+  "p": "23",
+  "liv": "H2",
+  "padre": "c1-pianificare",
+  "titolo": "Pianificazione delle pietre miliari",
+  "cos": "Dopo gli obiettivi misurabili serve un piano per raggiungerli, che dipende dal punto di partenza (i modelli esistenti) e deve tenere conto della «sfida dell'ultimo miglio».",
+  "punti": [
+   "Valuta i modelli esistenti: più sono forti, meno lavoro devi fare (es. obiettivo 60% dei ticket, il modello ne automatizza già il 30%).",
+   "Gli obiettivi possono cambiare dopo la valutazione, fino a rinunciare se i costi superano il ritorno.",
+   "Sfida dell'ultimo miglio: una buona demo non promette un buon prodotto; un weekend per la demo, mesi o anni per il prodotto.",
+   "UltraChat (Ding et al., 2023): «da 0 a 60 è facile, da 60 a 100 estremamente impegnativo».",
+   "LinkedIn (2024): un mese per l'80%, altri quattro mesi per superare il 95%; tempo speso su problemi e allucinazioni."
+  ],
+  "dettagli": [
+   {
+    "t": "Esempio 60% / 30%.",
+    "q": "automatizzare il 60% dei ticket di assistenza clienti",
+    "p": 23
+   },
+   {
+    "t": "Sfida dell'ultimo miglio.",
+    "q": "deve tenere conto della sfida dell’ultimo miglio",
+    "p": 23
+   },
+   {
+    "t": "UltraChat.",
+    "q": "il viaggio da 0 a 60 è facile, mentre passare da 60 a 100 diventa\nestremamente impegnativo",
+    "p": 23
+   },
+   {
+    "t": "LinkedIn: un mese per l'80%.",
+    "q": "Hanno impiegato un mese per raggiungere l’80%",
+    "p": 23
+   },
+   {
+    "t": "Altri quattro mesi per superare il 95%.",
+    "q": "ci sono voluti altri quattro mesi per superare il 95%",
+    "p": 23
+   }
+  ],
+  "risposta": "Una volta fissati gli obiettivi serve un piano, che dipende da dove si parte. Per questo si valutano prima i modelli esistenti: se l'obiettivo è automatizzare il 60% dei ticket e il modello pronto ne fa già il 30%, il lavoro è minore. Dopo la valutazione gli obiettivi possono anche cambiare, fino a rinunciare se i costi superano il ritorno. Il punto chiave è la sfida dell'ultimo miglio: con i modelli di base una demo si fa in un weekend, ma un prodotto richiede mesi o anni. Come dice il paper UltraChat, da 0 a 60 è facile, da 60 a 100 è durissimo. LinkedIn ci ha messo un mese per arrivare all'80% e altri quattro mesi per superare il 95%.",
+  "domande": [
+   {
+    "d": "Cos'è la sfida dell'ultimo miglio?",
+    "r": "Il successo iniziale dei modelli di base è fuorviante: una demo si fa in poco tempo, ma migliorare fino a un prodotto finale richiede mesi o anni."
+   },
+   {
+    "d": "Che esperienza ha riportato LinkedIn?",
+    "r": "Un mese per raggiungere l'80% dell'esperienza desiderata, altri quattro mesi per superare il 95%; ogni +1% era lento e scoraggiante."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-aspettative",
+    "dich": true,
+    "perche": "parte dagli obiettivi misurabili"
+   },
+   {
+    "id": "c1-manutenzione",
+    "dich": true,
+    "perche": "la pianificazione continua con la manutenzione"
+   }
+  ],
+  "aggiunte": []
+ },
+ {
+  "id": "c1-manutenzione",
+  "cap": 1,
+  "p": "23-24",
+  "liv": "H2",
+  "padre": "c1-pianificare",
+  "titolo": "Manutenzione",
+  "cos": "La pianificazione non finisce col raggiungimento degli obiettivi: bisogna mantenere il prodotto in un settore che cambia rapidissimo, con cambiamenti positivi, difficili e perfino fatali.",
+  "punti": [
+   "Costruire su modelli di base = salire su un «treno ad alta velocità».",
+   "Cambiamenti positivi: contesti più lunghi, modelli migliori, inferenza più veloce ed economica (Figura 1-11, MMLU 2022-2024).",
+   "Anche i positivi creano attrito: costi-benefici continui (modello in-house che diventa più caro se i fornitori dimezzano i prezzi; fornitore che fallisce).",
+   "Più facili: i fornitori convergono verso la stessa API, ma prompt, dati e flussi vanno adattati; servono versioning e valutazione.",
+   "Più difficili: normative (GDPR: 9 miliardi di dollari per mettersi in regola; ordine esecutivo USA di ottobre 2023 sul calcolo).",
+   "Possibili fatali: proprietà intellettuale e uso dei dati altrui (es. studi di videogiochi esitanti)."
+  ],
+  "dettagli": [
+   {
+    "t": "Treno ad alta velocità.",
+    "q": "questo treno ad alta velocità",
+    "p": 23
+   },
+   {
+    "t": "Inferenza: definizione.",
+    "q": "il processo di calcolo di un output dato un input",
+    "p": 23
+   },
+   {
+    "t": "Prezzi dimezzati dopo tre mesi.",
+    "q": "dopo tre mesi che i fornitori di modelli hanno dimezzato i loro prezzi",
+    "p": 24
+   },
+   {
+    "t": "GDPR: 9 miliardi di dollari.",
+    "q": "costerà alle aziende 9 miliardi di dollari per mettersi in regola",
+    "p": 24
+   },
+   {
+    "t": "Ordine esecutivo di ottobre 2023.",
+    "q": "l’ordine\nesecutivo statunitense dell’ottobre 2023",
+    "p": 24
+   },
+   {
+    "t": "Proprietà intellettuale.",
+    "q": "le normative sulla proprietà intellettuale (IP) e sull’utilizzo\ndell’intelligenza artificiale sono ancora in evoluzione",
+    "p": 24
+   }
+  ],
+  "risposta": "La manutenzione ricorda che il lavoro non finisce quando raggiungi gli obiettivi. L'IA cambia velocissimo, e costruire su modelli di base significa salire su un treno ad alta velocità. Molti cambiamenti sono positivi: contesti più lunghi, modelli migliori, inferenza più veloce ed economica. Ma anche questi creano attrito: costruisci un modello in casa perché costa meno e dopo tre mesi i fornitori dimezzano i prezzi. Alcuni cambiamenti sono facili, perché i fornitori convergono verso la stessa API, anche se prompt e dati vanno adattati. Altri sono difficili, come le normative: il GDPR costerà alle aziende 9 miliardi di dollari. Altri possono essere fatali, come le regole sulla proprietà intellettuale dei dati usati per addestrare.",
+  "domande": [
+   {
+    "d": "Perché anche i cambiamenti positivi possono essere un problema?",
+    "r": "Creano attrito nei flussi di lavoro: la scelta migliore oggi può diventare la peggiore domani (es. in-house più caro dopo che i fornitori dimezzano i prezzi)."
+   },
+   {
+    "d": "Quale cambiamento può essere fatale?",
+    "r": "Le normative su proprietà intellettuale e uso dell'IA: se il modello è addestrato su dati altrui, la proprietà del prodotto potrebbe non essere certa."
+   },
+   {
+    "d": "Cosa rende più facile cambiare modello?",
+    "r": "La convergenza dei fornitori verso la stessa API; però servono infrastruttura di versioning e valutazione."
+   }
+  ],
+  "link": [
+   {
+    "id": "c1-pietre-miliari",
+    "dich": true,
+    "perche": "segue la pianificazione"
+   },
+   {
+    "id": "c1-stack",
+    "dich": true,
+    "perche": "il testo introduce lo stack come passo successivo"
+   },
+   {
+    "id": "c10-gateway",
+    "dich": false,
+    "perche": "il gateway del cap. 10 facilita il cambio di modello"
+   }
+  ],
+  "aggiunte": []
+ }
+]
